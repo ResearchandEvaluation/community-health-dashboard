@@ -2773,7 +2773,7 @@ A card with none of these shows the county's value alone.</li>
         + '<div id="hpi-map" style="flex: 2 1 420px; min-width: 0; box-sizing: border-box; background: #f8fafb; border: 1px solid #dee3e8; border-radius: 10px; padding: 10px; min-height: 260px; display: flex; align-items: center; justify-content: center; color: #526c87; font-size: 14px">Loading the tract map...</div>'
         + '<div id="hpi-info" aria-live="polite" style="flex: 1 1 260px; min-width: 0; box-sizing: border-box; background: #ffffff; border: 1px solid #dee3e8; border-radius: 10px; padding: 16px 18px; font-size: 14px; line-height: 1.5">Select or hover over a tract on the map.</div></div>'
         + '<div id="hpi-low"></div>'
-        + '<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #526c87">Tract percentiles rank each tract against every California census tract. Gray tracts have no published HPI value. 2020 tract boundaries: U.S. Census Bureau.</p></section>';
+        + '<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #526c87">Tract percentiles rank each tract against every California census tract. Gray tracts have no published HPI value. 2020 tract boundaries: U.S. Census Bureau. Cities and towns in each tract: U.S. Census Bureau, 2020 Census Demographic and Housing Characteristics File, population by census tract within each city, town, and census designated place.</p></section>';
       // Indicator table
       h += '<section aria-labelledby="hpi-tab-h" style="display: flex; flex-direction: column; gap: 10px"><h3 id="hpi-tab-h" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 26px; color: #30718d">The 23 Conditions</h3>'
         + '<p style="margin: 0; max-width: 860px; font-size: 15px; line-height: 1.5">The percentile ranks the county among California counties; a higher percentile means healthier conditions.</p>'
@@ -2819,7 +2819,7 @@ A card with none of these shows the county's value alone.</li>
       function show(i) {
         var t = g.tracts[i]; if (!t || !info) return;
         var rows = HPI_LAYERS.map(function (l, k) { return '<div style="display: flex; align-items: center; gap: 8px' + (k === li ? '; font-weight: 700' : '') + '">' + hpiSwatch(t[3][k]) + '<span style="flex: 1">' + esc(l[1]) + '</span><span>' + hpiPct(t[3][k]) + '</span></div>'; }).join("");
-        info.innerHTML = '<div style="font-size: 16px; font-weight: 700; color: #12365b">Census tract ' + esc(t[1]) + '</div><div style="color: #526c87; margin-bottom: 8px">' + (typeof t[2] === "number" ? t[2].toLocaleString("en-US") + " residents" : "Population not published") + '</div>'
+        info.innerHTML = '<div style="font-size: 16px; font-weight: 700; color: #12365b">Census tract ' + esc(t[1]) + '</div><div style="color: #526c87; margin-bottom: 8px">' + (typeof t[2] === "number" ? t[2].toLocaleString("en-US") + " residents" : "Population not published") + '</div>' + hpiPlaces(t)
           + '<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #30718d; margin-bottom: 4px">Percentile among California tracts</div><div style="display: flex; flex-direction: column; gap: 4px">' + rows + '</div>';
       }
       if (!box.__wired) {
@@ -2838,8 +2838,13 @@ A card with none of these shows the county's value alone.</li>
         var ranked = g.tracts.filter(function (t) { return typeof t[3][li] === "number"; }).sort(function (a, b) { return a[3][li] - b[3][li]; });
         var lowest = ranked.slice(0, 10);
         low.innerHTML = '<details style="border: 1px solid #dee3e8; border-radius: 10px; padding: 12px 16px; background: #ffffff"><summary style="cursor: pointer; font-weight: 700; font-size: 15px; color: #12365b">Tracts with the lowest ' + esc(lab) + ' percentiles (' + lowest.length + ' of ' + ranked.length + ' scored tracts)</summary>'
-          + '<ol style="margin: 10px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.7">' + lowest.map(function (t) { return '<li>Census tract ' + esc(t[1]) + ': percentile ' + t[3][li] + (typeof t[2] === "number" ? ", " + t[2].toLocaleString("en-US") + " residents" : "") + '</li>'; }).join("") + '</ol></details>';
+          + '<ol style="margin: 10px 0 0; padding-left: 22px; font-size: 14px; line-height: 1.7">' + lowest.map(function (t) { var pn = t[5] && t[5][1] && t[5][1].length ? " (" + t[5][1].map(function (x) { var v = 100 * x[1] / t[5][0]; return esc(x[0]) + " " + (v < 1 ? "less than 1%" : Math.round(v) + "%"); }).join(", ") + ")" : ""; return '<li>Census tract ' + esc(t[1]) + pn + ': percentile ' + t[3][li] + (typeof t[2] === "number" ? ", " + t[2].toLocaleString("en-US") + " residents" : "") + '</li>'; }).join("") + '</ol></details>';
       }
+    }
+    function hpiPlaces(t) {
+      var p = t[5]; if (!p || !p[0]) return "";
+      if (!p[1].length) return '<div style="margin-bottom: 10px; font-size: 14px; line-height: 1.5">In the 2020 Census, all residents lived outside any city or town.</div>';
+      return '<div style="margin-bottom: 10px; font-size: 14px; line-height: 1.5">In the 2020 Census, residents lived in: ' + p[1].map(function (x) { var v = 100 * x[1] / p[0]; return esc(x[0]) + " (" + (v < 1 ? "less than 1%" : Math.round(v) + "%") + ")"; }).join(", ") + '</div>';
     }
     function fillHPI() {
       try {
