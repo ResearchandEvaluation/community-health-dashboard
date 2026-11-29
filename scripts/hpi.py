@@ -288,7 +288,7 @@ def _census(params):
 
 def _place_name(n):
     n = n.rsplit(",", 1)[0].strip()  # drop ", California"
-    return re.sub(r" (city|town|CDP)$", "", n)
+    return re.sub(r" (city|town|CDP)( \([^)]*County\))?$", "", n)  # "Centerville CDP (Shasta County)" -> "Centerville"
 
 
 def places():
@@ -301,18 +301,33 @@ def places():
     for fips in sorted(NAME_OF):
         for r in _census({"get": "P1_001N", "for": "tract:*", "in": f"state:06 county:{fips[2:]}"}):
             out[fips + r["tract"]] = {"pop": int(r["P1_001N"]), "in": []}
-    # The API needs a specific place and county for summary level 158, so first list the places in each county:
-    # county subdivisions (summary level 060), then the places in each one (summary level 070).
+    # The API needs a specific place and county for summary level 158. Summary level 155 lists the counties each
+    # place is in; summary level 070 (places within county subdivisions) is a second check. The two lists are combined.
+    inside = {f: set() for f in NAME_OF}
+    for pl in names:
+        try:
+            rows = _census({"get": "P1_001N", "for": "county (or part):*", "in": f"state:06 place:{pl}"})
+        except RuntimeError as e:
+            print("Counties not listed for", names[pl], e); rows = []
+        for r in rows:
+            f = "06" + r["county (or part)"]
+            if f in inside: inside[f].add(pl)
     for fips in sorted(NAME_OF):
         c = fips[2:]
-        inside = set()
         for sub in _census({"get": "NAME", "for": "county subdivision:*", "in": f"state:06 county:{c}"}):
             for r in _census({"get": "NAME", "for": "place/remainder (or part):*",
                               "in": f"state:06 county:{c} county subdivision:{sub['county subdivision']}"}):
-                if r["place/remainder (or part)"] != "99999": inside.add(r["place/remainder (or part)"])
-        for pl in sorted(inside):
-            parts += [(fips, dict(r, place=pl)) for r in _census({"get": "P1_001N", "for": "tract (or part):*",
-                                                                   "in": f"state:06 place:{pl} county (or part):{c}"})]
+                if r["place/remainder (or part)"] != "99999": inside[fips].add(r["place/remainder (or part)"])
+    for fips in sorted(NAME_OF):
+        c = fips[2:]; n0 = len(parts)
+        for pl in sorted(inside[fips]):
+            try:
+                got = _census({"get": "P1_001N", "for": "tract (or part):*", "in": f"state:06 place:{pl} county (or part):{c}"})
+            except RuntimeError as e:
+                print("Tract parts not returned for", names.get(pl, pl), "in", NAME_OF[fips], e); got = []
+            if not got: print("No tract parts for", names.get(pl, pl), "in", NAME_OF[fips])
+            parts += [(fips, dict(r, place=pl)) for r in got]
+        print(NAME_OF[fips], "places", len(inside[fips]), "tract parts", len(parts) - n0)
     for fips, r in parts:
         n = int(r["P1_001N"]); g = fips + r["tract (or part)"]
         if n > 0 and g in out: out[g]["in"].append([names.get(r["place"], r["place"]), n])
