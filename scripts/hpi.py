@@ -13,6 +13,11 @@ Then shapes them for the dashboard (shape(), which also runs alone: python3 scri
   data/out/hpiCardio.json, hpiEarly.json, hpiYouth.json, hpiHousing.json   topic page measures (standard format)
   data/out/hpi_geo/<fips>.json  census tract map for each dashboard county: 2020 tract boundaries from the Census Bureau
                                 (cartographic boundary file, 1:500,000) joined to HPI tract percentiles by GEOID
+  data/out/hpi_places.json      cities and towns in each tract, as the 2020 Census Demographic and Housing Characteristics
+                                File (DHC) publishes them: total population of each tract (summary level 140) and the
+                                population of each tract part inside a city, town, or census designated place (summary
+                                level 158). Needs the CENSUS_API_KEY environment variable (a GitHub secret); without it,
+                                the existing file is kept. Run alone: python3 scripts/hpi.py places
 """
 import os, sys, json, re, time, io, math, zipfile
 import requests
@@ -124,6 +129,10 @@ def main():
     for k in errors: print("  ", k, probe[k]["error"])
     if len(errors) > len(probe) // 2: sys.exit(1)
     shape()
+    try:
+        places()
+    except Exception as e:
+        print("Census place pull failed; keeping the existing hpi_places.json.", e)
     tract_maps()
 
 
@@ -256,9 +265,72 @@ def _path(rings, proj):
     return "".join(out)
 
 
+DHC = "https://api.census.gov/data/2020/dec/dhc"
+
+
+def _census(params):
+    key = os.environ.get("CENSUS_API_KEY", "").strip()
+    q = dict(params); q["key"] = key
+    for attempt in range(4):
+        try:
+            r = requests.get(DHC, params=q, timeout=120)
+            if r.status_code == 200:
+                rows = r.json(); head = rows[0]
+                return [dict(zip(head, x)) for x in rows[1:]]
+            if r.status_code == 204: return []
+            err = r.text[:200]
+            if 400 <= r.status_code < 500 and r.status_code != 429: break
+        except Exception as e:
+            err = type(e).__name__
+        time.sleep(3 * (attempt + 1))
+    raise RuntimeError("Census API request failed: " + str(params.get("for")) + " " + err)
+
+
+def _place_name(n):
+    n = n.rsplit(",", 1)[0].strip()  # drop ", California"
+    return re.sub(r" (city|town|CDP)$", "", n)
+
+
+def places():
+    """Population of each tract part inside each city, town, or census designated place, as the 2020 DHC publishes it."""
+    if not os.environ.get("CENSUS_API_KEY", "").strip():
+        print("CENSUS_API_KEY not set; keeping the existing hpi_places.json"); return
+    names = {r["place"]: _place_name(r["NAME"]) for r in _census({"get": "NAME", "for": "place:*", "in": "state:06"})}
+    out = {}
+    parts = []  # (county fips, tract part row)
+    for fips in sorted(NAME_OF):
+        for r in _census({"get": "P1_001N", "for": "tract:*", "in": f"state:06 county:{fips[2:]}"}):
+            out[fips + r["tract"]] = {"pop": int(r["P1_001N"]), "in": []}
+    try:
+        for fips in sorted(NAME_OF):
+            parts += [(fips, r) for r in _census({"get": "P1_001N", "for": "tract (or part):*",
+                                                  "in": f"state:06 place:* county (or part):{fips[2:]}"})]
+    except RuntimeError as e:
+        print("Wildcard place query refused; querying place by place.", e)
+        parts = []
+        for pl in names:
+            try:
+                rows = _census({"get": "P1_001N", "for": "tract (or part):*", "in": f"state:06 place:{pl} county (or part):*"})
+            except RuntimeError:
+                rows = []
+            for r in rows:
+                f = "06" + r["county (or part)"]
+                if f in NAME_OF: parts.append((f, dict(r, place=pl)))
+    for fips, r in parts:
+        n = int(r["P1_001N"]); g = fips + r["tract (or part)"]
+        if n > 0 and g in out: out[g]["in"].append([names.get(r["place"], r["place"]), n])
+    for v in out.values(): v["in"].sort(key=lambda x: (-x[1], x[0]))
+    json.dump({"source": "U.S. Census Bureau, 2020 Census Demographic and Housing Characteristics File (DHC), "
+                         "table P1, summary levels 140 and 158", "tracts": out},
+              open(os.path.join(OUT, "hpi_places.json"), "w"), separators=(",", ":"))
+    print("Places: tracts", len(out), "with at least one city or town", sum(1 for v in out.values() if v["in"]))
+
+
 def tract_maps():
     import shapefile  # pyshp
     tr = json.load(open(os.path.join(OUT, "hpi_tracts.json")))
+    pf = os.path.join(OUT, "hpi_places.json")
+    pl = json.load(open(pf))["tracts"] if os.path.exists(pf) else {}
     order = ["hpiscore"] + [d for d, _, _ in DOMAINS]
     pct = {}
     for i, var in enumerate(order):
@@ -289,7 +361,8 @@ def tract_maps():
         rows = []
         for g, rings in sorted(tracts):
             info = pct.get(g, {"n": g[5:].lstrip("0"), "pop": None, "p": [None] * len(order)})
-            rows.append([g, info["n"], info["pop"], info["p"], _path(rings, proj)])
+            p = pl.get(g)
+            rows.append([g, info["n"], info["pop"], info["p"], _path(rings, proj), [p["pop"], p["in"]] if p else None])
         json.dump({"county": NAME_OF[fips], "w": MAP_W, "h": h, "layers": order, "tracts": rows},
                   open(os.path.join(OUT, "hpi_geo", fips + ".json"), "w"), separators=(",", ":"))
     sizes = {NAME_OF[f]: os.path.getsize(os.path.join(OUT, "hpi_geo", f + ".json")) // 1024 for f in by_county}
@@ -299,4 +372,5 @@ def tract_maps():
 if __name__ == "__main__":
     if sys.argv[1:] == ["shape"]: shape()
     elif sys.argv[1:] == ["maps"]: tract_maps()
+    elif sys.argv[1:] == ["places"]: places(); tract_maps()
     else: main()
