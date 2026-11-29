@@ -301,25 +301,24 @@ def places():
     for fips in sorted(NAME_OF):
         for r in _census({"get": "P1_001N", "for": "tract:*", "in": f"state:06 county:{fips[2:]}"}):
             out[fips + r["tract"]] = {"pop": int(r["P1_001N"]), "in": []}
-    try:
-        for fips in sorted(NAME_OF):
-            parts += [(fips, r) for r in _census({"get": "P1_001N", "for": "tract (or part):*",
-                                                  "in": f"state:06 place:* county (or part):{fips[2:]}"})]
-    except RuntimeError as e:
-        print("Wildcard place query refused; querying place by place.", e)
-        parts = []
-        for pl in names:
-            try:
-                rows = _census({"get": "P1_001N", "for": "tract (or part):*", "in": f"state:06 place:{pl} county (or part):*"})
-            except RuntimeError:
-                rows = []
-            for r in rows:
-                f = "06" + r["county (or part)"]
-                if f in NAME_OF: parts.append((f, dict(r, place=pl)))
+    # The API needs a specific place and county for summary level 158, so first list the places in each county:
+    # county subdivisions (summary level 060), then the places in each one (summary level 070).
+    for fips in sorted(NAME_OF):
+        c = fips[2:]
+        inside = set()
+        for sub in _census({"get": "NAME", "for": "county subdivision:*", "in": f"state:06 county:{c}"}):
+            for r in _census({"get": "NAME", "for": "place/remainder (or part):*",
+                              "in": f"state:06 county:{c} county subdivision:{sub['county subdivision']}"}):
+                if r["place/remainder (or part)"] != "99999": inside.add(r["place/remainder (or part)"])
+        for pl in sorted(inside):
+            parts += [(fips, dict(r, place=pl)) for r in _census({"get": "P1_001N", "for": "tract (or part):*",
+                                                                   "in": f"state:06 place:{pl} county (or part):{c}"})]
     for fips, r in parts:
         n = int(r["P1_001N"]); g = fips + r["tract (or part)"]
         if n > 0 and g in out: out[g]["in"].append([names.get(r["place"], r["place"]), n])
     for v in out.values(): v["in"].sort(key=lambda x: (-x[1], x[0]))
+    if not any(v["in"] for v in out.values()):
+        raise RuntimeError("no tract parts inside a city or town came back; keeping the existing hpi_places.json")
     json.dump({"source": "U.S. Census Bureau, 2020 Census Demographic and Housing Characteristics File (DHC), "
                          "table P1, summary levels 140 and 158", "tracts": out},
               open(os.path.join(OUT, "hpi_places.json"), "w"), separators=(",", ":"))
@@ -331,6 +330,7 @@ def tract_maps():
     tr = json.load(open(os.path.join(OUT, "hpi_tracts.json")))
     pf = os.path.join(OUT, "hpi_places.json")
     pl = json.load(open(pf))["tracts"] if os.path.exists(pf) else {}
+    if not any(v["in"] for v in pl.values()): pl = {}  # an empty pull shows no town names rather than wrong ones
     order = ["hpiscore"] + [d for d, _, _ in DOMAINS]
     pct = {}
     for i, var in enumerate(order):
