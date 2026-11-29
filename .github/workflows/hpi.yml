@@ -1,6 +1,7 @@
 name: Pull Healthy Places Index data
 
-# Run by hand from the Actions tab. Pulls HPI data with the HPI_API_KEY secret and saves it to data/out.
+# Run by hand from the Actions tab. Pulls HPI data with the HPI_API_KEY secret, and the cities and towns in each
+# census tract from the 2020 Census with the CENSUS_API_KEY secret, and saves them to data/out.
 # Does not rebuild or publish the page.
 on:
   workflow_dispatch:
@@ -24,6 +25,7 @@ jobs:
       - name: Pull HPI data
         env:
           HPI_API_KEY: ${{ secrets.HPI_API_KEY }}
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
         run: python3 scripts/hpi.py
       - name: Save the HPI data to the repository
         run: |
