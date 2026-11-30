@@ -11,7 +11,7 @@ import json, math, os, sys, urllib.request, urllib.parse, urllib.error
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 COUNTIES = {
     "Butte": "007", "Colusa": "011", "Del Norte": "015", "Glenn": "021", "Humboldt": "023",
-    "Lake": "033", "Mendocino": "045", "Shasta": "089", "Tehama": "103", "Trinity": "105",
+    "Lake": "033", "Mendocino": "045", "Shasta": "089", "Tehama": "103", "Trinity": "105", "Sierra": "091",
     "Siskiyou": "093", "Los Angeles": "037", "San Bernardino": "071", "Sonoma": "097",
     "Marin": "041", "Sutter": "101", "Napa": "055", "Alameda": "001",
 }
