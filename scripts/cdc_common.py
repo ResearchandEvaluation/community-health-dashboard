@@ -3,7 +3,7 @@ import os
 import json, os, urllib.parse, urllib.request, ssl
 
 COUNTIES = ["Butte", "Colusa", "Del Norte", "Glenn", "Humboldt", "Lake", "Mendocino", "Shasta",
-            "Tehama", "Trinity", "Siskiyou", "Los Angeles", "San Bernardino", "Sonoma", "Marin",
+            "Tehama", "Trinity", "Siskiyou", "Sierra", "Los Angeles", "San Bernardino", "Sonoma", "Marin",
             "Sutter", "Napa", "Alameda"]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 CA_BUNDLE = "/root/.ccr/ca-bundle.crt"
