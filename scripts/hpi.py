@@ -26,7 +26,7 @@ API = "https://api.healthyplacesindex.org"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 COUNTIES = {
     "Butte": "06007", "Colusa": "06011", "Del Norte": "06015", "Glenn": "06021", "Humboldt": "06023",
-    "Lake": "06033", "Mendocino": "06045", "Shasta": "06089", "Tehama": "06103", "Trinity": "06105",
+    "Lake": "06033", "Mendocino": "06045", "Shasta": "06089", "Tehama": "06103", "Trinity": "06105", "Sierra": "06091",
     "Siskiyou": "06093", "Los Angeles": "06037", "San Bernardino": "06071", "Sonoma": "06097",
     "Marin": "06041", "Sutter": "06101", "Napa": "06055", "Alameda": "06001",
 }
