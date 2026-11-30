@@ -6,7 +6,7 @@ CA_BUNDLE = "/root/.ccr/ca-bundle.crt" if os.path.exists("/root/.ccr/ca-bundle.c
 CTX = ssl.create_default_context(cafile=CA_BUNDLE)
 CKAN = "https://data.chhs.ca.gov/api/3/action"
 COUNTIES = ["Butte", "Colusa", "Del Norte", "Glenn", "Humboldt", "Lake", "Mendocino", "Shasta",
-            "Tehama", "Trinity", "Siskiyou", "Los Angeles", "San Bernardino", "Sonoma", "Marin",
+            "Tehama", "Trinity", "Siskiyou", "Sierra", "Los Angeles", "San Bernardino", "Sonoma", "Marin",
             "Sutter", "Napa", "Alameda"]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 POP_RESOURCE = "88433daa-9abf-4ebc-bc26-a44c85c4031d"  # CDPH LHJ Age-Race-Sex population, Vintage 2026.2
