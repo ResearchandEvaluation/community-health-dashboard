@@ -16,7 +16,7 @@ BASE = "https://data.chhs.ca.gov/api/3/action/"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 
 COUNTIES = ["Butte", "Colusa", "Del Norte", "Glenn", "Humboldt", "Lake", "Mendocino", "Shasta",
-            "Tehama", "Trinity", "Siskiyou", "Los Angeles", "San Bernardino", "Sonoma", "Marin",
+            "Tehama", "Trinity", "Siskiyou", "Sierra", "Los Angeles", "San Bernardino", "Sonoma", "Marin",
             "Sutter", "Napa", "Alameda"]
 
 
@@ -209,7 +209,7 @@ def build_bhwork():
          "california": None, "california_source": "published", "higher_is_worse": True,
          "note": note, "source_url": src}
     write("bhwork", [m], geo_note=("Hospital encounters and provider licenses are counted by county of the hospital and of the license. "
-                                   "Colusa and Glenn, Del Norte, Humboldt, and Trinity, Plumas and Tehama, and Sutter and Yuba are published as combined county groups."))
+                                   "HCAI publishes these county groups as combined values: " + "; ".join(groups) + "."))
 
 
 # ---------------------------------------------------------------- ED encounters by facility
