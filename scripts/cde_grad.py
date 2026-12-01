@@ -28,6 +28,8 @@ def year_rows(yy):
             out["California"] = v
         elif r["AggregateLevel"] == "C":
             out["ALL:" + r["CountyName"]] = v
+            out["N:" + r["CountyName"]] = (cde.num(r.get("CohortStudents")), cde.num(r.get("RegularHSDiplomaGraduates(Count)")),
+                                           cde.num(r.get("StillEnrolled(Count)")))
     return out, url
 
 
@@ -54,6 +56,21 @@ def main():
          "source_url": newest_url, "all_ca_counties": all58,
          "trend": {"periods": per, "values": {c: [d.get("ALL:" + c) for _, d, _ in found] for c in cde.COUNTIES},
                    "california": [d.get("California") for _, d, _ in found]}}
+    # A county rate published as 0.0 for a year with students in the cohort gets a note that restates CDE's published counts.
+    notes = {}
+    for c in cde.COUNTIES:
+        parts = []
+        for (_, d, _), p in zip(found, per):
+            n = d.get("N:" + c)
+            if d.get("ALL:" + c) == 0 and n and isinstance(n[0], float) and n[0] > 0 and isinstance(n[1], float):
+                t = (f"For the {p} school year, the California Department of Education published a four-year cohort of "
+                     f"{n[0]:,.0f} students in {c} County, with {n[1]:,.0f} regular high school diploma graduates")
+                if isinstance(n[2], float):
+                    t += f" and {n[2]:,.0f} students still enrolled"
+                parts.append(t + ".")
+        if parts:
+            notes[c] = " ".join(parts)
+    m["county_notes"] = notes
     json.dump({"key": "cdeGrad", "measures": [m]}, open(os.path.join(OUT, "cdeGrad.json"), "w"), indent=1)
     print("wrote cdeGrad", per[-1], vals.get("Lake"))
 
