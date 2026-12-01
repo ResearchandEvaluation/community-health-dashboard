@@ -47,7 +47,7 @@ LAB={
  ("hdis",0):"People who experienced homelessness and used homeless response services (Continuum of Care total)"}
 out={k:{"m":[{"l":(P[k][i][0] if k in P and i<len(P[k]) else LAB.get((k,i),m["label"])),"u":m["unit"],"p":m["period"] or "","v":m["values"],"ca":m["california"],"n":(P[k][i][1] if k in P and i<len(P[k]) else m.get("note","")),"hp":(m.get("hp_target") if isinstance(m.get("hp_target"),(int,float)) else None),"hpo":m.get("hp_objective") or "","w":m.get("higher_is_worse"),
         "t":({"p":m["trend"]["periods"],"v":m["trend"]["values"],"ca":m["trend"].get("california")} if m.get("trend") and len(m["trend"]["periods"])>1 else None),
-        "all":(sorted(m["all_ca_counties"].values()) if m.get("all_ca_counties") else None),"s":friendly(m.get("source_url","")),"ref":m.get("reference"),"cs":(m.get("california_source") if m.get("california_source") not in (None,"published") else None),"me":(m.get("moe") or None)} for i,m in enumerate(d["measures"])],
+        "all":(sorted(m["all_ca_counties"].values()) if m.get("all_ca_counties") else None),"s":friendly(m.get("source_url","")),"ref":m.get("reference"),"cs":(m.get("california_source") if m.get("california_source") not in (None,"published") else None),"me":(m.get("moe") or None),"cn":(m.get("county_notes") or None)} for i,m in enumerate(d["measures"])],
         "g":"","miss":MISS.get(k,"")} for k,d in D.items()}
 MOE_NOTE = " The value in parentheses after a county estimate is the Census Bureau's published margin of error, in percentage points, at the 90 percent confidence level."
 for k in out:
