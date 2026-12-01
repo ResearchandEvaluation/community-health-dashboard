@@ -53,8 +53,17 @@ def get(base, vars_):
         for row in rows[1:]:
             rec = dict(zip(hdr, row))
             name = inv[rec["county"]] if "county" in rec else "California"
-            res[name] = {v: (float(rec[v]) if rec[v] not in (None, "") else None) for v in vars_}
+            res[name] = {v: num(rec[v]) for v in vars_}
     return res
+
+
+def num(x):
+    # The Census Bureau publishes large negative codes (for example -666666666) in place of an estimate or
+    # margin of error that it could not compute or does not publish. These are stored as no value.
+    if x in (None, ""):
+        return None
+    f = float(x)
+    return None if f <= -100000000 else f
 
 
 def unreliable(est, moe):
@@ -80,7 +89,9 @@ def subject_measure(data, est, moe, mid, label, period, url, extra=""):
     vals = {c: data[c][est] for c in COUNTIES}
     flags = [c for c in COUNTIES if unreliable(data[c][est], data[c][moe])]
     note = " ".join(x for x in (extra, cv_note(flags)) if x)
-    return measure(mid, label, "percent", period, vals, data["California"][est], "published", note, url)
+    m = measure(mid, label, "percent", period, vals, data["California"][est], "published", note, url)
+    m["moe"] = {c: (data[c][moe] if vals[c] is not None else None) for c in COUNTIES}
+    return m
 
 
 def write(key, measures):
