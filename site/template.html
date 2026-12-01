@@ -2154,14 +2154,32 @@ A card with none of these shows the county's value alone.</li>
       var pOff = s.profOff || {};
       var pOffM = s.profOffM || {};
       var CHIP = "min-height: 40px; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; ";
-      var pTopics = TOPIC_ORDER.map(function (tid) { var on = !pOff[tid];
-        return { name: TOPICS[tid].title, pressed: on ? "true" : "false",
+      var P_ORDER = ["hpi"].concat(TOPIC_ORDER), pTitle = function (tid) { return tid === "hpi" ? "Community Conditions" : TOPICS[tid].title; };
+      var pTopics = P_ORDER.map(function (tid) { var on = !pOff[tid];
+        return { name: pTitle(tid), pressed: on ? "true" : "false",
           pick: function () { var nx = Object.assign({}, s.profOff || {}); nx[tid] = on; self.setState({ profOff: nx }); },
           style: CHIP + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b;" : "background: #ffffff; color: #12365b; border: 1px solid #73889e;") }; });
-      var pAll = TOPIC_ORDER.every(function (tid) { return !pOff[tid]; });
-      var pSections = TOPIC_ORDER.filter(function (tid) { return !pOff[tid]; }).map(function (tid) {
-        var rows = [];
-        TOPICS[tid].indicators.forEach(function (k) {
+      var pAll = P_ORDER.every(function (tid) { return !pOff[tid]; });
+      var pRow = function (rid, o) { var off = !!pOffM[rid];
+        return Object.assign({ rid: rid, hasCmp: !!o.cmp, hasSrc: !!o.src, on: !off, rowClass: off ? "phil-prow phil-noprint" : "phil-prow", rowStyle: off ? "opacity: 0.45;" : "",
+          toggleLabel: off ? "Include" : "Remove", toggleStyle: "min-height: 28px; padding: 2px 10px; border-radius: 999px; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; " + (off ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #526c87; border: 1px solid #c9d3dd;"),
+          toggle: function () { var nx = Object.assign({}, s.profOffM || {}); if (off) delete nx[rid]; else nx[rid] = true; self.setState({ profOffM: nx }); } }, o); };
+      var hpiRows = function () {
+        var I = HPIP.ind, sc = I.hpiscore, out = [], ALLI = "California Healthy Places Index, Public Health Alliance of Southern California";
+        var qCmp = function (p, lead) { var q = hq(p); return q ? { cmp: lead + p + " (" + (q === 1 ? "lowest quarter" : q === 2 ? "second lowest quarter" : q === 3 ? "second highest quarter" : "highest quarter") + ")", cmpStyle: TONE.neutral } : { cmp: "", cmpStyle: "" }; };
+        if (sc) out.push(pRow("hpi:hpiscore", Object.assign({ name: "Healthy Places Index (HPI) score", label: "HPI score percentile among California counties", period: "HPI 3.0 (" + sc.year + ")",
+          val: typeof sc.p[gCounty] === "number" ? sc.p[gCounty] + " of 100" : "Not published", ca: "Not in this dataset", src: "https://www.healthyplacesindex.org/", srcName: ALLI }, qCmp(sc.p[gCounty], "Percentile "))));
+        HPIP.domains.forEach(function (d) { var x = I[d.id]; if (!x) return; var dp = x.p[gCounty];
+          out.push(pRow("hpi:" + d.id, Object.assign({ name: "HPI policy action area", label: d.label + " policy action area percentile among California counties", period: "HPI 3.0 (" + x.year + ")",
+            val: typeof dp === "number" ? dp + " of 100" : "Not published", ca: "Not in this dataset", src: "https://www.healthyplacesindex.org/", srcName: ALLI }, qCmp(dp, "Percentile ")))); });
+        HPIP.domains.forEach(function (d) { d.ind.forEach(function (v) { var x = I[v]; if (!x) return; var cp = x.p[gCounty];
+          out.push(pRow("hpi:" + v, Object.assign({ name: x.title + ", " + d.label + " (HPI)", label: x.def.replace(/ This is a Well-Being in the Nation \(WIN\) indicator\./, ""), period: x.year,
+            val: hpiVal(x.v[gCounty], x.unit), ca: hpiVal(x.ca, x.unit), src: x.url || "https://www.healthyplacesindex.org/", srcName: ALLI + (x.src ? "; " + x.src : "") }, qCmp(cp, "County percentile ")))); }); });
+        return out;
+      };
+      var pSections = P_ORDER.filter(function (tid) { return !pOff[tid]; }).map(function (tid) {
+        var rows = tid === "hpi" ? hpiRows() : [];
+        if (tid !== "hpi") TOPICS[tid].indicators.forEach(function (k) {
           if (seenK[k] || !INDD[k] || !IND[k]) return; seenK[k] = true;
           INDD[k].m.forEach(function (m, mi) {
             var cv = m.v[gCounty], u = m.u;
@@ -2169,7 +2187,7 @@ A card with none of these shows the county's value alone.</li>
             var cmpT = jr ? jr.text : jc ? jc.text : "", cmpS = jr ? jr.style : jc ? jc.style : "";
             var wordU = (u === "percent" || u === "count" || u === "dollars") ? "" : unitWord(u);
             var rid = k + ":" + mi, off = !!pOffM[rid];
-            rows.push({ name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU + moeOf(m, gCounty) : ""),
+            rows.push({ rid: rid, name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU + moeOf(m, gCounty) : ""),
               ca: typeof m.ca === "number" ? fmtVal(m.ca, u) + wordU + (m.cs ? "*" : "") : "Not in this dataset", cmp: cmpT, cmpStyle: cmpS, hasCmp: !!cmpT, src: m.s || "", hasSrc: !!m.s, srcName: IND[k].publisher,
               on: !off, rowClass: off ? "phil-prow phil-noprint" : "phil-prow", rowStyle: off ? "opacity: 0.45;" : "",
               toggleLabel: off ? "Include" : "Remove", toggleStyle: "min-height: 28px; padding: 2px 10px; border-radius: 999px; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; " + (off ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #526c87; border: 1px solid #c9d3dd;"),
@@ -2177,18 +2195,18 @@ A card with none of these shows the county's value alone.</li>
           });
         });
         var nOn = rows.filter(function (r) { return r.on; }).length;
-        return { title: TOPICS[tid].title, rows: rows, hasRows: rows.length > 0, allOn: nOn === rows.length, noneOn: nOn === 0,
+        return { title: pTitle(tid), rows: rows, hasRows: rows.length > 0, allOn: nOn === rows.length, noneOn: nOn === 0,
           countText: nOn + " of " + rows.length + " measures included",
           secClass: nOn === 0 ? "phil-noprint" : "",
           allOnLabel: nOn === rows.length ? "Remove all in this topic" : "Include all in this topic",
-          toggleAll: function () { var nx = Object.assign({}, s.profOffM || {}); var turnOff = nOn === rows.length; rows.forEach(function (r, ri) {}); TOPICS[tid].indicators.forEach(function (k2) { if (!INDD[k2]) return; INDD[k2].m.forEach(function (m2, mi2) { var id2 = k2 + ":" + mi2; if (turnOff) nx[id2] = true; else delete nx[id2]; }); }); self.setState({ profOffM: nx }); } };
+          toggleAll: function () { var nx = Object.assign({}, s.profOffM || {}); var turnOff = nOn === rows.length; rows.forEach(function (r) { if (turnOff) nx[r.rid] = true; else delete nx[r.rid]; }); self.setState({ profOffM: nx }); } };
       }).filter(function (x) { return x.hasRows; });
       prof = { countyLabel: gCounty + " County", hasCounty: hasCounty, noCounty: !hasCounty, sections: pSections,
         topics: pTopics, noTopics: hasCounty && pSections.length === 0, hasSections: hasCounty && pSections.length > 0,
         allPressed: pAll ? "true" : "false",
         allStyle: CHIP + (pAll ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #02784d; border: 1px solid #02784d;"),
         pickAll: function () { self.setState({ profOff: {} }); },
-        pickNone: function () { var nx = {}; TOPIC_ORDER.forEach(function (tid) { nx[tid] = true; }); self.setState({ profOff: nx }); },
+        pickNone: function () { var nx = {}; P_ORDER.forEach(function (tid) { nx[tid] = true; }); self.setState({ profOff: nx }); },
         doPrint: function () { try { window.print(); } catch (e) {} },
         counties: ALL17.map(function (c) { var on = hasCounty && c === gCounty;
           return { name: c, pressed: on ? "true" : "false", pick: function () { self.setState({ gCounty: c }); },
