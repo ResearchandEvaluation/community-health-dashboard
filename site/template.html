@@ -533,7 +533,7 @@ A card with none of these shows the county's value alone.</li>
 <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px">
 <div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #30718d">Trend</span></div>
 <div style="display: flex; gap: 6px; align-items: stretch">
-<div style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; width: 44px; flex-shrink: 0; font-size: 10px; line-height: 1; color: #526c87; transform: translateY(-5px)"><sc-for list="{{m.gridDown}}" as="g" hint-placeholder-count="5"><span>{{g.label}}</span></sc-for></div>
+<div style="position: relative; width: 44px; flex-shrink: 0; font-size: 10px; line-height: 1; color: #526c87"><sc-for list="{{m.gridDown}}" as="g" hint-placeholder-count="5"><span style="{{g.labelStyle}}">{{g.label}}</span></sc-for></div>
 <div style="position: relative; flex: 1; min-width: 0; border-left: 1px solid #73889e; border-bottom: 1px solid #73889e">
 <svg viewBox="0 0 300 130" width="100%" role="img" aria-label="{{m.trendAria}}" style="display: block; overflow: visible">
 <sc-for list="{{m.grid}}" as="g" hint-placeholder-count="5"><line x1="0" y1="{{g.y}}" x2="300" y2="{{g.y}}" stroke="#e6ebf0" stroke-width="1"></line></sc-for>
@@ -637,7 +637,7 @@ A card with none of these shows the county's value alone.</li>
 <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px">
 <div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #30718d">Trend</span></div>
 <div style="display: flex; gap: 6px; align-items: stretch">
-<div style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; width: 44px; flex-shrink: 0; font-size: 10px; line-height: 1; color: #526c87; transform: translateY(-5px)"><sc-for list="{{m.gridDown}}" as="g" hint-placeholder-count="5"><span>{{g.label}}</span></sc-for></div>
+<div style="position: relative; width: 44px; flex-shrink: 0; font-size: 10px; line-height: 1; color: #526c87"><sc-for list="{{m.gridDown}}" as="g" hint-placeholder-count="5"><span style="{{g.labelStyle}}">{{g.label}}</span></sc-for></div>
 <div style="position: relative; flex: 1; min-width: 0; border-left: 1px solid #73889e; border-bottom: 1px solid #73889e">
 <svg viewBox="0 0 300 130" width="100%" role="img" aria-label="{{m.trendAria}}" style="display: block; overflow: visible">
 <sc-for list="{{m.grid}}" as="g" hint-placeholder-count="5"><line x1="0" y1="{{g.y}}" x2="300" y2="{{g.y}}" stroke="#e6ebf0" stroke-width="1"></line></sc-for>
@@ -2015,7 +2015,7 @@ A card with none of these shows the county's value alone.</li>
             return decorate({ label: m.l, period: m.p || "", isBars: false, isNumber: false, isMissing: true, outOfRange: true, bars: [], big: "", side: "", title: m.l, missing: "No data published for " + rangeText() + ". Latest available: " + (m.p || "unknown period") + "." }, m, []);
           }
           var li = idxs[idxs.length - 1], ser = m.t.v[county] || [], caSer = m.t.ca || [];
-          var m2 = { l: m.l, u: m.u, p: m.t.p[li], v: {}, ca: typeof caSer[li] === "number" ? caSer[li] : null, w: m.w, hp: m.hp, hpo: m.hpo, t: m.t, all: null, cn: m.cn };
+          var m2 = { l: m.l, u: m.u, p: m.t.p[li], v: {}, ca: typeof caSer[li] === "number" ? caSer[li] : null, w: m.w, hp: m.hp, hpo: m.hpo, t: m.t, all: null, cn: m.cn, ts: m.ts };
           m2.v[county] = typeof ser[li] === "number" ? ser[li] : null;
           return decorate(one(m2), m2, idxs);
         }
@@ -2048,9 +2048,11 @@ A card with none of these shows the county's value alone.</li>
           var allSer = m.t.v[county], allCa = (u === "count") ? null : m.t.ca;
           var ser = idxs.map(function (i) { return allSer[i]; }), caSer = allCa ? idxs.map(function (i) { return allCa[i]; }) : null;
           var pers = idxs.map(function (i) { return m.t.p[i]; });
+          var skipP = (m.ts && m.ts[county]) || [], hadGap = ser.some(function (v) { return v === null; });
+          ser = ser.map(function (v, i) { return skipP.indexOf(pers[i]) >= 0 ? null : v; });
           var nums = ser.concat(caSer || []).filter(function (v) { return typeof v === "number"; });
           if (nums.filter(function (v, i, a) { return true; }).length > 1 && ser.some(function (v) { return typeof v === "number"; })) {
-            var W = 300, H = 130, L0 = 8, R0 = 292, T0 = 0, B0 = 130, n = pers.length;
+            var W = 300, H = 130, L0 = 8, R0 = 292, T0 = 16, B0 = 130, n = pers.length;
             var ymax = niceMax(Math.max.apply(null, nums) * 1.05);
             if (u === "percent" && Math.max.apply(null, nums) <= 100) ymax = Math.min(ymax, 100);
             var X = function (i) { return n === 1 ? (L0 + R0) / 2 : L0 + i * ((R0 - L0) / (n - 1)); };
@@ -2058,7 +2060,7 @@ A card with none of these shows the county's value alone.</li>
             var path = function (arr) { var d2 = "", pen = false; arr.forEach(function (v, i) { if (typeof v === "number") { d2 += (pen ? " L" : " M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; } else pen = false; }); return d2.trim(); };
             b.hasTrend = true; b.coD = path(ser); b.caD = caSer ? path(caSer) : ""; b.trendHasCa = !!caSer && caSer.some(function (v) { return typeof v === "number"; });
             var compact = function (v) { if (v >= 1e6) return (Math.round(v / 1e5) / 10) + "M"; if (v >= 1e4) return Math.round(v / 1e3) + "K"; return fmtVal(v, "count"); };
-            var steps = 4; for (var g = 0; g <= steps; g++) { var gv = ymax * g / steps; b.grid.push({ y: Y(gv).toFixed(1), label: u === "percent" ? fmtVal(gv, "percent") : (u === "dollars" ? "$" + compact(gv) : compact(gv)) }); }
+            var steps = 4; for (var g = 0; g <= steps; g++) { var gv = ymax * g / steps; b.grid.push({ y: Y(gv).toFixed(1), labelStyle: "position: absolute; right: 0; top: " + (Y(gv) / H * 100).toFixed(2) + "%; transform: translateY(-50%); white-space: nowrap;", label: u === "percent" ? fmtVal(gv, "percent") : (u === "dollars" ? "$" + compact(gv) : compact(gv)) }); }
             b.gridDown = b.grid.slice().reverse();
             var every = n <= 5 ? 1 : Math.ceil(n / 5);
             pers.forEach(function (p, i) { if ((i % every === 0 && i < n - 1 - every / 2) || i === n - 1) b.xt.push({ pct: (X(i) / W * 100).toFixed(2), label: shortPeriod(p), style: "position: absolute; top: 0; left: " + (X(i) / W * 100).toFixed(2) + "%; transform: translateX(" + (i === 0 ? "0" : i === n - 1 ? "-100%" : "-50%") + "); white-space: nowrap" }); });
@@ -2066,11 +2068,11 @@ A card with none of these shows the county's value alone.</li>
             if (caSer) caSer.forEach(function (v, i) { if (typeof v === "number") b.caPts.push({ x: X(i).toFixed(1), y: Y(v).toFixed(1), tip: "California, " + pers[i] + ": " + fmtVal(v, u) }); });
             b.yLabel = u === "percent" ? "Percent" : (u === "count" ? "Count" : u.charAt(0).toUpperCase() + u.slice(1));
             var fi = -1, li = -1; ser.forEach(function (v, i) { if (typeof v === "number") { if (fi < 0) fi = i; li = i; } });
-            if (li >= 0) { b.lastX = X(li); b.lastY = Y(ser[li]); b.lastLabel = fmtVal(ser[li], u); var above = Y(ser[li]) > 22; b.lastStyle = "position: absolute; left: " + (X(li) / W * 100).toFixed(2) + "%; top: " + (Y(ser[li]) / H * 100).toFixed(2) + "%; transform: translate(" + (li === n - 1 ? "-100%" : "-50%") + ", " + (above ? "calc(-100% - 6px)" : "8px") + "); font-size: 11px; font-weight: 700; color: #02784d; white-space: nowrap; pointer-events: none"; }
+            if (li >= 0) { b.lastX = X(li); b.lastY = Y(ser[li]); b.lastLabel = fmtVal(ser[li], u); var above = Y(ser[li]) > 12; b.lastStyle = "position: absolute; left: " + (X(li) / W * 100).toFixed(2) + "%; top: " + (Y(ser[li]) / H * 100).toFixed(2) + "%; transform: translate(" + (li === n - 1 ? "-100%" : "-50%") + ", " + (above ? "calc(-100% - 6px)" : "8px") + "); font-size: 11px; font-weight: 700; color: #02784d; white-space: nowrap; pointer-events: none"; }
             b.trendStart = fi >= 0 ? pers[fi] + ": " + fmtVal(ser[fi], u) : "";
             b.trendEnd = li >= 0 ? pers[li] + ": " + fmtVal(ser[li], u) : "";
             b.trendAria = "Line chart of " + m.l + " for " + county + " County from " + b.trendStart + " to " + b.trendEnd + (b.trendHasCa ? ", with California for comparison" : "");
-            b.trendNote = ser.some(function (v) { return v === null; }) ? "Gaps mark years with no published data." : "";
+            b.trendNote = hadGap ? "Gaps mark years with no published data." : "";
             if (YR && m.t.p.length > n) b.trendNote = (b.trendNote ? b.trendNote + " " : "") + "Showing " + n + " of " + m.t.p.length + " published periods for " + rangeText() + ".";
             if (m.cn && m.cn[county]) b.trendNote = (b.trendNote ? b.trendNote + " " : "") + m.cn[county];
           }
