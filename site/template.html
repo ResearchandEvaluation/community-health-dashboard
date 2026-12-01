@@ -1950,6 +1950,7 @@ A card with none of these shows the county's value alone.</li>
       cde: "Not yet loaded in this prototype. The California Department of Education file server is not yet on PHIL's allowed domains list.",
       cdph: "Not yet loaded in this prototype. The California Department of Public Health website has a security certificate error that blocks automated downloads."
     };
+    function moeOf(m, c) { var e = m && m.me ? m.me[c] : null; return typeof e === "number" ? " (\u00b1" + e.toFixed(1) + ")" : ""; }
     function fmtVal(v, u) {
       if (typeof v !== "number") return v === "suppressed" ? "Suppressed" : "Not published";
       if (u === "percent") return (Math.round(v * 10) / 10).toFixed(1) + "%";
@@ -2089,7 +2090,7 @@ A card with none of these shows the county's value alone.</li>
         var mx = Math.max(typeof cv === "number" ? cv : 0, typeof ca === "number" ? ca : 0) * 1.1 || 1;
         var unitTxt = u === "percent" ? "" : unitWord(u);
         base.isBars = true;
-        base.bars.push({ label: county + " County", value: fmtVal(cv, u) + (typeof cv === "number" ? unitTxt : ""), barStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #02784d; width: " + (typeof cv === "number" ? cv / mx * 100 : 0).toFixed(1) + "%" });
+        base.bars.push({ label: county + " County", value: fmtVal(cv, u) + (typeof cv === "number" ? unitTxt + moeOf(m, county) : ""), barStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #02784d; width: " + (typeof cv === "number" ? cv / mx * 100 : 0).toFixed(1) + "%" });
         if (typeof ca === "number") base.bars.push({ label: m.cs ? "California (" + m.cs + ")" : "California", value: fmtVal(ca, u) + unitTxt, barStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #1f6f95; width: " + (ca / mx * 100).toFixed(1) + "%" });
         base.title = m.l + ": " + county + " County " + fmtVal(cv, u) + (typeof ca === "number" ? ", California " + fmtVal(ca, u) : "");
         return base;
@@ -2164,7 +2165,7 @@ A card with none of these shows the county's value alone.</li>
             var cmpT = jr ? jr.text : jc ? jc.text : "", cmpS = jr ? jr.style : jc ? jc.style : "";
             var wordU = (u === "percent" || u === "count" || u === "dollars") ? "" : unitWord(u);
             var rid = k + ":" + mi, off = !!pOffM[rid];
-            rows.push({ name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU : ""),
+            rows.push({ name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU + moeOf(m, gCounty) : ""),
               ca: typeof m.ca === "number" ? fmtVal(m.ca, u) + wordU + (m.cs ? "*" : "") : "Not in this dataset", cmp: cmpT, cmpStyle: cmpS, hasCmp: !!cmpT, src: m.s || "", hasSrc: !!m.s, srcName: IND[k].publisher,
               on: !off, rowClass: off ? "phil-prow phil-noprint" : "phil-prow", rowStyle: off ? "opacity: 0.45;" : "",
               toggleLabel: off ? "Include" : "Remove", toggleStyle: "min-height: 28px; padding: 2px 10px; border-radius: 999px; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; " + (off ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #526c87; border: 1px solid #c9d3dd;"),
@@ -2570,7 +2571,7 @@ A card with none of these shows the county's value alone.</li>
       var bar = function (v, col) { return "display: block; height: 100%; border-radius: 0 4px 4px 0; background: " + col + "; width: " + (typeof v === "number" ? v / mx * 100 : 0).toFixed(1) + "%"; };
       return { topic: TOPICS[c.tab].title, label: c.label, value: fv(cv), period: m.p + " · " + IND[c.key].publisher.replace(/ \([A-Z]+\)$/, ""),
         hasPill: !!(jc || jr), pill: jc ? jc.text : jr ? jr.text : "", pillStyle: jc ? jc.style : jr ? jr.style : "",
-        isBars: !!jc, bars: jc ? [{ label: gCounty, value: fv(cv), style: bar(cv, "#02784d") }, { label: "California", value: fv(m.ca), style: bar(m.ca, "#1f6f95") }] : [],
+        isBars: !!jc, bars: jc ? [{ label: gCounty, value: fv(cv) + (typeof cv === "number" ? moeOf(m, gCounty) : ""), style: bar(cv, "#02784d") }, { label: "California", value: fv(m.ca), style: bar(m.ca, "#1f6f95") }] : [],
         isRank: !jc && !!jr, dots: (!jc && jr) ? strip(cv, m.all, jr.tone) : [], rankLow: m.all ? "Lowest: " + fv(m.all[0]) : "", rankHigh: m.all ? "Highest: " + fv(m.all[m.all.length - 1]) : "",
         pick: go(c.tab) };
     }).filter(function (x) { return x; });
