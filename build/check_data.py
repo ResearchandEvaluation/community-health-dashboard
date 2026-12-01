@@ -39,6 +39,8 @@ for key in EXPECTED:
         missing = [c for c in COUNTIES if c not in m["values"]]
         if missing: problems.append(f"{key}[{i}]: missing counties {missing}")
         if all(v is None for v in m["values"].values()): problems.append(f"{key}[{i}]: all values empty")
+        codes = [c for c, v in m["values"].items() if isinstance(v, (int, float)) and v <= -100000000]
+        if codes: problems.append(f"{key}[{i}]: Census Bureau code in place of a value for {codes}")
         if old and i < len(old["measures"]):
             op, np_ = str(old["measures"][i].get("period") or ""), str(m.get("period") or "")
             if op and np_ and np_ < op and op[:4].isdigit() and np_[:4].isdigit(): problems.append(f"{key}[{i}]: period went backwards {op} -> {np_}")
