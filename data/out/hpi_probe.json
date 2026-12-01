@@ -1441,7 +1441,7 @@
  },
  "hpiscore/tracts": {
   "n": 8790,
-  "kept": 3683,
+  "kept": 3684,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -1538,7 +1538,7 @@
  },
  "education/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -1635,7 +1635,7 @@
  },
  "economic/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -1732,7 +1732,7 @@
  },
  "neighborhood/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -1829,7 +1829,7 @@
  },
  "social/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -1926,7 +1926,7 @@
  },
  "housing/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -2023,7 +2023,7 @@
  },
  "transportation/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -2120,7 +2120,7 @@
  },
  "clean_enviro/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -2217,7 +2217,7 @@
  },
  "healthcareaccess/tracts": {
   "n": 9104,
-  "kept": 3820,
+  "kept": 3821,
   "geoidField": "geoid",
   "fields": [
    "geoid",
@@ -2254,9 +2254,9 @@
  },
  "hpiscore/tracts/geojson": {
   "n": 8790,
-  "kept": 3683,
+  "kept": 3684,
   "geoidField": "geoid",
-  "bytesKept": 4883694,
+  "bytesKept": 4899875,
   "properties": [
    "geoid",
    "name",
@@ -2269,5 +2269,5 @@
   ],
   "geometryType": "MultiPolygon"
  },
- "_pulled": "2026-11-29"
+ "_pulled": "2026-12-01"
 }

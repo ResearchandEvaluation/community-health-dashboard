@@ -33,6 +33,9 @@
   "Siskiyou": {
     "Partnership HealthPlan of California": 17153
   },
+  "Sierra": {
+    "Partnership HealthPlan of California": 792
+  },
   "Los Angeles": {
     "Health Net Community Solutions": 1061441,
     "Kaiser Permanente": 343954,
@@ -52,8 +55,8 @@
     "Seen Health (PACE)": 309,
     "Vista Community Clinic PACE (PACE)": "suppressed",
     "AIDS Healthcare Foundation (Primary Care Case Management)": 815,
-    "SCAN Health Plan (SCAN)": 13147,
-    "SCAN Health Plan (SCAN) (row 2)": 1779,
+    "SCAN Health Plan (SCAN)": 1779,
+    "SCAN Health Plan (SCAN) (row 2)": 13147,
     "AltaMed Health Sr. Buena Care (Special Project)": 4974,
     "Brandman Centers for Senior Care (Special Project)": 476
   },

@@ -18,6 +18,7 @@
         "Tehama": 43.46,
         "Trinity": 50,
         "Siskiyou": 56.73,
+        "Sierra": "suppressed",
         "Los Angeles": 28.81,
         "San Bernardino": 33.42,
         "Sonoma": 38,
@@ -29,7 +30,7 @@
       "california": 37.07,
       "california_source": "published",
       "higher_is_worse": false,
-      "note": "DHCS Behavioral Health Transformation measure BH-15 under the goal 'Reduce Untreated Behavioral Health Conditions', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row.",
+      "note": "DHCS Behavioral Health Transformation measure BH-15 under the goal 'Reduce Untreated Behavioral Health Conditions', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 1 of the dashboard counties for small numbers.",
       "source_url": "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/cd6336be-070d-4045-a2ed-6501f636cb80"
     },
     {
@@ -49,6 +50,7 @@
         "Tehama": 29.57,
         "Trinity": 39.47,
         "Siskiyou": 38.03,
+        "Sierra": "suppressed",
         "Los Angeles": 21.08,
         "San Bernardino": 27.05,
         "Sonoma": 25.53,
@@ -60,7 +62,7 @@
       "california": 26.91,
       "california_source": "published",
       "higher_is_worse": false,
-      "note": "DHCS Behavioral Health Transformation measure BH-14 under the goal 'Reduce Untreated Behavioral Health Conditions', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row.",
+      "note": "DHCS Behavioral Health Transformation measure BH-14 under the goal 'Reduce Untreated Behavioral Health Conditions', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 1 of the dashboard counties for small numbers.",
       "source_url": "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/cd6336be-070d-4045-a2ed-6501f636cb80"
     },
     {
@@ -80,6 +82,7 @@
         "Tehama": 42.62,
         "Trinity": "suppressed",
         "Siskiyou": "suppressed",
+        "Sierra": 0,
         "Los Angeles": 34.46,
         "San Bernardino": 34.56,
         "Sonoma": 54.87,
@@ -111,6 +114,7 @@
         "Tehama": 38.09,
         "Trinity": 42.42,
         "Siskiyou": 31.91,
+        "Sierra": "suppressed",
         "Los Angeles": 38.9,
         "San Bernardino": 34.97,
         "Sonoma": 33.65,
@@ -122,7 +126,7 @@
       "california": 37.67,
       "california_source": "published",
       "higher_is_worse": false,
-      "note": "DHCS Behavioral Health Transformation measure BH-3 under the goal 'Improve Access to Care', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row.",
+      "note": "DHCS Behavioral Health Transformation measure BH-3 under the goal 'Improve Access to Care', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 1 of the dashboard counties for small numbers.",
       "source_url": "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/cd6336be-070d-4045-a2ed-6501f636cb80"
     },
     {
@@ -142,6 +146,7 @@
         "Tehama": 69.25,
         "Trinity": 71.19,
         "Siskiyou": 73.47,
+        "Sierra": 58.06,
         "Los Angeles": 69.72,
         "San Bernardino": 72.65,
         "Sonoma": 73.41,
@@ -173,6 +178,7 @@
         "Tehama": 46.66,
         "Trinity": 53.05,
         "Siskiyou": 53.57,
+        "Sierra": 33.33,
         "Los Angeles": 49.66,
         "San Bernardino": 50.02,
         "Sonoma": 48.35,
@@ -204,6 +210,7 @@
         "Tehama": 30.56,
         "Trinity": 9.6,
         "Siskiyou": 10.46,
+        "Sierra": "suppressed",
         "Los Angeles": 33.29,
         "San Bernardino": 36.57,
         "Sonoma": 19.14,
@@ -215,7 +222,7 @@
       "california": 27.09,
       "california_source": "published",
       "higher_is_worse": false,
-      "note": "DHCS Behavioral Health Transformation measure HO-2 under the goal 'Reduce Homelessness', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row.",
+      "note": "DHCS Behavioral Health Transformation measure HO-2 under the goal 'Reduce Homelessness', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 1 of the dashboard counties for small numbers.",
       "source_url": "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/cd6336be-070d-4045-a2ed-6501f636cb80"
     },
     {
@@ -235,6 +242,7 @@
         "Tehama": 184.63,
         "Trinity": 217.71,
         "Siskiyou": 210.31,
+        "Sierra": "suppressed",
         "Los Angeles": 135.54,
         "San Bernardino": 163.61,
         "Sonoma": 96.73,
@@ -246,7 +254,7 @@
       "california": 116.47,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "DHCS Behavioral Health Transformation measure RC-1 under the goal 'Reduce Removal of Children From Home', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a rate per 10,000. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row.",
+      "note": "DHCS Behavioral Health Transformation measure RC-1 under the goal 'Reduce Removal of Children From Home', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a rate per 10,000. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 1 of the dashboard counties for small numbers.",
       "source_url": "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/cd6336be-070d-4045-a2ed-6501f636cb80"
     },
     {
@@ -266,6 +274,7 @@
         "Tehama": 22.73,
         "Trinity": 29.27,
         "Siskiyou": 28.89,
+        "Sierra": "suppressed",
         "Los Angeles": 48.81,
         "San Bernardino": 48.18,
         "Sonoma": 26.05,
@@ -277,7 +286,7 @@
       "california": 41.05,
       "california_source": "published",
       "higher_is_worse": false,
-      "note": "DHCS Behavioral Health Transformation measure RC-2 under the goal 'Reduce Removal of Children From Home', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 1 of the dashboard counties for small numbers.",
+      "note": "DHCS Behavioral Health Transformation measure RC-2 under the goal 'Reduce Removal of Children From Home', published in the Behavioral Health Public County Profile Performance file for FY 2024-25 as a percent. Sutter County value is the combined Sutter-Yuba behavioral health county value. California value is the DHCS 'State' row. DHCS suppressed 2 of the dashboard counties for small numbers.",
       "source_url": "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/cd6336be-070d-4045-a2ed-6501f636cb80"
     }
   ]

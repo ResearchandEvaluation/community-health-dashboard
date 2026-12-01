@@ -18,6 +18,7 @@
         "Tehama": 27.7,
         "Trinity": 30.2,
         "Siskiyou": 29.8,
+        "Sierra": 23.3,
         "Los Angeles": 8.0,
         "San Bernardino": 11.0,
         "Sonoma": 13.7,
@@ -29,7 +30,7 @@
       "california": 10.0,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "Published age-adjusted death rate from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to suicide by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Del Norte, Glenn, Trinity. California value is the statewide rate published in the same CDPH table. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Rates flagged unreliable in earlier periods: 2017 to 2019: Colusa, Del Norte, Glenn, Trinity; 2018 to 2020: Colusa, Del Norte, Glenn, Trinity; 2019 to 2021: Colusa, Glenn, Trinity; 2020 to 2022: Colusa, Del Norte, Glenn, Trinity.",
+      "note": "Published age-adjusted death rate from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to suicide by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Del Norte, Glenn, Trinity, Sierra. California value is the statewide rate published in the same CDPH table. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Rates flagged unreliable in earlier periods: 2017 to 2019: Colusa, Del Norte, Glenn, Trinity, Sierra; 2018 to 2020: Colusa, Del Norte, Glenn, Trinity, Sierra; 2019 to 2021: Colusa, Glenn, Trinity, Sierra; 2020 to 2022: Colusa, Del Norte, Glenn, Trinity, Sierra.",
       "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
       "trend": {
         "periods": [
@@ -116,6 +117,13 @@
             28.7,
             26.6,
             29.8
+          ],
+          "Sierra": [
+            24.3,
+            26.8,
+            20.6,
+            20.5,
+            23.3
           ],
           "Los Angeles": [
             8.3,

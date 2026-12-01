@@ -18,6 +18,7 @@
         "Tehama": 40.4,
         "Trinity": 39.4,
         "Siskiyou": 33.7,
+        "Sierra": null,
         "Los Angeles": 39.0,
         "San Bernardino": 41.9,
         "Sonoma": 32.5,
@@ -29,7 +30,7 @@
       "california": 36.3,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "Published by the California Department of Public Health (CDPH) California Breathing Asthma Program from Department of Health Care Access and Information (HCAI) emergency department records, calendar years 2016 to 2023. Rates are age-adjusted per 10,000 residents and count visits with a primary diagnosis of asthma, so one person with several visits is counted each time. The 2015 rate is left out of the trend because asthma coding changed from ICD-9-CM to ICD-10-CM on October 1, 2015 and CDPH advises against comparing across that change. Suppressed cells are withheld by the publisher under data de-identification guidelines; cells the publisher marks as statistically unstable are shown as null.",
+      "note": "Published by the California Department of Public Health (CDPH) California Breathing Asthma Program from Department of Health Care Access and Information (HCAI) emergency department records, calendar years 2016 to 2023. Rates are age-adjusted per 10,000 residents and count visits with a primary diagnosis of asthma, so one person with several visits is counted each time. The 2015 rate is left out of the trend because asthma coding changed from ICD-9-CM to ICD-10-CM on October 1, 2015 and CDPH advises against comparing across that change. Suppressed cells are withheld by the publisher under data de-identification guidelines; cells the publisher marks as statistically unstable are shown as null. Publisher comments on cells in this measure: Sierra 2016: Rate not available due to statistical instability; Sierra 2017: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2019: Rate not available due to statistical instability; Sierra 2020: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2021: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2022: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2023: Rate not available due to statistical instability.",
       "source_url": "https://data.chhs.ca.gov/dataset/asthma-emergency-department-visit-rates/resource/94d84508-8046-40a7-b8d9-0ed73b13b697",
       "trend": {
         "periods": [
@@ -153,6 +154,16 @@
             27.7,
             33.7
           ],
+          "Sierra": [
+            null,
+            "suppressed",
+            52.5,
+            null,
+            "suppressed",
+            "suppressed",
+            "suppressed",
+            null
+          ],
           "Los Angeles": [
             51.5,
             50.0,
@@ -253,6 +264,7 @@
         "Tehama": 62.8,
         "Trinity": 56.4,
         "Siskiyou": 41.3,
+        "Sierra": "suppressed",
         "Los Angeles": 64.8,
         "San Bernardino": 60.8,
         "Sonoma": 54.2,
@@ -264,7 +276,7 @@
       "california": 59.4,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "Published by the California Department of Public Health (CDPH) California Breathing Asthma Program from Department of Health Care Access and Information (HCAI) emergency department records, calendar years 2016 to 2023. Rates are age-adjusted per 10,000 residents and count visits with a primary diagnosis of asthma, so one person with several visits is counted each time. The 2015 rate is left out of the trend because asthma coding changed from ICD-9-CM to ICD-10-CM on October 1, 2015 and CDPH advises against comparing across that change. Suppressed cells are withheld by the publisher under data de-identification guidelines; cells the publisher marks as statistically unstable are shown as null. Publisher comments on cells in this measure: Trinity 2017: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2020: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2021: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2022: Count and rate suppressed in accordance with data de-identification guidelines.",
+      "note": "Published by the California Department of Public Health (CDPH) California Breathing Asthma Program from Department of Health Care Access and Information (HCAI) emergency department records, calendar years 2016 to 2023. Rates are age-adjusted per 10,000 residents and count visits with a primary diagnosis of asthma, so one person with several visits is counted each time. The 2015 rate is left out of the trend because asthma coding changed from ICD-9-CM to ICD-10-CM on October 1, 2015 and CDPH advises against comparing across that change. Suppressed cells are withheld by the publisher under data de-identification guidelines; cells the publisher marks as statistically unstable are shown as null. Publisher comments on cells in this measure: Sierra 2016: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2018: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2019: Count and rate suppressed in accordance with data de-identification guidelines; Sierra 2023: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2017: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2020: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2021: Count and rate suppressed in accordance with data de-identification guidelines; Trinity 2022: Count and rate suppressed in accordance with data de-identification guidelines.",
       "source_url": "https://data.chhs.ca.gov/dataset/asthma-emergency-department-visit-rates/resource/94d84508-8046-40a7-b8d9-0ed73b13b697",
       "trend": {
         "periods": [
@@ -387,6 +399,16 @@
             25.4,
             30.2,
             41.3
+          ],
+          "Sierra": [
+            "suppressed",
+            0.0,
+            "suppressed",
+            "suppressed",
+            0.0,
+            0.0,
+            0.0,
+            "suppressed"
           ],
           "Los Angeles": [
             88.5,

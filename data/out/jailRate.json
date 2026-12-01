@@ -18,6 +18,7 @@
     "Tehama": 244.49,
     "Trinity": 579.32,
     "Siskiyou": 445.79,
+    "Sierra": null,
     "Los Angeles": 189.36,
     "San Bernardino": 291.84,
     "Sonoma": 219.39,
@@ -210,6 +211,16 @@
       361.47,
       407.94,
       445.79
+     ],
+     "Sierra": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
      ],
      "Los Angeles": [
       241.87,

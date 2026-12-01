@@ -165,6 +165,23 @@
         "Housing Intervention": "23%"
       }
     },
+    "Sierra": {
+      "goal": "Care experience",
+      "approved": "9-Jul-26",
+      "submitted": "23-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [
+        "Assertive Community Treatment",
+        "Forensic Assertive Community Treatment",
+        "Individual Placement and Support"
+      ],
+      "hi_exemption": {
+        "share of funds to Housing Interventions": "5",
+        "remaining share to Behavioral Health Services and Supports": "25",
+        "remaining share to Full Service Partnerships": "0"
+      },
+      "transfers": {}
+    },
     "Los Angeles": {
       "goal": "Engagement in school",
       "approved": "6-Jul-26",

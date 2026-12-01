@@ -18,6 +18,7 @@
         "Tehama": 23.6,
         "Trinity": 23.8,
         "Siskiyou": 14.9,
+        "Sierra": "suppressed",
         "Los Angeles": 7.6,
         "San Bernardino": 11.5,
         "Sonoma": 6.9,
@@ -29,7 +30,7 @@
       "california": 8.9,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "Published age-specific birth rate from the California Department of Public Health (CDPH) County Health Status Profiles 2025, births to adolescent mothers ages 15 to 19 by county of residence, based on the average annual number of births 2021 to 2023 and the 2022 female population ages 15 to 19. California value is the statewide rate published in the same CDPH table. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of births, and each edition uses the population estimates current when it was published. Rates flagged unreliable in earlier periods: 2018 to 2020: Trinity; 2019 to 2021: Trinity; 2020 to 2022: Trinity.",
+      "note": "Published age-specific birth rate from the California Department of Public Health (CDPH) County Health Status Profiles 2025, births to adolescent mothers ages 15 to 19 by county of residence, based on the average annual number of births 2021 to 2023 and the 2022 female population ages 15 to 19. CDPH suppressed the value for Sierra. California value is the statewide rate published in the same CDPH table. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of births, and each edition uses the population estimates current when it was published. Rates flagged unreliable in earlier periods: 2018 to 2020: Trinity; 2019 to 2021: Trinity; 2020 to 2022: Trinity.",
       "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
       "trend": {
         "periods": [
@@ -116,6 +117,13 @@
             14.7,
             14.5,
             14.9
+          ],
+          "Sierra": [
+            "suppressed",
+            "suppressed",
+            "suppressed",
+            "suppressed",
+            "suppressed"
           ],
           "Los Angeles": [
             12.0,

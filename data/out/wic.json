@@ -18,6 +18,7 @@
         "Tehama": 186,
         "Trinity": 17,
         "Siskiyou": 81,
+        "Sierra": null,
         "Los Angeles": 20548,
         "San Bernardino": 5463,
         "Sonoma": 554,
@@ -129,6 +130,14 @@
             77,
             81
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             25282,
             18608,
@@ -213,6 +222,7 @@
         "Tehama": 245,
         "Trinity": 40,
         "Siskiyou": 83,
+        "Sierra": null,
         "Los Angeles": 23949,
         "San Bernardino": 5867,
         "Sonoma": 995,
@@ -324,6 +334,14 @@
             91,
             83
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             20056,
             19448,
@@ -408,6 +426,7 @@
         "Tehama": 89,
         "Trinity": "suppressed",
         "Siskiyou": 30,
+        "Sierra": null,
         "Los Angeles": 11236,
         "San Bernardino": 3656,
         "Sonoma": 228,
@@ -519,6 +538,14 @@
             29,
             30
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             15714,
             14927,
@@ -603,6 +630,7 @@
         "Tehama": 445,
         "Trinity": 56,
         "Siskiyou": 155,
+        "Sierra": null,
         "Los Angeles": 47396,
         "San Bernardino": 13751,
         "Sonoma": 1455,
@@ -714,6 +742,14 @@
             171,
             155
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             60004,
             50192,
@@ -798,6 +834,7 @@
         "Tehama": 459,
         "Trinity": 62,
         "Siskiyou": 159,
+        "Sierra": null,
         "Los Angeles": 45030,
         "San Bernardino": 12075,
         "Sonoma": 1374,
@@ -909,6 +946,14 @@
             187,
             159
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             45121,
             49947,
@@ -993,6 +1038,7 @@
         "Tehama": 394,
         "Trinity": 62,
         "Siskiyou": 147,
+        "Sierra": null,
         "Los Angeles": 43051,
         "San Bernardino": 10751,
         "Sonoma": 1220,
@@ -1104,6 +1150,14 @@
             134,
             147
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             45040,
             43459,
@@ -1188,6 +1242,7 @@
         "Tehama": 338,
         "Trinity": 53,
         "Siskiyou": 128,
+        "Sierra": null,
         "Los Angeles": 40459,
         "San Bernardino": 10002,
         "Sonoma": 1084,
@@ -1299,6 +1354,14 @@
             115,
             128
           ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
           "Los Angeles": [
             42850,
             41652,
@@ -1383,6 +1446,7 @@
         "Tehama": 316,
         "Trinity": 45,
         "Siskiyou": 97,
+        "Sierra": null,
         "Los Angeles": 40544,
         "San Bernardino": 9454,
         "Sonoma": 1065,
@@ -1493,6 +1557,14 @@
             112,
             137,
             97
+          ],
+          "Sierra": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
           ],
           "Los Angeles": [
             44452,

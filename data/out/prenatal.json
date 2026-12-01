@@ -18,6 +18,7 @@
         "Tehama": 71.3,
         "Trinity": 66.7,
         "Siskiyou": 82.4,
+        "Sierra": 81.0,
         "Los Angeles": 87.1,
         "San Bernardino": 84.7,
         "Sonoma": 89.5,
@@ -118,6 +119,13 @@
             83.1,
             83.0,
             82.4
+          ],
+          "Sierra": [
+            70.1,
+            70.0,
+            78.6,
+            83.6,
+            81.0
           ],
           "Los Angeles": [
             85.7,
