@@ -56,10 +56,11 @@ def main():
          "source_url": newest_url, "all_ca_counties": all58,
          "trend": {"periods": per, "values": {c: [d.get("ALL:" + c) for _, d, _ in found] for c in cde.COUNTIES},
                    "california": [d.get("California") for _, d, _ in found]}}
-    # A county rate published as 0.0 for a year with students in the cohort gets a note that restates CDE's published counts.
-    notes = {}
+    # A county rate published as 0.0 for a year with students in the cohort is left off that county's trend line and gets a
+    # note that restates CDE's published counts for that year.
+    notes, skip = {}, {}
     for c in cde.COUNTIES:
-        parts = []
+        parts, years = [], []
         for (_, d, _), p in zip(found, per):
             n = d.get("N:" + c)
             if d.get("ALL:" + c) == 0 and n and isinstance(n[0], float) and n[0] > 0 and isinstance(n[1], float):
@@ -68,9 +69,15 @@ def main():
                 if isinstance(n[2], float):
                     t += f" and {n[2]:,.0f} students still enrolled"
                 parts.append(t + ".")
+                years.append(p)
+        if len(parts) == 1:
+            parts[0] = parts[0].replace("For the " + years[0] + " school year,", "For that year,", 1)
         if parts:
-            notes[c] = " ".join(parts)
+            notes[c] = ("The trend line leaves out the " + " and ".join(years) + " school year" + ("s" if len(years) > 1 else "")
+                        + ". " + " ".join(parts))
+            skip[c] = years
     m["county_notes"] = notes
+    m["trend_skip"] = skip
     json.dump({"key": "cdeGrad", "measures": [m]}, open(os.path.join(OUT, "cdeGrad.json"), "w"), indent=1)
     print("wrote cdeGrad", per[-1], vals.get("Lake"))
 
