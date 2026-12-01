@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "Table S1701, population for whom poverty status is determined.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1701_C03_001E,S1701_C03_002E,S1701_C03_003E&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1701_C03_001E,S1701_C03_002E,S1701_C03_003E&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 0.9,
+        "Colusa": 3.0,
+        "Del Norte": 2.4,
+        "Glenn": 3.1,
+        "Humboldt": 1.2,
+        "Lake": 1.6,
+        "Mendocino": 1.7,
+        "Shasta": 1.2,
+        "Tehama": 1.7,
+        "Trinity": 4.8,
+        "Sierra": 3.8,
+        "Siskiyou": 1.8,
+        "Los Angeles": 0.2,
+        "San Bernardino": 0.4,
+        "Sonoma": 0.6,
+        "Marin": 0.7,
+        "Sutter": 1.8,
+        "Napa": 1.0,
+        "Alameda": 0.3
+      }
     },
     {
       "id": "uninsured",
@@ -63,7 +84,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "Table S2701, percent uninsured.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2701_C05_001E&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2701_C05_001E&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 0.6,
+        "Colusa": 2.1,
+        "Del Norte": 1.3,
+        "Glenn": 1.7,
+        "Humboldt": 0.6,
+        "Lake": 1.1,
+        "Mendocino": 0.8,
+        "Shasta": 0.6,
+        "Tehama": 1.0,
+        "Trinity": 3.1,
+        "Sierra": 5.5,
+        "Siskiyou": 0.9,
+        "Los Angeles": 0.1,
+        "San Bernardino": 0.2,
+        "Sonoma": 0.4,
+        "Marin": 0.4,
+        "Sutter": 0.9,
+        "Napa": 0.7,
+        "Alameda": 0.2
+      }
     }
   ],
   "geo_note": ""

@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": null,
       "note": "American Community Survey (ACS) 5-year estimates, table S2704. Medicaid/means-tested public coverage includes Medi-Cal and other means-tested public health coverage, alone or in combination with other coverage, as reported by survey respondents. The Census Bureau publishes this measure for the under 19 age group.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2704_C03_006E,S2704_C03_006M,S2704_C03_007E,S2704_C03_007M&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2704_C03_006E,S2704_C03_006M,S2704_C03_007E,S2704_C03_007M&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 2.9,
+        "Colusa": 6.1,
+        "Del Norte": 7.4,
+        "Glenn": 5.8,
+        "Humboldt": 3.5,
+        "Lake": 4.3,
+        "Mendocino": 4.3,
+        "Shasta": 3.0,
+        "Tehama": 4.1,
+        "Trinity": 13.3,
+        "Sierra": 20.9,
+        "Siskiyou": 4.1,
+        "Los Angeles": 0.5,
+        "San Bernardino": 1.0,
+        "Sonoma": 1.7,
+        "Marin": 1.7,
+        "Sutter": 3.6,
+        "Napa": 3.1,
+        "Alameda": 0.9
+      }
     }
   ]
 }

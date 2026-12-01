@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "American Community Survey (ACS) 5-year estimates, data profile DP04. Percent of occupied housing units with no vehicles available, as published.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/profile?get=NAME,DP04_0058PE,DP04_0058PM&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/profile?get=NAME,DP04_0058PE,DP04_0058PM&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 0.6,
+        "Colusa": 2.0,
+        "Del Norte": 2.3,
+        "Glenn": 1.2,
+        "Humboldt": 1.0,
+        "Lake": 1.2,
+        "Mendocino": 1.3,
+        "Shasta": 0.8,
+        "Tehama": 1.3,
+        "Trinity": 2.8,
+        "Sierra": 5.9,
+        "Siskiyou": 1.2,
+        "Los Angeles": 0.1,
+        "San Bernardino": 0.2,
+        "Sonoma": 0.4,
+        "Marin": 0.6,
+        "Sutter": 1.1,
+        "Napa": 1.2,
+        "Alameda": 0.3
+      }
     }
   ],
   "geo_note": ""

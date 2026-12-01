@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "Table S1701, children under 5 for whom poverty status is determined. The Census Bureau publishes this age group directly.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1701_C03_001E,S1701_C03_002E,S1701_C03_003E&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1701_C03_001E,S1701_C03_002E,S1701_C03_003E&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 4.2,
+        "Colusa": 8.3,
+        "Del Norte": 7.4,
+        "Glenn": 10.5,
+        "Humboldt": 4.0,
+        "Lake": 7.8,
+        "Mendocino": 6.9,
+        "Shasta": 4.5,
+        "Tehama": 7.7,
+        "Trinity": 6.1,
+        "Sierra": null,
+        "Siskiyou": 7.1,
+        "Los Angeles": 0.7,
+        "San Bernardino": 1.2,
+        "Sonoma": 2.3,
+        "Marin": 2.5,
+        "Sutter": 5.4,
+        "Napa": 6.0,
+        "Alameda": 1.0
+      }
     }
   ],
   "geo_note": ""

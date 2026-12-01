@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "Table S2701, percent uninsured among children under 6 in the civilian noninstitutionalized population.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2701_C05_001E&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2701_C05_001E&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 2.0,
+        "Colusa": 3.7,
+        "Del Norte": 3.0,
+        "Glenn": 5.1,
+        "Humboldt": 1.4,
+        "Lake": 1.4,
+        "Mendocino": 2.4,
+        "Shasta": 2.0,
+        "Tehama": 1.7,
+        "Trinity": 11.3,
+        "Sierra": null,
+        "Siskiyou": 3.1,
+        "Los Angeles": 0.2,
+        "San Bernardino": 0.5,
+        "Sonoma": 0.8,
+        "Marin": 2.1,
+        "Sutter": 2.7,
+        "Napa": 2.9,
+        "Alameda": 0.4
+      }
     }
   ],
   "geo_note": ""

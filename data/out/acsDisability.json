@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": null,
       "note": "American Community Survey (ACS) 5-year estimates, subject table S1810. Percent of the total civilian noninstitutionalized population with a disability, as published.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1810_C03_001E,S1810_C03_001M&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1810_C03_001E,S1810_C03_001M&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 0.6,
+        "Colusa": 1.4,
+        "Del Norte": 2.1,
+        "Glenn": 1.7,
+        "Humboldt": 0.9,
+        "Lake": 1.3,
+        "Mendocino": 1.3,
+        "Shasta": 0.8,
+        "Tehama": 1.6,
+        "Trinity": 3.8,
+        "Sierra": 5.2,
+        "Siskiyou": 1.2,
+        "Los Angeles": 0.1,
+        "San Bernardino": 0.2,
+        "Sonoma": 0.4,
+        "Marin": 0.5,
+        "Sutter": 1.1,
+        "Napa": 0.9,
+        "Alameda": 0.2
+      }
     }
   ],
   "geo_note": ""

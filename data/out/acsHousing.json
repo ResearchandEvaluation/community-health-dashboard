@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "American Community Survey (ACS) 5-year estimates, data profile DP04. Percent of occupied units paying rent (excluding units where the ratio cannot be computed) whose gross rent is 35.0 percent or more of household income. The Census Bureau publishes rent burden in bands and does not publish a single 30 percent or more percent in this table, so the published 35.0 percent or more band is shown.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/profile?get=NAME,DP04_0142PE,DP04_0142PM&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/profile?get=NAME,DP04_0142PE,DP04_0142PM&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 2.6,
+        "Colusa": 8.8,
+        "Del Norte": 8.2,
+        "Glenn": 6.4,
+        "Humboldt": 2.6,
+        "Lake": 5.6,
+        "Mendocino": 4.5,
+        "Shasta": 2.1,
+        "Tehama": 4.4,
+        "Trinity": 12.9,
+        "Sierra": 17.6,
+        "Siskiyou": 5.4,
+        "Los Angeles": 0.3,
+        "San Bernardino": 0.8,
+        "Sonoma": 1.7,
+        "Marin": 2.2,
+        "Sutter": 4.3,
+        "Napa": 3.0,
+        "Alameda": 0.9
+      }
     },
     {
       "id": "owner_mortgage_35pct_or_more",
@@ -63,7 +84,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "American Community Survey (ACS) 5-year estimates, data profile DP04. Percent of owner-occupied housing units with a mortgage (excluding units where the ratio cannot be computed) whose selected monthly owner costs are 35.0 percent or more of household income. The Census Bureau publishes owner cost burden in bands and does not publish a single 30 percent or more percent for units with a mortgage, so the published 35.0 percent or more band is shown.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/profile?get=NAME,DP04_0115PE,DP04_0115PM&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/profile?get=NAME,DP04_0115PE,DP04_0115PM&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 2.1,
+        "Colusa": 14.9,
+        "Del Norte": 4.2,
+        "Glenn": 4.3,
+        "Humboldt": 2.9,
+        "Lake": 3.7,
+        "Mendocino": 3.9,
+        "Shasta": 2.1,
+        "Tehama": 3.6,
+        "Trinity": 10.8,
+        "Sierra": 16.0,
+        "Siskiyou": 3.9,
+        "Los Angeles": 0.3,
+        "San Bernardino": 0.7,
+        "Sonoma": 1.2,
+        "Marin": 1.6,
+        "Sutter": 3.3,
+        "Napa": 2.2,
+        "Alameda": 0.7
+      }
     }
   ],
   "geo_note": ""

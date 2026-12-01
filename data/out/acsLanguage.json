@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": null,
       "note": "American Community Survey (ACS) 5-year estimates, subject table S1601. Percent of the population 5 years and over who speak English less than \"very well\", as published.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1601_C06_001E,S1601_C06_001M&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1601_C06_001E,S1601_C06_001M&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 0.6,
+        "Colusa": 2.2,
+        "Del Norte": 0.8,
+        "Glenn": 1.7,
+        "Humboldt": 0.5,
+        "Lake": 1.1,
+        "Mendocino": 0.8,
+        "Shasta": 0.4,
+        "Tehama": 1.0,
+        "Trinity": 0.6,
+        "Sierra": 1.4,
+        "Siskiyou": 0.5,
+        "Los Angeles": 0.2,
+        "San Bernardino": 0.3,
+        "Sonoma": 0.5,
+        "Marin": 0.6,
+        "Sutter": 1.2,
+        "Napa": 1.0,
+        "Alameda": 0.3
+      }
     }
   ],
   "geo_note": ""

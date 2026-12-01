@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": false,
       "note": "American Community Survey (ACS) 5-year estimates, subject table S2801. Percent of total households with an Internet subscription that is broadband of any type (cellular data plan, cable, fiber optic, DSL, or satellite), as published.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2801_C02_014E,S2801_C02_014M&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S2801_C02_014E,S2801_C02_014M&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 0.8,
+        "Colusa": 3.0,
+        "Del Norte": 2.2,
+        "Glenn": 2.7,
+        "Humboldt": 1.1,
+        "Lake": 1.7,
+        "Mendocino": 1.7,
+        "Shasta": 0.8,
+        "Tehama": 1.7,
+        "Trinity": 5.1,
+        "Sierra": 11.1,
+        "Siskiyou": 1.3,
+        "Los Angeles": 0.1,
+        "San Bernardino": 0.2,
+        "Sonoma": 0.4,
+        "Marin": 0.6,
+        "Sutter": 1.4,
+        "Napa": 1.4,
+        "Alameda": 0.2
+      }
     }
   ],
   "geo_note": ""

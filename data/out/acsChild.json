@@ -31,7 +31,28 @@
       "california_source": "published",
       "higher_is_worse": true,
       "note": "Table S1701, population under 18 for whom poverty status is determined.",
-      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1701_C03_001E,S1701_C03_002E,S1701_C03_003E&for=county:*&in=state:06"
+      "source_url": "https://api.census.gov/data/2024/acs/acs5/subject?get=NAME,S1701_C03_001E,S1701_C03_002E,S1701_C03_003E&for=county:*&in=state:06",
+      "moe": {
+        "Butte": 2.6,
+        "Colusa": 4.8,
+        "Del Norte": 4.9,
+        "Glenn": 6.2,
+        "Humboldt": 2.8,
+        "Lake": 4.1,
+        "Mendocino": 4.3,
+        "Shasta": 2.2,
+        "Tehama": 3.8,
+        "Trinity": 8.8,
+        "Sierra": 12.5,
+        "Siskiyou": 5.0,
+        "Los Angeles": 0.4,
+        "San Bernardino": 0.8,
+        "Sonoma": 1.4,
+        "Marin": 1.6,
+        "Sutter": 3.5,
+        "Napa": 2.3,
+        "Alameda": 0.6
+      }
     }
   ],
   "geo_note": ""
