@@ -162,7 +162,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
 <button type="button" onClick="{{ov.goTopics}}" style="text-align: left; border: none; cursor: pointer; font-family: inherit; width: 100%; background: #12365b; color: #ffffff; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px; min-height: 140px">
 <span style="font-family: Archer, Georgia, Cambria, serif; font-size: 22px; font-weight: 700; color: #ffffff">Explore Health Data by Topic</span>
-<span style="font-size: 15px; line-height: 1.45; color: #f3e9d7">Five health topics, from cardiovascular health to substance use and homelessness, with county data and trends.</span>
+<span style="font-size: 15px; line-height: 1.45; color: #f3e9d7">Five health topics, from cardiovascular health and chronic conditions to substance use and homelessness, with county data and trends.</span>
 </button>
 <button type="button" onClick="{{ov.goEcm}}" style="text-align: left; border: none; cursor: pointer; font-family: inherit; background: #02784d; color: #ffffff; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px; min-height: 140px">
 <span style="font-family: Archer, Georgia, Cambria, serif; font-size: 22px; font-weight: 700; color: #ffffff">Care and Coverage</span>
@@ -193,7 +193,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 </div>
 <div style="background: #ffffff; border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5; color: #12365b"><h3 style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">What It Covers</h3>
 <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 2px">
-<li>Cardiovascular health</li>
+<li>Cardiovascular health and chronic conditions</li>
 <li>Adverse childhood experiences (ACEs) and trauma</li>
 <li>Maternal and early childhood behavioral health</li>
 <li>Youth behavioral health</li>
@@ -572,7 +572,7 @@ A card with none of these shows the county's value alone.</li>
 <sc-if value="{{topic.hasStages}}" hint-placeholder-val="{{true}}">
 <div style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 12px; padding: 18px 22px; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">How This Page Is Organized</span>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 0 6px"><span style="font-size: 13px; font-weight: 600; color: #3d556e">Show:</span><sc-for list="{{topic.stageFilters}}" as="st" hint-placeholder-count="5"><button type="button" onClick="{{st.pick}}" aria-pressed="{{st.pressed}}" style="{{st.style}}"><sc-if value="{{st.hasNum}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{st.dot}}">{{st.num}}</span></sc-if>{{st.title}}</button></sc-for></div><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the life course, from the earliest years through adulthood. The colored band on each card shows its stage, and the buttons above show one stage at a time.<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}"> The Maternal and Infant Health Survey (MIHA) cards cover pregnancy and the months after birth, so they sit with Prenatal and Birth.</sc-if> The life course framework draws on Nurius, Fleming, and Brindle (2019).</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 0 6px"><span style="font-size: 13px; font-weight: 600; color: #3d556e">Show:</span><sc-for list="{{topic.stageFilters}}" as="st" hint-placeholder-count="5"><button type="button" onClick="{{st.pick}}" aria-pressed="{{st.pressed}}" style="{{st.style}}"><sc-if value="{{st.hasNum}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{st.dot}}">{{st.num}}</span></sc-if>{{st.title}}</button></sc-for></div><sc-if value="{{topic.lifeCourse}}" hint-placeholder-val="{{true}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the life course, from the earliest years through adulthood. The colored band on each card shows its stage, and the buttons above show one stage at a time.<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}"> The Maternal and Infant Health Survey (MIHA) cards cover pregnancy and the months after birth, so they sit with Prenatal and Birth.</sc-if> The life course framework draws on Nurius, Fleming, and Brindle (2019).</p></sc-if><sc-if value="{{topic.diseasePath}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the path of chronic disease: the conditions where people live, the risk factors that lead to disease, living with chronic conditions, care and prevention, preventable hospital stays, and deaths. Heart disease and other chronic conditions often occur together, so the page shows them side by side. The colored band on each card shows its stage, and the buttons above show one stage at a time.</p></sc-if></div>
 <sc-if value="{{topic.hasRealms}}" hint-placeholder-val="{{false}}">
 <div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures related to childhood adversity also carry a tag for one of the <a href="https://pacesconnection.libguides.com/paces_science_resources/paces_connection_handouts" target="_blank" rel="noopener" style="color: #496b9c">three realms of ACEs</a>, the settings where adverse experiences can occur. The realms come from the PACEs science framework and apply to this topic only:</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px"><div style="background: #fde7d9; border: 1px solid #f2b48f; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #8a3b12">Realm 1: Within the household</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Caregiver mental health, substance use, and incarceration of a household member.</span></div><div style="background: #e6e1f5; border: 1px solid #bcb0e3; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #3f2f7a">Realm 2: Beyond the household</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Community violence and the social connections that surround a family.</span></div><div style="background: #dff1ea; border: 1px solid #9fd3bd; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #0b5a40">Realm 3: Broader environment</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Poverty and the economic conditions of the community.</span></div></div></div>
@@ -1556,8 +1556,10 @@ A card with none of these shows the county's value alone.</li>
     var TONE = { worse: PILL + "background: #fbd5d2; color: #8a1c13; border: 1px solid #f0a49c;", better: PILL + "background: #d3f0df; color: #065f3d; border: 1px solid #8fd1ad;", neutral: PILL + "background: #e8edf2; color: #12365b; border: 1px solid #c9d3dd;" };
     var MARK = { worse: "#d64545", better: "#02784d", neutral: "#12365b" };
     function toneFor(dir, w) { if (w === true) return dir > 0 ? "worse" : dir < 0 ? "better" : "neutral"; if (w === false) return dir > 0 ? "better" : dir < 0 ? "worse" : "neutral"; return "neutral"; }
-    function judgeCa(cv, ca, w) {
-      if (typeof cv !== "number" || typeof ca !== "number") return null;
+    // cs marks a California value from a different survey than the county value (CDC PLACES county models vs the direct
+    // BRFSS state survey). Those cards show the state value for reference and the county rank, with no better or worse label.
+    function judgeCa(cv, ca, w, cs) {
+      if (cs || typeof cv !== "number" || typeof ca !== "number") return null;
       var dir = cv > ca ? 1 : cv < ca ? -1 : 0, t = toneFor(dir, w);
       return { text: dir > 0 ? "Higher than California average" : dir < 0 ? "Lower than California average" : "Same as California average", style: TONE[t], tone: t };
     }
@@ -1634,10 +1636,14 @@ A card with none of these shows the county's value alone.</li>
       acsUnins6: { name: "Young Children Without Health Insurance", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Health system and access", note: "" },
       hdmort: { name: "Heart Disease Deaths, Adults 35 and Older", dataset: "Heart Disease Mortality Data Among US Adults (35+) by State/Territory and County", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Three-year averages, blended with nearby counties for stability", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       strokemort: { name: "Stroke Deaths, Adults 35 and Older", dataset: "Stroke Mortality Data Among US Adults (35+) by State/Territory and County", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Three-year averages, blended with nearby counties for stability", access: "API", geoType: "county", level: "Population health outcome", note: "" },
-      places: { name: "High Blood Pressure and Coronary Heart Disease", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Population health outcome", note: "" },
-      placesRisk: { name: "Diagnosed Diabetes, Obesity, and Current Smoking", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Risk and prevention", note: "" },
+      places: { name: "High Blood Pressure and High Cholesterol", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Risk and prevention", note: "" },
+      placesHeart: { name: "Coronary Heart Disease and Stroke", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      placesChronic: { name: "Diagnosed Diabetes, COPD, and Cancer", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      placesChol: { name: "Cholesterol Screening", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Risk and prevention", note: "" },
+      placesRisk: { name: "Obesity and Current Smoking", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Risk and prevention", note: "" },
       placesBPmed: { name: "Taking Blood Pressure Medication and Routine Checkups", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Risk and prevention", note: "" },
       pqiCardiac: { name: "Preventable Hospitalizations for Heart Failure and Hypertension", dataset: "Rates of Preventable Hospitalizations for Selected Medical Conditions by County", publisher: "California Department of Health Care Access and Information (HCAI)", cadence: "Annual", access: "API", geoType: "county", level: "Hospital use", note: "" },
+      pqiChronic: { name: "Preventable Hospitalizations for Chronic Conditions", dataset: "Rates of Preventable Hospitalizations for Selected Medical Conditions by County", publisher: "California Department of Health Care Access and Information (HCAI)", cadence: "Annual", access: "API", geoType: "county", level: "Hospital use", note: "" },
       hpsaPC: { name: "Primary Care Provider Shortage Score", dataset: "Health Professional Shortage Areas (HPSA) data", publisher: "Health Resources and Services Administration (HRSA)", cadence: "Daily", access: "Stable file download (CSV)", geoType: "county", level: "Health system and access", note: "" },
       placesSocial: { name: "Food Insecurity and Transportation Barriers", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Community conditions", note: "" },
       acsPov: { name: "Poverty and Lack of Health Insurance", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
@@ -1670,6 +1676,10 @@ A card with none of these shows the county's value alone.</li>
       placesAccess: { name: "Lack of Health Insurance and Routine Checkups", dataset: "PLACES: Local Data for Better Health, County Data, 2025 Release", publisher: "Centers for Disease Control and Prevention (CDC)", cadence: "Annual release", access: "API", geoType: "county", level: "Risk and prevention", note: "" },
       chdmort: { name: "Coronary Heart Disease Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       diabmort: { name: "Diabetes Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      clrdmort: { name: "Chronic Lower Respiratory Disease Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      cancermort: { name: "Cancer Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      livermort: { name: "Chronic Liver Disease and Cirrhosis Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      alzmort: { name: "Alzheimer's Disease Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       infmort: { name: "Infant Mortality", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       lbw: { name: "Low Birthweight", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       prenatal: { name: "First Trimester Prenatal Care", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Health system and access", note: "" },
@@ -1786,8 +1796,8 @@ A card with none of these shows the county's value alone.</li>
 
     var TOPICS = {
       cardio: {
-        title: "Cardiovascular Health",
-        population: "People living with heart conditions in rural communities, including Native American and Latinx communities, people experiencing homelessness, and people with substance use disorders",
+        title: "Cardiovascular Health and Chronic Conditions",
+        population: "People living with heart disease and other chronic conditions in rural communities, including Native American and Latinx communities, people experiencing homelessness, and people with substance use disorders",
         intro: "PHIL's cardiovascular work in Lake County pairs long-term cardiac care infrastructure with a patient safety intervention, and builds on earlier hypertension and heart disease work with CDC and Accountable Communities for Health.",
         refs: [
           ["sierra", "Supported the Sierra County Public Health Department in building and finalizing the county's first Community Health Improvement Plan, which sets shared priorities with community partners across the county."],
@@ -1797,7 +1807,7 @@ A card with none of these shows the county's value alone.</li>
           ["westsac", "A PHIL case study of the West Sacramento Accountable Community for Health, a California Accountable Communities for Health Initiative (CACHI) site, which engaged and convened residents to reduce high rates of heart disease."],
           ["cachi", "Supported California Accountable Communities for Health Initiative (CACHI) sites in building the cross-sector partnerships and structures needed to operate as Accountable Communities for Health."]
         ],
-        indicators: ["hdmort","chdmort","strokemort","diabmort","places","placesRisk","placesBPmed","pqiCardiac","hpsaPC","placesSocial","acsPov","placesActivity","chrFood","chrActive","chrAir","chrJobs","hpiCardio"]
+        indicators: ["placesSocial","acsPov","chrJobs","chrFood","chrActive","chrAir","hpiCardio","places","placesRisk","placesActivity","placesHeart","placesChronic","placesBPmed","placesChol","hpsaPC","pqiCardiac","pqiChronic","hdmort","strokemort","diabmort","clrdmort","cancermort","livermort","alzmort"]
       },
       aces: {
         title: "ACEs and Trauma",
@@ -1903,7 +1913,7 @@ A card with none of these shows the county's value alone.</li>
     var tabBase = "min-height: 44px; padding: 7px 12px; border-radius: 999px; font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; ";
     var tabs = TAB_DEFS.map(function (t) {
       var on = t.id === tab;
-      var NAVL = { overview: "Overview", cardio: "Cardiovascular Health", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", medi: "Access to Care", bhsa: "County Behavioral Health Plans", ecmcs: "ECM and Community Supports", conditions: "Community Conditions", detail: "Your County in Detail", profile: "Print County Profile", toolkit: "CHA and CHIP Toolkit", resources: "Resources" };
+      var NAVL = { overview: "Overview", cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", medi: "Access to Care", bhsa: "County Behavioral Health Plans", ecmcs: "ECM and Community Supports", conditions: "Community Conditions", detail: "Your County in Detail", profile: "Print County Profile", toolkit: "CHA and CHIP Toolkit", resources: "Resources" };
       return { id: t.id, label: t.label, navLabel: NAVL[t.id] || t.label, pick: go(t.id), current: on ? "page" : "false",
         style: tabBase + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b;" : "background: #ffffff; color: #12365b; border: 1px solid #73889e;") };
     });
@@ -1939,7 +1949,7 @@ A card with none of these shows the county's value alone.</li>
     var topicCards = topicCardsAll.filter(function (c) { return c.id !== "medi" && c.id !== "bhsa"; });
     var careCards = ["bhsa", "medi"].map(function (id) { return topicCardsAll.filter(function (c) { return c.id === id; })[0]; }).concat([{ id: "ecmcs", title: "ECM and Community Supports", count: "Plan offerings, provider contracts, and members served", philHere: hasCounty && WORK.cpi.counties.indexOf(gCounty) >= 0, pick: go("ecmcs") }]);
 
-    var SHORT_T = { cardio: "Cardiovascular Health", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", medi: "Access to Care", bhsa: "County Behavioral Health Plans" };
+    var SHORT_T = { cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", medi: "Access to Care", bhsa: "County Behavioral Health Plans" };
     var matrixCols = TOPIC_ORDER.filter(function (tid) { return tid !== "bhsa"; }).map(function (tid) { return { label: SHORT_T[tid], pick: go(tid) }; });
     function bridgeRow(k, isChild) {
       var w = WORK[k];
@@ -2066,7 +2076,7 @@ A card with none of these shows the county's value alone.</li>
         b.hasTrend = false; b.coD = ""; b.caD = ""; b.lastX = 0; b.lastY = 0; b.trendStart = ""; b.trendEnd = ""; b.trendAria = ""; b.trendHasCa = false; b.trendNote = "";
         b.pill = ""; b.pillStyle = ""; b.hasPill = false; b.pill2 = ""; b.pill2Style = ""; b.hasPill2 = false;
         if (b.isMissing) { b.hasHp = false; b.hpText = ""; b.grid = []; b.xt = []; b.pts = []; b.caPts = []; b.yLabel = ""; return b; }
-        var jc = judgeCa(cv, m.ca, m.w);
+        var jc = judgeCa(cv, m.ca, m.w, m.cs);
         if (jc && b.isBars) { b.hasPill = true; b.pill = jc.text; b.pillStyle = jc.style; }
         var hv = HPI_TOPIC_VARS[key] ? HPI_TOPIC_VARS[key][m.__mi] : null;
         if (hv) {
@@ -2146,7 +2156,7 @@ A card with none of these shows the county's value alone.</li>
       var n58 = alls.some(function (m) { return m.all.length === 58; });
       var hasTrend = d.m.some(function (m) { return m.t && m.t.p && m.t.p.length > 1; });
       var parts = [];
-      if (hasCa) parts.push(d.m.some(function (m) { return m.cs; }) ? "is CDC PLACES, which models county estimates from the BRFSS survey, so the card compares the county with California's own BRFSS survey value and flags that source" : "publishes a California value, so the card compares the county with California");
+      if (hasCa) parts.push(d.m.some(function (m) { return m.cs; }) ? "is CDC PLACES, which models county estimates from the BRFSS survey, so the card shows California's own BRFSS survey value for reference and flags that source. The county value is modeled and the state value comes from a different survey, so the card gives no higher or lower label and shows the county's rank instead" : "publishes a California value, so the card compares the county with California");
       if (alls.length) parts.push(n58 ? "publishes all 58 counties, so the card shows the county's rank" : "publishes most counties, so the card shows which quarter the county falls in");
       if (hasTrend) parts.push("publishes more than one period, so the card shows a trend");
       if (!parts.length) return "Why no comparison: this source publishes no California value and no county-by-county values, so the card shows the county's value alone.";
@@ -2165,6 +2175,14 @@ A card with none of these shows the county's value alone.</li>
     var STRATA = __STRATA__;
     var REFRESH_LINE = "__REFRESH_LINE__";
     var STAGES = {
+      cardio: [
+        { title: "Conditions That Shape Chronic Disease", desc: "Income, jobs, food, places to be active, transportation, and air quality where people live.", keys: ["placesSocial", "acsPov", "chrJobs", "chrFood", "chrActive", "chrAir", "hpiCardio"] },
+        { title: "Risk Factors", desc: "Health conditions and behaviors that raise the risk of heart disease, stroke, and other chronic diseases.", keys: ["places", "placesRisk", "placesActivity"] },
+        { title: "Living with Chronic Conditions", desc: "Adults who have been told by a health professional that they have a chronic condition.", keys: ["placesHeart", "placesChronic"] },
+        { title: "Care and Prevention", desc: "Routine care, screening, and treatment that prevent and manage chronic conditions, and the supply of primary care.", keys: ["placesBPmed", "placesChol", "hpsaPC"] },
+        { title: "Preventable Hospital Stays", desc: "Hospital stays that good outpatient care can often prevent.", keys: ["pqiCardiac", "pqiChronic"] },
+        { title: "Deaths", desc: "Deaths from heart disease, stroke, and other chronic conditions.", keys: ["hdmort", "strokemort", "diabmort", "clrdmort", "cancermort", "livermort", "alzmort"] }
+      ],
       aces: [
         { title: "Childhood", desc: "The economic conditions children grow up in.", keys: ["acsChild", "chrJobs"] },
         { title: "School Age and Adolescence", desc: "How young people are doing as they move through school toward adulthood.", keys: ["cdeGrad"] },
@@ -2222,7 +2240,7 @@ A card with none of these shows the county's value alone.</li>
           if (seenK[k] || !INDD[k] || !IND[k]) return; seenK[k] = true;
           INDD[k].m.forEach(function (m, mi) {
             var cv = m.v[gCounty], u = m.u;
-            var jc = judgeCa(cv, m.ca, m.w), jr = (m.all && m.all.length) ? judgeRank(cv, m.all, m.w) : null;
+            var jc = judgeCa(cv, m.ca, m.w, m.cs), jr = (m.all && m.all.length) ? judgeRank(cv, m.all, m.w) : null;
             var cmpT = jr ? jr.text : jc ? jc.text : "", cmpS = jr ? jr.style : jc ? jc.style : "";
             var wordU = (u === "percent" || u === "count" || u === "dollars") ? "" : unitWord(u);
             var rid = k + ":" + mi, off = !!pOffM[rid];
@@ -2253,7 +2271,7 @@ A card with none of these shows the county's value alone.</li>
     }
     var det = null;
     if (tab === "detail") {
-      var DT_TOPIC = { cardio: "Cardiovascular Health", youth: "Youth Behavioral Health", medi: "Access to Care" };
+      var DT_TOPIC = { cardio: "Cardiovascular Health and Chronic Conditions", youth: "Youth Behavioral Health", medi: "Access to Care" };
       var DT_TOPIC_ORDER = ["cardio", "youth", "medi"];
       var DIM_ORDER = ["Race and ethnicity", "Sex", "Age group", "Student group", "Grade level", "Disability status"];
       var dDim = s.detDim || "all", dTopic = s.detTopic || "all";
@@ -2414,7 +2432,7 @@ A card with none of these shows the county's value alone.</li>
               var v = isCa ? col.m.ca : col.m.v[c], txt = typeof v === "number" ? fmtVal(v, col.u) : (v === "suppressed" ? "Suppressed" : (isCa ? "Not in this dataset" : "Not published"));
               if (isCa && typeof v === "number" && col.m.cs) txt += "*";
               var st = cellBase + (isP ? " background: #f3e9d7;" : isCa ? " background: #eef4f8;" : "");
-              var jc = isCa ? null : judgeCa(v, col.m.ca, col.m.w);
+              var jc = isCa ? null : judgeCa(v, col.m.ca, col.m.w, col.m.cs);
               if (jc && jc.tone === "worse") st += " background: #fdecea;"; else if (jc && jc.tone === "better") st += " background: #e6f5ec;";
               if (typeof v !== "number") st += " color: #5f6d7a; font-style: italic;";
               return { text: txt, style: st }; }) };
@@ -2448,12 +2466,12 @@ A card with none of these shows the county's value alone.</li>
             tr: trText ? "The county requested a funding transfer between components for FY 2026-27. The allocation card below shows the final adjusted shares (base shares are 35, 35, and 30 percent)." : "No funding transfer between components requested for FY 2026-27.",
             src: BHSA_INFO.source_url || "" }; })(),
         onPage: T.indicators.filter(function (k) { return IND[k] && INDD[k]; }).map(function (k) { return { name: IND[k].name, jump: scrollToId("card-" + k) }; }),
-        hasStages: !!STAGES[tab], noStages: !STAGES[tab], hasRealms: !!REALM_OF[tab],
+        hasStages: !!STAGES[tab], noStages: !STAGES[tab], lifeCourse: !!STAGES[tab] && tab !== "cardio", diseasePath: tab === "cardio", hasRealms: !!REALM_OF[tab],
         stages: STAGES[tab] ? (function () { var used = {}; var out = STAGES[tab].map(function (st, n) { var items = st.keys.filter(function (k) { return T.indicators.indexOf(k) >= 0; }).map(function (k) { used[k] = true; return cardFor(k); }).filter(function (c) { return !c.allOut; });
             return { num: String(n + 1), title: st.title, desc: st.desc, items: items, hasItems: items.length > 0 }; });
           var rest = T.indicators.filter(function (k) { return !used[k]; }).map(cardFor).filter(function (c) { return !c.allOut; });
           if (rest.length) out.push({ num: String(out.length + 1), title: "More measures", desc: "", items: rest, hasItems: true });
-          out = out.filter(function (x) { return x.hasItems; }); out.forEach(function (x, n) { x.num = String(n + 1); x.notLast = n < out.length - 1; x.countText = x.items.length + (x.items.length === 1 ? " measure" : " measures"); }); return out; })() : [],
+          out = out.filter(function (x) { return x.hasItems; }); out.forEach(function (x, n) { x.notLast = n < out.length - 1; x.countText = x.items.length + (x.items.length === 1 ? " measure" : " measures"); }); return out; })() : [],
       };
     }
 
@@ -2535,11 +2553,12 @@ A card with none of these shows the county's value alone.</li>
       };
     }
     if (topic) {
-      var SC = [["#e6f5ec", "#02623f", "#039862"], ["#e2f2f1", "#0b5a55", "#14857d"], ["#e3eef8", "#1f4f7a", "#30718d"], ["#eef0f3", "#3d556e", "#73889e"], ["#f3e9d7", "#6b4e1e", "#a07a3a"]];
+      var SC = [["#e6f5ec", "#02623f", "#039862"], ["#e2f2f1", "#0b5a55", "#14857d"], ["#e3eef8", "#1f4f7a", "#30718d"], ["#eef0f3", "#3d556e", "#73889e"], ["#f3e9d7", "#6b4e1e", "#a07a3a"], ["#f6e6ea", "#7a2337", "#a3485e"]];
       var stSel = (s.stageSel && s.stageSel[tab]) || "all";
+      if (stSel !== "all" && !(topic.stages || []).some(function (st) { return st.num === stSel; })) stSel = "all";
       topic.flow = [];
       (topic.stages || []).forEach(function (st, n) {
-        var c = SC[n % SC.length];
+        var c = SC[(+st.num - 1) % SC.length];
         if (stSel !== "all" && stSel !== st.num) return;
         st.items.forEach(function (card) { topic.flow.push(Object.assign({}, card, { isCard: true, stageNum: st.num, stageTitle: st.title,
           stageBand: "margin: 0 -24px 4px; padding: 9px 24px; background: " + c[0] + "; border-bottom: 1px solid " + c[2] + "33; color: " + c[1] + "; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 8px;",
@@ -2554,7 +2573,7 @@ A card with none of these shows the county's value alone.</li>
       });
       var pillB = "min-height: 40px; padding: 6px 14px 6px 8px; border-radius: 999px; font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; ";
       topic.stageFilters = [{ num: "all", title: "All stages", hasNum: false }].concat((topic.stages || []).map(function (st) { return { num: st.num, title: st.title, hasNum: true }; })).map(function (f, n) {
-        var on = stSel === f.num, c = SC[(n - 1 + SC.length) % SC.length];
+        var on = stSel === f.num, c = SC[f.hasNum ? (+f.num - 1) % SC.length : 0];
         return { title: f.title, num: f.num, hasNum: f.hasNum, pressed: on ? "true" : "false",
           dot: "width: 22px; height: 22px; border-radius: 50%; background: " + (on ? "#ffffff" : c[2]) + "; color: " + (on ? "#12365b" : "#ffffff") + "; font-size: 12px; display: inline-flex; align-items: center; justify-content: center;",
           style: pillB + (f.hasNum ? "" : "padding-left: 14px; ") + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b;" : "background: #ffffff; color: #12365b; border: 1px solid #b5c2cf;"),
@@ -2710,7 +2729,7 @@ A card with none of these shows the county's value alone.</li>
       var m = (INDD[c.key] || { m: [] }).m[c.i]; if (!m) return null;
       var cv = m.v[gCounty], u = m.u, pct = u === "percent";
       var fv = function (v) { return typeof v === "number" ? (pct ? (Math.round(v * 10) / 10).toFixed(1) + "%" : (Math.round(v * 10) / 10).toLocaleString("en-US")) : (v === "suppressed" ? "Suppressed" : "Not published"); };
-      var jc = judgeCa(cv, m.ca, m.w), jr = m.all ? judgeRank(cv, m.all, m.w) : null;
+      var jc = judgeCa(cv, m.ca, m.w, m.cs), jr = m.all ? judgeRank(cv, m.all, m.w) : null;
       var mx = Math.max(typeof cv === "number" ? cv : 0, typeof m.ca === "number" ? m.ca : 0) * 1.1 || 1;
       var bar = function (v, col) { return "display: block; height: 100%; border-radius: 0 4px 4px 0; background: " + col + "; width: " + (typeof v === "number" ? v / mx * 100 : 0).toFixed(1) + "%"; };
       return { topic: TOPICS[c.tab].title, label: c.label, value: fv(cv), period: m.p + " · " + IND[c.key].publisher.replace(/ \([A-Z]+\)$/, ""),
