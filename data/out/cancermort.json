@@ -1,0 +1,190 @@
+{
+  "key": "cancermort",
+  "measures": [
+    {
+      "id": "cancer_death_rate_aa_2021_2023",
+      "label": "All cancers death rate, age adjusted, 3 year average",
+      "unit": "rate per 100,000",
+      "period": "2021 to 2023",
+      "values": {
+        "Butte": 146.0,
+        "Colusa": 111.0,
+        "Del Norte": 188.6,
+        "Glenn": 160.8,
+        "Humboldt": 165.2,
+        "Lake": 185.9,
+        "Mendocino": 155.1,
+        "Shasta": 163.7,
+        "Tehama": 178.1,
+        "Trinity": 106.4,
+        "Siskiyou": 158.2,
+        "Sierra": 93.5,
+        "Los Angeles": 112.1,
+        "San Bernardino": 134.3,
+        "Sonoma": 125.2,
+        "Marin": 102.5,
+        "Sutter": 132.7,
+        "Napa": 123.6,
+        "Alameda": 106.4
+      },
+      "california": 118.7,
+      "california_source": "published",
+      "higher_is_worse": true,
+      "hp_target": 122.7,
+      "hp_objective": "C-01",
+      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to all cancers by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. California value is the statewide value published in the same CDPH table. Healthy People 2030 objective C-01 target as published in the same table: 122.7. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published.",
+      "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
+      "trend": {
+        "periods": [
+          "2017 to 2019",
+          "2018 to 2020",
+          "2019 to 2021",
+          "2020 to 2022",
+          "2021 to 2023"
+        ],
+        "values": {
+          "Butte": [
+            164.9,
+            170.8,
+            163.3,
+            148.9,
+            146.0
+          ],
+          "Colusa": [
+            133.3,
+            118.1,
+            110.2,
+            118.9,
+            111.0
+          ],
+          "Del Norte": [
+            176.2,
+            172.1,
+            181.9,
+            180.2,
+            188.6
+          ],
+          "Glenn": [
+            171.2,
+            160.7,
+            145.5,
+            163.3,
+            160.8
+          ],
+          "Humboldt": [
+            167.2,
+            169.2,
+            173.3,
+            169.4,
+            165.2
+          ],
+          "Lake": [
+            186.7,
+            178.4,
+            170.1,
+            176.1,
+            185.9
+          ],
+          "Mendocino": [
+            145.4,
+            150.8,
+            159.9,
+            157.9,
+            155.1
+          ],
+          "Shasta": [
+            172.4,
+            168.1,
+            162.4,
+            164.6,
+            163.7
+          ],
+          "Tehama": [
+            167.4,
+            163.9,
+            170.9,
+            180.1,
+            178.1
+          ],
+          "Trinity": [
+            103.8,
+            105.0,
+            113.4,
+            101.4,
+            106.4
+          ],
+          "Siskiyou": [
+            163.9,
+            166.3,
+            176.4,
+            163.5,
+            158.2
+          ],
+          "Sierra": [
+            104.3,
+            101.3,
+            116.1,
+            99.5,
+            93.5
+          ],
+          "Los Angeles": [
+            127.8,
+            124.4,
+            119.7,
+            115.8,
+            112.1
+          ],
+          "San Bernardino": [
+            150.2,
+            145.8,
+            141.7,
+            138.6,
+            134.3
+          ],
+          "Sonoma": [
+            135.3,
+            129.8,
+            129.2,
+            129.1,
+            125.2
+          ],
+          "Marin": [
+            111.2,
+            109.6,
+            105.6,
+            104.7,
+            102.5
+          ],
+          "Sutter": [
+            143.8,
+            148.5,
+            142.5,
+            138.4,
+            132.7
+          ],
+          "Napa": [
+            145.7,
+            140.4,
+            139.5,
+            130.2,
+            123.6
+          ],
+          "Alameda": [
+            118.5,
+            118.1,
+            115.0,
+            111.3,
+            106.4
+          ]
+        },
+        "california": [
+          131.4,
+          128.3,
+          124.9,
+          122.0,
+          118.7
+        ]
+      }
+    }
+  ]
+}
