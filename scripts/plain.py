@@ -7,11 +7,15 @@ HP="The Health Resources and Services Administration (HRSA) designates places an
 MC="U.S. Census Bureau American Community Survey estimate for 2020 to 2024. Includes Medi-Cal and other public health coverage based on income (means-tested coverage)."
 CHR="County Health Rankings & Roadmaps 2025 release. California is the statewide value published in the same file."
 PL="CDC PLACES estimate, modeled from a national survey and adjusted for age. California is the state's own value from the direct BRFSS survey, so small differences should not be read as real differences."
+PQC=PQI+" The chronic conditions rate combines hospital stays for diabetes, chronic obstructive pulmonary disease (COPD), asthma, high blood pressure, and heart failure. The diabetes rate combines stays for short-term and long-term diabetes complications, uncontrolled diabetes, and lower-limb amputation. HCAI withholds rates for counties with small numbers. Rates based on fewer than 11 hospital stays are statistically unstable; this applies to the Sierra County diabetes rate, which is based on 1 hospital stay."
 P={
 "hdmort":[("Heart disease deaths per 100,000 adults ages 35 and older","CDC rate for 2022 to 2024, adjusted for age. CDC smooths county rates using data from nearby counties so small-county rates are more stable.")],
 "strokemort":[("Stroke deaths per 100,000 adults ages 35 and older","CDC rate for 2022 to 2024, adjusted for age. CDC smooths county rates using data from nearby counties so small-county rates are more stable.")],
-"places":[("Adults with high blood pressure",PL),("Adults with coronary heart disease",PL)],
-"placesRisk":[("Adults with diagnosed diabetes",PL),("Adults with obesity",PL),("Adults who smoke cigarettes",PL)],
+"places":[("Adults with high blood pressure",PL),("Adults with high cholesterol, among adults who have ever been screened",PL)],
+"placesRisk":[("Adults with obesity",PL),("Adults who smoke cigarettes",PL)],
+"placesHeart":[("Adults with coronary heart disease",PL),("Adults who have had a stroke",PL)],
+"placesChronic":[("Adults with diagnosed diabetes",PL),("Adults with chronic obstructive pulmonary disease (COPD)",PL),("Adults who have had cancer (other than skin cancer) or melanoma",PL)],
+"placesChol":[("Adults who had their cholesterol checked in the past 5 years",PL)],
 "placesBPmed":[("Adults with high blood pressure who take medicine for it",PL),("Adults with a routine checkup in the past year",PL)],
 "placesSocial":[("Adults with food insecurity in the past year",PL),("Adults without reliable transportation in the past year",PL)],
 "placesMH":[("Adults with frequent mental distress",PL),("Adults with depression",PL)],
@@ -20,6 +24,7 @@ P={
 "placesHousing":[("Adults unable to pay rent, mortgage, or utility bills in the past year",PL)],
 "placesAccess":[("Adults ages 18 to 64 without health insurance",PL),("Adults with a routine checkup in the past year",PL)],
 "pqiCardiac":[("Preventable hospital stays for heart failure per 100,000 adults",PQI),("Preventable hospital stays for high blood pressure per 100,000 adults",PQI)],
+"pqiChronic":[("Preventable hospital stays for chronic conditions per 100,000 adults",PQC),("Preventable hospital stays for diabetes per 100,000 adults",PQC),("Hospital stays for COPD or asthma per 100,000 adults ages 40 and older",PQC)],
 "pqiAll":[("Preventable hospital stays per 100,000 adults, all conditions",PQI)],
 "pqiKids":[("Preventable hospital stays per 100,000 children ages 6 to 17",PQI+" HCAI withholds rates for counties with small numbers."),("Asthma hospital stays per 100,000 children ages 2 to 17",PQI+" HCAI withholds rates for counties with small numbers.")],
 "hpsaPC":[("Federal primary care shortage score for the county's highest-need area, population, or clinic. Higher scores mean a greater shortage.",HP)],
@@ -62,6 +67,10 @@ PLAN="From the county's Behavioral Health Services Act (BHSA) Integrated Plan fo
 CHSP="CDPH County Health Status Profiles, 2021 to 2023, adjusted for age. CDPH flags rates based on a small number of deaths, which can change a lot from year to year."
 P.update({
 "chdmort":[("Coronary heart disease deaths per 100,000 residents",CHSP+" Flagged counties: Sierra.")],
+"clrdmort":[("Chronic lower respiratory disease deaths per 100,000 residents",CHSP+" Includes COPD and asthma. Flagged counties: Sierra.")],
+"cancermort":[("Cancer deaths per 100,000 residents, all cancers",CHSP)],
+"livermort":[("Chronic liver disease and cirrhosis deaths per 100,000 residents",CHSP+" Flagged counties: Colusa, Trinity, and Sierra.")],
+"alzmort":[("Alzheimer's disease deaths per 100,000 residents",CHSP+" Flagged counties: Del Norte, Trinity, and Sierra.")],
 "diabmort":[("Diabetes deaths per 100,000 residents",CHSP+" Flagged counties: Colusa, Trinity, and Sierra.")],
 "infmort":[("Infant deaths per 1,000 live births","CDPH County Health Status Profiles, births in 2020 to 2022. CDPH withholds rates for small counties and flags rates based on a small number of infant deaths, which can change a lot from year to year. Flagged counties: Glenn, Humboldt, Mendocino, Tehama, Marin, and Napa.")],
 "lbw":[("Babies born at low birthweight","CDPH County Health Status Profiles, 2021 to 2023. Low birthweight means under 2,500 grams (5.5 pounds).")],
