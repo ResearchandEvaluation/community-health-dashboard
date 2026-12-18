@@ -1,6 +1,6 @@
 """Pull HCAI indicators from data.chhs.ca.gov (CKAN datastore) for the PHIL dashboard.
 
-Keys produced: pqiCardiac, pqiAll, pqiKids, bhwork, edVisits.
+Keys produced: pqiCardiac, pqiChronic, pqiAll, pqiKids, bhwork, edVisits.
 Output: data/out/<key>.json
 Re-run quarterly: python3 hcai.py  (resource ids are re-resolved from package_show each run).
 """
@@ -125,12 +125,15 @@ def build_pqi():
     defs = {
         "8": ("pqi08_heart_failure", "Heart failure hospitalizations among adults, Prevention Quality Indicator (PQI) 08, risk-adjusted"),
         "7": ("pqi07_hypertension", "Hypertension hospitalizations among adults, Prevention Quality Indicator (PQI) 07, risk-adjusted"),
+        "92": ("pqi92_chronic_composite", "Preventable hospitalizations for chronic conditions among adults, Prevention Quality Indicator (PQI) 92 chronic composite, risk-adjusted"),
+        "93": ("pqi93_diabetes_composite", "Preventable hospitalizations for diabetes among adults, Prevention Quality Indicator (PQI) 93 diabetes composite, risk-adjusted"),
+        "5": ("pqi05_copd_asthma_older", "COPD or asthma hospitalizations among adults age 40 and older, Prevention Quality Indicator (PQI) 05, risk-adjusted"),
         "90": ("pqi90_overall_composite", "Preventable hospitalizations for all conditions among adults, Prevention Quality Indicator (PQI) 90 overall composite, risk-adjusted"),
     }
     out = {}
     for code, (mid, label) in defs.items():
         yr, vals, ca, sup, small = quality_indicator(rid, "PQI", code, "STATEWIDE")
-        note = ("Department of Health Care Access and Information (HCAI) risk-adjusted rate per 100,000 residents age 18 and older, "
+        note = ("Department of Health Care Access and Information (HCAI) risk-adjusted rate per 100,000 residents " + ("age 40 and older" if code == "5" else "age 18 and older") + ", "
                 "by county of patient residence. California value is the dataset's STATEWIDE row.")
         if sup:
             note += " Suppressed by HCAI for small numbers: " + ", ".join(sup) + "."
@@ -142,6 +145,7 @@ def build_pqi():
                      "california": ca, "california_source": "published", "higher_is_worse": True,
                      "note": note, "source_url": src, "trend": trend}
     write("pqiCardiac", [out["8"], out["7"]])
+    write("pqiChronic", [out["92"], out["93"], out["5"]])
     write("pqiAll", [out["90"]])
 
 
