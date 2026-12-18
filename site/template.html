@@ -574,7 +574,7 @@ A card with none of these shows the county's value alone.</li>
 <sc-if value="{{topic.hasStages}}" hint-placeholder-val="{{true}}">
 <div style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 12px; padding: 18px 22px; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">How This Page Is Organized</span>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 0 6px"><span style="font-size: 13px; font-weight: 600; color: #3d556e">Show:</span><sc-for list="{{topic.stageFilters}}" as="st" hint-placeholder-count="5"><button type="button" onClick="{{st.pick}}" aria-pressed="{{st.pressed}}" style="{{st.style}}"><sc-if value="{{st.hasNum}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{st.dot}}">{{st.num}}</span></sc-if>{{st.title}}</button></sc-for></div><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the life course, from the earliest years through adulthood. The colored band on each card shows its stage, and the buttons above show one stage at a time. The life course framework draws on Nurius, Fleming, and Brindle (2019).</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 0 6px"><span style="font-size: 13px; font-weight: 600; color: #3d556e">Show:</span><sc-for list="{{topic.stageFilters}}" as="st" hint-placeholder-count="5"><button type="button" onClick="{{st.pick}}" aria-pressed="{{st.pressed}}" style="{{st.style}}"><sc-if value="{{st.hasNum}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{st.dot}}">{{st.num}}</span></sc-if>{{st.title}}</button></sc-for></div><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the life course, from the earliest years through adulthood. The colored band on each card shows its stage, and the buttons above show one stage at a time.<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}"> The Maternal and Infant Health Survey (MIHA) cards cover pregnancy and the months after birth, so they sit with Prenatal and Birth.</sc-if> The life course framework draws on Nurius, Fleming, and Brindle (2019).</p></div>
 <sc-if value="{{topic.hasRealms}}" hint-placeholder-val="{{false}}">
 <div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures related to childhood adversity also carry a tag for one of the <a href="https://pacesconnection.libguides.com/paces_science_resources/paces_connection_handouts" target="_blank" rel="noopener" style="color: #496b9c">three realms of ACEs</a>, the settings where adverse experiences can occur. The realms come from the PACEs science framework and apply to this topic only:</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px"><div style="background: #fde7d9; border: 1px solid #f2b48f; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #8a3b12">Realm 1: Within the household</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Caregiver mental health, substance use, and incarceration of a household member.</span></div><div style="background: #e6e1f5; border: 1px solid #bcb0e3; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #3f2f7a">Realm 2: Beyond the household</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Community violence and the social connections that surround a family.</span></div><div style="background: #dff1ea; border: 1px solid #9fd3bd; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #0b5a40">Realm 3: Broader environment</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Poverty and the economic conditions of the community.</span></div></div></div>
@@ -673,15 +673,9 @@ A card with none of these shows the county's value alone.</li>
 </sc-if>
 </article>
 </sc-if>
-</sc-for>
-</div>
-</sc-if>
-</div>
-
-<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}">
-<section id="phil-miha" aria-labelledby="phil-miha-h" style="scroll-margin-top: 12px; display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<h3 id="phil-miha-h" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 26px; line-height: 1.25; color: #30718d">Maternal and Infant Health Survey (<a href="{{miha.home}}" target="_blank" rel="noopener" style="color: #30718d; text-decoration: underline">MIHA</a>)</h3>
+<sc-if value="{{i.isMihaHead}}" hint-placeholder-val="{{false}}">
+<div id="phil-miha" style="grid-column: 1 / -1; scroll-margin-top: 12px; display: flex; flex-direction: column; gap: 8px; padding: 16px 0 4px; border-top: 1px solid #dee3e8">
+<h3 id="phil-miha-h" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 22px; line-height: 1.25; color: #30718d">Maternal and Infant Health Survey (<a href="{{miha.home}}" target="_blank" rel="noopener" style="color: #30718d; text-decoration: underline">MIHA</a>)</h3>
 <p style="margin: 0; max-width: 900px; font-size: 15px; line-height: 1.55; color: #24384d">{{miha.geoLine}}</p>
 <details style="max-width: 900px; font-size: 13.5px; line-height: 1.5; color: #526c87">
 <summary style="cursor: pointer; min-height: 32px; font-weight: 700; color: #496b9c">About these survey estimates</summary>
@@ -692,13 +686,13 @@ A card with none of these shows the county's value alone.</li>
 <p style="margin: 8px 0 0">Source: <a href="{{miha.src}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">Maternal and Infant Health Assessment (MIHA) Data Snapshots</a>, California Department of Public Health (CDPH), Maternal, Child and Adolescent Health Division, with the University of California, San Francisco (UCSF) Center for Health Equity, in the <a href="{{miha.srcFile}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">MIHA data file</a>. Definitions: <a href="{{miha.methods}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">MIHA Methods</a>.</p>
 </details>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px">
-<sc-for list="{{miha.cards}}" as="c" hint-placeholder-count="3">
+</sc-if>
+<sc-if value="{{i.isMiha}}" hint-placeholder-val="{{false}}">
 <article style="border: 1px solid #dee3e8; border-radius: 8px; padding: 0 24px 24px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; overflow: hidden">
-<div style="margin: 0 -24px 4px; padding: 9px 24px; background: #e3eef8; border-bottom: 1px solid #30718d33; color: #1f4f7a; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; justify-content: space-between; gap: 8px"><span>MIHA survey, {{miha.period}}</span><span style="font-weight: 600; letter-spacing: 0; text-transform: none">{{c.count}}</span></div>
-<h4 style="margin: 0; font-size: 18px; line-height: 1.35; font-weight: 600; color: #12365b">{{c.title}}</h4>
+<div style="{{i.stageBand}}"><span style="{{i.stageDot}}">{{i.stageNum}}</span>{{i.stageTitle}}</div>
+<div style="display: flex; flex-direction: column; gap: 2px"><h4 style="margin: 0; font-size: 18px; line-height: 1.35; font-weight: 600; color: #12365b">{{i.title}}</h4><div style="font-size: 12px; font-weight: 600; color: #30718d">MIHA survey, {{miha.period}} · {{i.count}}</div></div>
 <div style="display: flex; flex-direction: column; gap: 18px; padding: 4px 0">
-<sc-for list="{{c.rows}}" as="m" hint-placeholder-count="3">
+<sc-for list="{{i.rows}}" as="m" hint-placeholder-count="3">
 <div class="phil-prow" style="display: flex; flex-direction: column; gap: 8px">
 <div style="font-size: 14px; line-height: 1.35; font-weight: 700; color: #12365b">{{m.label}}</div>
 <sc-if value="{{m.hasPill}}" hint-placeholder-val="{{true}}"><div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="{{m.pillStyle}}">{{m.pill}}</span></div></sc-if>
@@ -713,12 +707,13 @@ A card with none of these shows the county's value alone.</li>
 </div>
 </sc-for>
 </div>
-<sc-if value="{{c.hasMore}}" hint-placeholder-val="{{false}}"><button type="button" class="phil-noprint" onClick="{{c.toggle}}" aria-expanded="{{c.expanded}}" style="align-self: flex-start; min-height: 40px; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: #ffffff; color: #12365b; border: 1px solid #73889e">{{c.moreLabel}}</button></sc-if>
+<sc-if value="{{i.hasMore}}" hint-placeholder-val="{{false}}"><button type="button" class="phil-noprint" onClick="{{i.toggle}}" aria-expanded="{{i.expanded}}" style="align-self: flex-start; min-height: 40px; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: #ffffff; color: #12365b; border: 1px solid #73889e">{{i.moreLabel}}</button></sc-if>
 </article>
+</sc-if>
 </sc-for>
 </div>
-</section>
 </sc-if>
+</div>
 
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; gap: 16px; align-items: center">
@@ -2549,6 +2544,13 @@ A card with none of these shows the county's value alone.</li>
         st.items.forEach(function (card) { topic.flow.push(Object.assign({}, card, { isCard: true, stageNum: st.num, stageTitle: st.title,
           stageBand: "margin: 0 -24px 4px; padding: 9px 24px; background: " + c[0] + "; border-bottom: 1px solid " + c[2] + "33; color: " + c[1] + "; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 8px;",
           stageDot: "width: 20px; height: 20px; border-radius: 50%; background: " + c[2] + "; color: #ffffff; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;" })); });
+        // MIHA covers pregnancy and the months after birth, so its cards sit with the Prenatal and Birth stage.
+        if (miha && miha.show && st.title === "Prenatal and Birth") {
+          var band = "margin: 0 -24px 4px; padding: 9px 24px; background: " + c[0] + "; border-bottom: 1px solid " + c[2] + "33; color: " + c[1] + "; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 8px;";
+          var dot = "width: 20px; height: 20px; border-radius: 50%; background: " + c[2] + "; color: #ffffff; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;";
+          topic.flow.push({ isMihaHead: true });
+          miha.cards.forEach(function (mc) { topic.flow.push(Object.assign({}, mc, { isMiha: true, stageNum: st.num, stageTitle: st.title, stageBand: band, stageDot: dot })); });
+        }
       });
       var pillB = "min-height: 40px; padding: 6px 14px 6px 8px; border-radius: 999px; font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; ";
       topic.stageFilters = [{ num: "all", title: "All stages", hasNum: false }].concat((topic.stages || []).map(function (st) { return { num: st.num, title: st.title, hasNum: true }; })).map(function (f, n) {
