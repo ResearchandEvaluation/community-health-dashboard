@@ -1,0 +1,190 @@
+{
+  "key": "clrdmort",
+  "measures": [
+    {
+      "id": "clrd_death_rate_aa_2021_2023",
+      "label": "Chronic lower respiratory disease death rate, age adjusted, 3 year average",
+      "unit": "rate per 100,000",
+      "period": "2021 to 2023",
+      "values": {
+        "Butte": 33.9,
+        "Colusa": 36.9,
+        "Del Norte": 64.9,
+        "Glenn": 39.4,
+        "Humboldt": 38.4,
+        "Lake": 44.8,
+        "Mendocino": 25.8,
+        "Shasta": 59.7,
+        "Tehama": 47.5,
+        "Trinity": 41.6,
+        "Siskiyou": 44.9,
+        "Sierra": 23.9,
+        "Los Angeles": 20.1,
+        "San Bernardino": 35.5,
+        "Sonoma": 22.2,
+        "Marin": 14.4,
+        "Sutter": 36.4,
+        "Napa": 20.0,
+        "Alameda": 16.9
+      },
+      "california": 23.0,
+      "california_source": "published",
+      "higher_is_worse": true,
+      "hp_target": null,
+      "hp_objective": null,
+      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to chronic lower respiratory disease by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Sierra. California value is the statewide value published in the same CDPH table. CDPH publishes no Healthy People 2030 objective target for this indicator. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Values flagged unreliable in earlier periods: 2017 to 2019: Sierra; 2018 to 2020: Sierra; 2019 to 2021: Sierra; 2020 to 2022: Sierra.",
+      "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
+      "trend": {
+        "periods": [
+          "2017 to 2019",
+          "2018 to 2020",
+          "2019 to 2021",
+          "2020 to 2022",
+          "2021 to 2023"
+        ],
+        "values": {
+          "Butte": [
+            44.6,
+            45.3,
+            45.2,
+            36.9,
+            33.9
+          ],
+          "Colusa": [
+            38.7,
+            30.6,
+            34.6,
+            28.1,
+            36.9
+          ],
+          "Del Norte": [
+            59.4,
+            56.2,
+            57.1,
+            62.3,
+            64.9
+          ],
+          "Glenn": [
+            60.6,
+            48.3,
+            42.6,
+            36.7,
+            39.4
+          ],
+          "Humboldt": [
+            50.7,
+            47.0,
+            45.1,
+            39.7,
+            38.4
+          ],
+          "Lake": [
+            64.4,
+            56.5,
+            48.8,
+            43.9,
+            44.8
+          ],
+          "Mendocino": [
+            38.8,
+            36.9,
+            31.5,
+            27.2,
+            25.8
+          ],
+          "Shasta": [
+            71.8,
+            65.3,
+            60.4,
+            58.8,
+            59.7
+          ],
+          "Tehama": [
+            51.7,
+            53.2,
+            50.6,
+            47.8,
+            47.5
+          ],
+          "Trinity": [
+            36.9,
+            37.8,
+            47.9,
+            48.2,
+            41.6
+          ],
+          "Siskiyou": [
+            59.2,
+            61.0,
+            58.3,
+            52.3,
+            44.9
+          ],
+          "Sierra": [
+            46.4,
+            44.4,
+            39.0,
+            42.9,
+            23.9
+          ],
+          "Los Angeles": [
+            26.3,
+            25.4,
+            23.3,
+            21.5,
+            20.1
+          ],
+          "San Bernardino": [
+            49.1,
+            47.8,
+            43.5,
+            39.3,
+            35.5
+          ],
+          "Sonoma": [
+            26.3,
+            23.9,
+            22.9,
+            23.8,
+            22.2
+          ],
+          "Marin": [
+            18.5,
+            16.6,
+            14.9,
+            14.4,
+            14.4
+          ],
+          "Sutter": [
+            36.4,
+            39.3,
+            41.8,
+            38.8,
+            36.4
+          ],
+          "Napa": [
+            25.0,
+            25.9,
+            23.0,
+            21.8,
+            20.0
+          ],
+          "Alameda": [
+            21.9,
+            21.3,
+            19.8,
+            18.6,
+            16.9
+          ]
+        },
+        "california": [
+          29.7,
+          28.5,
+          26.2,
+          24.5,
+          23.0
+        ]
+      }
+    }
+  ]
+}
