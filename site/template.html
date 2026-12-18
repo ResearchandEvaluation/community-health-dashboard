@@ -380,8 +380,6 @@ A card with none of these shows the county's value alone.</li>
 <section style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <h2 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 34px; line-height: 1.2; color: #039862">{{topic.title}}</h2>
-<p style="margin: 0; max-width: 860px; font-size: 16px; line-height: 1.5"><span style="font-weight: 600">PHIL's work on this topic focuses on: </span>{{topic.population}}</p>
-<p style="margin: 0; max-width: 860px; font-size: 14px; line-height: 1.5; color: #3d556e"><span style="font-weight: 600">Counties where PHIL has current work on this topic: </span>{{topic.activeList}}</p>
 </div>
 
 <sc-if value="{{noCounty}}" hint-placeholder-val="{{false}}">
@@ -719,7 +717,9 @@ A card with none of these shows the county's value alone.</li>
 <div style="display: flex; gap: 16px; align-items: center">
 <h3 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 22px; color: #30718d">How PHIL and Partners Are Working on This Topic</h3>
 </div>
+<p style="margin: 0; max-width: 860px; font-size: 15px; line-height: 1.5"><span style="font-weight: 600">PHIL's work on this topic focuses on: </span>{{topic.population}}</p>
 <p style="margin: 0; max-width: 860px; font-size: 15px; line-height: 1.5">{{topic.intro}}</p>
+<p style="margin: 0; max-width: 860px; font-size: 14px; line-height: 1.5; color: #3d556e"><span style="font-weight: 600">Counties where PHIL has current work on this topic: </span>{{topic.activeList}}</p>
 <div style="display: flex; align-items: center; gap: 12px; padding-top: 8px"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #02784d; display: inline-block; flex-shrink: 0"></span><h4 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #12365b">In {{countyLabel}}</h4><span aria-hidden="true" style="flex: 1; height: 1px; background: #dee3e8"></span></div>
 <sc-if value="{{topic.hasHere}}" hint-placeholder-val="{{true}}">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); grid-auto-flow: row dense; gap: 20px; align-items: stretch; padding-top: 4px">
