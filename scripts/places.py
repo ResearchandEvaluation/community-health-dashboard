@@ -5,8 +5,10 @@ Surveillance System (BRFSS) 2023 data.
 California values: published by CDC, never calculated by PHIL. PLACES publishes no state value, so the California
 value comes from the published BRFSS 2023 statewide age-adjusted prevalence for the same question:
   - CDC U.S. Chronic Disease Indicators (CDI), dataset hksd-2xuw, stratification Overall, AGEADJPREV; or
-  - CDC BRFSS Age-Adjusted Prevalence Data (2011 to present), dataset d2rk-yvas, break_out Overall (CHD only,
-    because CDI has no angina or coronary heart disease prevalence indicator).
+  - CDC BRFSS Age-Adjusted Prevalence Data (2011 to present), dataset d2rk-yvas, break_out Overall, for measures
+    with no CDI indicator: CHD (CVDCRHD4), stroke (CVDSTRK3), cancer (CHCOCNC1, ever told melanoma or any other
+    type of cancer, matching the PLACES non-skin cancer or melanoma definition), and cholesterol screening
+    (_CHOLCH3, checked in past 5 years).
 Measures with no published matching California value (FOODINSECU, EMOTIONSPT, LONELINESS) get california = null.
 Update DATASET, YEAR, and the source year filters when a newer PLACES release is posted."""
 import os
@@ -30,6 +32,12 @@ MEASURES = {
     "DIABETES": ("Diagnosed diabetes among adults, age-adjusted", True, ("cdi", "DIA01")),
     "OBESITY": ("Obesity among adults, age-adjusted", True, ("cdi", "NPW14")),
     "CSMOKING": ("Current cigarette smoking among adults, age-adjusted", True, ("cdi", "TOB04")),
+    "HIGHCHOL": ("High cholesterol among adults who have ever been screened, age-adjusted", True, ("cdi", "CVD03")),
+    "STROKE": ("Stroke among adults, age-adjusted", True, ("brfss", "CVDSTRK3", "Yes")),
+    "COPD": ("Chronic obstructive pulmonary disease (COPD) among adults, age-adjusted", True, ("cdi", "COPD01")),
+    "CANCER": ("Cancer (non-skin) or melanoma among adults, age-adjusted", True, ("brfss", "CHCOCNC1", "Yes")),
+    "CHOLSCREEN": ("Cholesterol screening within the past 5 years among adults, age-adjusted", False,
+                   ("brfss", "_CHOLCH3", "Checked in past 5 years")),
     "BPMED": ("Taking medicine to control high blood pressure among adults with high blood pressure, age-adjusted",
               False, ("cdi", "CVD02")),
     "CHECKUP": ("Routine checkup with a doctor within the past year among adults, age-adjusted", False,
@@ -59,8 +67,11 @@ NO_STATE_REASON = {
                    "so it is not shown."),
 }
 GROUPS = {
-    "places": ["BPHIGH", "CHD"],
-    "placesRisk": ["DIABETES", "OBESITY", "CSMOKING"],
+    "places": ["BPHIGH", "HIGHCHOL"],
+    "placesRisk": ["OBESITY", "CSMOKING"],
+    "placesHeart": ["CHD", "STROKE"],
+    "placesChronic": ["DIABETES", "COPD", "CANCER"],
+    "placesChol": ["CHOLSCREEN"],
     "placesBPmed": ["BPMED", "CHECKUP"],
     "placesSocial": ["FOODINSECU", "LACKTRPT"],
     "placesMH": ["MHLTH", "DEPRESSION"],
