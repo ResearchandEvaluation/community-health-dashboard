@@ -1,0 +1,7017 @@
+{
+  "key": "miha",
+  "period": "2020 to 2022",
+  "source_url": "https://www.cdph.ca.gov/documents/cfh/dmcah/miha/mihasnapshotsdata.csv",
+  "page_url": "https://www.cdph.ca.gov/cfh/dmcah/miha/data-snapshots-dashboard/",
+  "methods_url": "https://www.cdph.ca.gov/cfh/dmcah/miha/methods/",
+  "home_url": "https://www.cdph.ca.gov/cfh/dmcah/miha/",
+  "instructions_url": "https://www.cdph.ca.gov/cfh/dmcah/miha/dashboard-instructions/",
+  "geo": {
+    "Butte": {
+      "type": "county",
+      "name": "Butte County"
+    },
+    "Colusa": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Del Norte": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Glenn": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Humboldt": {
+      "type": "county",
+      "name": "Humboldt County"
+    },
+    "Lake": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Mendocino": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Shasta": {
+      "type": "county",
+      "name": "Shasta County"
+    },
+    "Tehama": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Trinity": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Siskiyou": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Sierra": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Los Angeles": {
+      "type": "county",
+      "name": "Los Angeles County"
+    },
+    "San Bernardino": {
+      "type": "county",
+      "name": "San Bernardino County"
+    },
+    "Sonoma": {
+      "type": "county",
+      "name": "Sonoma County"
+    },
+    "Marin": {
+      "type": "county",
+      "name": "Marin County"
+    },
+    "Sutter": {
+      "type": "region",
+      "name": "Greater Sacramento Region",
+      "region_counties": 6
+    },
+    "Napa": {
+      "type": "county",
+      "name": "Napa County"
+    },
+    "Alameda": {
+      "type": "county",
+      "name": "Alameda County"
+    }
+  },
+  "topics": [
+    {
+      "name": "Mental Health",
+      "measures": [
+        {
+          "label": "Screened for mental health conditions, prenatal",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 67.2,
+              "lo": 66.1,
+              "hi": 68.3,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 76.1,
+              "lo": 72.3,
+              "hi": 79.8,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 78.0,
+              "lo": 73.7,
+              "hi": 82.2,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 73.8,
+              "lo": 68.8,
+              "hi": 78.8,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 71.5,
+              "lo": 63.1,
+              "hi": 79.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 82.7,
+              "lo": 76.1,
+              "hi": 89.4,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 61.0,
+              "lo": 58.3,
+              "hi": 63.7,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 71.5,
+              "lo": 64.3,
+              "hi": 78.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 83.0,
+              "lo": 76.6,
+              "hi": 89.4,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 69.0,
+              "lo": 64.0,
+              "hi": 73.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 71.5,
+              "lo": 63.0,
+              "hi": 80.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 80.8,
+              "lo": 75.0,
+              "hi": 86.6,
+              "two_years": true,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Screened for mental health conditions, postpartum",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 68.3,
+              "lo": 67.2,
+              "hi": 69.4,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 71.3,
+              "lo": 67.6,
+              "hi": 75.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 80.4,
+              "lo": 76.4,
+              "hi": 84.4,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 73.3,
+              "lo": 68.1,
+              "hi": 78.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 81.8,
+              "lo": 74.8,
+              "hi": 88.9,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 81.6,
+              "lo": 74.1,
+              "hi": 89.1,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 63.6,
+              "lo": 60.9,
+              "hi": 66.3,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 80.6,
+              "lo": 74.8,
+              "hi": 86.4,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 75.6,
+              "lo": 68.7,
+              "hi": 82.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 68.4,
+              "lo": 63.4,
+              "hi": 73.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 69.0,
+              "lo": 60.6,
+              "hi": 77.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 76.7,
+              "lo": 71.2,
+              "hi": 82.2,
+              "two_years": true,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Screened for mental health conditions, prenatal or postpartum",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 82.4,
+              "lo": 81.5,
+              "hi": 83.3,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 87.6,
+              "lo": 84.6,
+              "hi": 90.6,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 91.0,
+              "lo": 88.3,
+              "hi": 93.8,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 86.0,
+              "lo": 81.9,
+              "hi": 90.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 89.9,
+              "lo": 85.0,
+              "hi": 94.9,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 90.9,
+              "lo": 85.5,
+              "hi": 96.3,
+              "caution": true,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 76.8,
+              "lo": 74.4,
+              "hi": 79.1,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 87.1,
+              "lo": 82.2,
+              "hi": 92.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 89.6,
+              "lo": 84.2,
+              "hi": 95.0,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 82.8,
+              "lo": 78.8,
+              "hi": 86.8,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 86.0,
+              "lo": 79.8,
+              "hi": 92.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 90.9,
+              "lo": 87.0,
+              "hi": 94.8,
+              "two_years": true,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Depression before pregnancy",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 10.5,
+              "lo": 9.9,
+              "hi": 11.1
+            },
+            "Greater Sacramento Region": {
+              "p": 14.7,
+              "lo": 12.3,
+              "hi": 17.1,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 21.8,
+              "lo": 18.1,
+              "hi": 25.6,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 10.7,
+              "lo": 7.9,
+              "hi": 13.6,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 17.2,
+              "lo": 11.8,
+              "hi": 22.6,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 26.5,
+              "lo": 19.2,
+              "hi": 33.8,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 8.5,
+              "lo": 7.2,
+              "hi": 9.8,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 9.3,
+              "lo": 4.8,
+              "hi": 13.9,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 10.8,
+              "lo": 6.6,
+              "hi": 15.0,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 11.9,
+              "lo": 8.9,
+              "hi": 15.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 20.5,
+              "lo": 13.8,
+              "hi": 27.3,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 15.2,
+              "lo": 11.5,
+              "hi": 18.8,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Prenatal depression symptoms",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 14.8,
+              "lo": 14.1,
+              "hi": 15.5
+            },
+            "Greater Sacramento Region": {
+              "p": 15.5,
+              "lo": 12.9,
+              "hi": 18.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 21.7,
+              "lo": 17.6,
+              "hi": 25.8,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 15.0,
+              "lo": 11.7,
+              "hi": 18.2,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 15.5,
+              "lo": 10.4,
+              "hi": 20.7,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 16.9,
+              "lo": 10.8,
+              "hi": 22.9,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 12.6,
+              "lo": 11.1,
+              "hi": 14.1,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 9.7,
+              "lo": 4.8,
+              "hi": 14.6,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 10.1,
+              "lo": 5.7,
+              "hi": 14.5,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 17.0,
+              "lo": 13.8,
+              "hi": 20.2,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 16.9,
+              "lo": 9.9,
+              "hi": 23.8,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 14.1,
+              "lo": 10.1,
+              "hi": 18.1,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Prenatal anxiety symptoms",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 20.9,
+              "lo": 20.1,
+              "hi": 21.7
+            },
+            "Greater Sacramento Region": {
+              "p": 23.1,
+              "lo": 20.3,
+              "hi": 26.0,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 25.5,
+              "lo": 21.4,
+              "hi": 29.5,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 21.9,
+              "lo": 18.0,
+              "hi": 25.8,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 18.4,
+              "lo": 13.3,
+              "hi": 23.5,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 30.1,
+              "lo": 23.0,
+              "hi": 37.1,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 18.7,
+              "lo": 16.9,
+              "hi": 20.5,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 21.2,
+              "lo": 14.7,
+              "hi": 27.6,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 15.1,
+              "lo": 10.1,
+              "hi": 20.2,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 22.2,
+              "lo": 18.6,
+              "hi": 25.8,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 23.5,
+              "lo": 16.5,
+              "hi": 30.6,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 24.9,
+              "lo": 20.3,
+              "hi": 29.5,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Postpartum depression symptoms",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 14.1,
+              "lo": 13.5,
+              "hi": 14.8
+            },
+            "Greater Sacramento Region": {
+              "p": 14.1,
+              "lo": 11.6,
+              "hi": 16.5,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 15.9,
+              "lo": 12.8,
+              "hi": 19.1,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 14.5,
+              "lo": 11.3,
+              "hi": 17.8,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 16.0,
+              "lo": 10.9,
+              "hi": 21.2,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 20.4,
+              "lo": 13.8,
+              "hi": 27.0,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 12.8,
+              "lo": 11.3,
+              "hi": 14.3,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 12.2,
+              "lo": 7.3,
+              "hi": 17.1,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 10.4,
+              "lo": 6.3,
+              "hi": 14.5,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 15.7,
+              "lo": 12.6,
+              "hi": 18.9,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 15.2,
+              "lo": 9.4,
+              "hi": 20.9,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 14.9,
+              "lo": 11.3,
+              "hi": 18.5,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Postpartum anxiety symptoms",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 18.1,
+              "lo": 17.4,
+              "hi": 18.9
+            },
+            "Greater Sacramento Region": {
+              "p": 20.0,
+              "lo": 17.3,
+              "hi": 22.8,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 21.1,
+              "lo": 17.3,
+              "hi": 24.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 18.4,
+              "lo": 14.8,
+              "hi": 22.0,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 17.6,
+              "lo": 12.7,
+              "hi": 22.5,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 27.4,
+              "lo": 20.6,
+              "hi": 34.2,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 16.9,
+              "lo": 15.2,
+              "hi": 18.6,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 17.0,
+              "lo": 11.5,
+              "hi": 22.4,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 15.3,
+              "lo": 10.1,
+              "hi": 20.4,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 17.9,
+              "lo": 14.5,
+              "hi": 21.3,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 21.1,
+              "lo": 14.4,
+              "hi": 27.9,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 24.9,
+              "lo": 20.5,
+              "hi": 29.4,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Anxiety or depression symptoms, prenatal or postpartum",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 35.4,
+              "lo": 34.5,
+              "hi": 36.4
+            },
+            "Greater Sacramento Region": {
+              "p": 38.0,
+              "lo": 34.6,
+              "hi": 41.4,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 41.6,
+              "lo": 37.2,
+              "hi": 46.1,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 36.7,
+              "lo": 32.2,
+              "hi": 41.3,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 35.5,
+              "lo": 28.8,
+              "hi": 42.2,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 47.7,
+              "lo": 40.3,
+              "hi": 55.2,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 32.7,
+              "lo": 30.6,
+              "hi": 34.9,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 30.6,
+              "lo": 23.7,
+              "hi": 37.5,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 25.7,
+              "lo": 19.3,
+              "hi": 32.1,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 35.9,
+              "lo": 31.6,
+              "hi": 40.1,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 37.7,
+              "lo": 29.8,
+              "hi": 45.7,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 41.1,
+              "lo": 35.9,
+              "hi": 46.3,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Perceived need for mental health care",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 31.6,
+              "lo": 30.7,
+              "hi": 32.6
+            },
+            "Greater Sacramento Region": {
+              "p": 33.0,
+              "lo": 29.7,
+              "hi": 36.2,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 33.7,
+              "lo": 29.5,
+              "hi": 38.0,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 34.9,
+              "lo": 30.4,
+              "hi": 39.3,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 32.2,
+              "lo": 25.3,
+              "hi": 39.1,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 43.1,
+              "lo": 35.8,
+              "hi": 50.4,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 31.2,
+              "lo": 29.1,
+              "hi": 33.4,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 35.3,
+              "lo": 28.4,
+              "hi": 42.2,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 31.2,
+              "lo": 24.4,
+              "hi": 38.1,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 32.6,
+              "lo": 28.4,
+              "hi": 36.8,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 30.0,
+              "lo": 22.7,
+              "hi": 37.3,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 38.8,
+              "lo": 33.6,
+              "hi": 44.0,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Receipt of mental health care when needed",
+          "group": "Mental Health",
+          "values": {
+            "California": {
+              "p": 53.9,
+              "lo": 52.1,
+              "hi": 55.6
+            },
+            "Greater Sacramento Region": {
+              "p": 52.8,
+              "lo": 46.9,
+              "hi": 58.6,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 60.1,
+              "lo": 52.1,
+              "hi": 68.2,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 58.5,
+              "lo": 50.9,
+              "hi": 66.0,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 48.8,
+              "lo": 35.8,
+              "hi": 61.9,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 69.5,
+              "lo": 58.4,
+              "hi": 80.6,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 55.1,
+              "lo": 51.0,
+              "hi": 59.2,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 58.7,
+              "lo": 46.9,
+              "hi": 70.4,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 56.7,
+              "lo": 43.8,
+              "hi": 69.6,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 47.2,
+              "lo": 39.3,
+              "hi": 55.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 73.6,
+              "lo": 62.3,
+              "hi": 85.0,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 69.9,
+              "lo": 61.4,
+              "hi": 78.4,
+              "sig": "higher"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health before Pregnancy",
+      "measures": [
+        {
+          "label": "Asthma before pregnancy",
+          "group": "Health before Pregnancy",
+          "values": {
+            "California": {
+              "p": 9.5,
+              "lo": 8.9,
+              "hi": 10.1
+            },
+            "Greater Sacramento Region": {
+              "p": 13.7,
+              "lo": 11.4,
+              "hi": 16.0,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 14.2,
+              "lo": 10.6,
+              "hi": 17.8,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 8.2,
+              "lo": 5.9,
+              "hi": 10.6,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 17.6,
+              "lo": 11.1,
+              "hi": 24.0,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 15.9,
+              "lo": 9.6,
+              "hi": 22.1,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 8.2,
+              "lo": 6.9,
+              "hi": 9.5,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 11.7,
+              "lo": 6.1,
+              "hi": 17.3,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 9.4,
+              "lo": 4.8,
+              "hi": 14.0,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 11.1,
+              "lo": 8.3,
+              "hi": 13.8,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 11.2,
+              "lo": 6.5,
+              "hi": 15.9,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 16.3,
+              "lo": 12.3,
+              "hi": 20.4,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Diabetes before pregnancy",
+          "group": "Health before Pregnancy",
+          "values": {
+            "California": {
+              "p": 3.1,
+              "lo": 2.7,
+              "hi": 3.4
+            },
+            "Greater Sacramento Region": {
+              "p": 3.6,
+              "lo": 1.9,
+              "hi": 5.3,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 2.6,
+              "lo": 1.4,
+              "hi": 3.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 4.0,
+              "lo": 2.1,
+              "hi": 5.9,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 5.0,
+              "lo": 1.4,
+              "hi": 8.6,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Los Angeles": {
+              "p": 2.3,
+              "lo": 1.7,
+              "hi": 3.0,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": 5.5,
+              "lo": 0.6,
+              "hi": 10.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 2.7,
+              "lo": 1.2,
+              "hi": 4.3,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": 3.1,
+              "lo": 1.5,
+              "hi": 4.7,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Hypertension before pregnancy",
+          "group": "Health before Pregnancy",
+          "values": {
+            "California": {
+              "p": 3.8,
+              "lo": 3.5,
+              "hi": 4.2
+            },
+            "Greater Sacramento Region": {
+              "p": 3.3,
+              "lo": 2.2,
+              "hi": 4.3,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 5.0,
+              "lo": 2.8,
+              "hi": 7.3,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 4.4,
+              "lo": 2.5,
+              "hi": 6.2,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 3.7,
+              "lo": 1.4,
+              "hi": 6.0,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 3.1,
+              "lo": 0.5,
+              "hi": 5.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 3.6,
+              "lo": 2.8,
+              "hi": 4.4,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 3.4,
+              "lo": 0.8,
+              "hi": 5.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 4.9,
+              "lo": 1.0,
+              "hi": 8.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 3.8,
+              "lo": 2.1,
+              "hi": 5.5,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": 3.7,
+              "lo": 1.7,
+              "hi": 5.6,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "In good to excellent health before pregnancy",
+          "group": "Health before Pregnancy",
+          "values": {
+            "California": {
+              "p": 91.4,
+              "lo": 90.9,
+              "hi": 91.9
+            },
+            "Greater Sacramento Region": {
+              "p": 91.7,
+              "lo": 89.8,
+              "hi": 93.7,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 89.3,
+              "lo": 86.5,
+              "hi": 92.1,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 92.6,
+              "lo": 90.2,
+              "hi": 95.1,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 88.2,
+              "lo": 83.4,
+              "hi": 92.9,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 90.7,
+              "lo": 85.8,
+              "hi": 95.6,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 91.2,
+              "lo": 90.0,
+              "hi": 92.5,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 94.9,
+              "lo": 90.9,
+              "hi": 98.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 92.8,
+              "lo": 88.8,
+              "hi": 96.8,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 91.5,
+              "lo": 88.9,
+              "hi": 94.1,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 91.4,
+              "lo": 86.8,
+              "hi": 96.0,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 93.3,
+              "lo": 90.2,
+              "hi": 96.5,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Nutrition",
+      "measures": [
+        {
+          "label": "Food insecurity during pregnancy",
+          "group": "Nutrition",
+          "values": {
+            "California": {
+              "p": 20.0,
+              "lo": 19.2,
+              "hi": 20.8
+            },
+            "Greater Sacramento Region": {
+              "p": 18.1,
+              "lo": 15.3,
+              "hi": 21.0,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 24.5,
+              "lo": 20.4,
+              "hi": 28.6,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 15.8,
+              "lo": 12.3,
+              "hi": 19.2,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 23.7,
+              "lo": 17.5,
+              "hi": 30.0,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 25.5,
+              "lo": 18.4,
+              "hi": 32.6,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 20.4,
+              "lo": 18.5,
+              "hi": 22.3,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 15.3,
+              "lo": 10.0,
+              "hi": 20.6,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 19.2,
+              "lo": 13.4,
+              "hi": 25.0,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 24.2,
+              "lo": 20.3,
+              "hi": 28.1,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 13.8,
+              "lo": 8.6,
+              "hi": 18.9,
+              "sig": "lower"
+            },
+            "Sonoma": {
+              "p": 22.5,
+              "lo": 17.9,
+              "hi": 27.2,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Food insecurity, postpartum",
+          "group": "Nutrition",
+          "values": {
+            "California": {
+              "p": 17.7,
+              "lo": 16.8,
+              "hi": 18.6,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 16.7,
+              "lo": 13.6,
+              "hi": 19.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 19.3,
+              "lo": 15.0,
+              "hi": 23.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 13.0,
+              "lo": 8.9,
+              "hi": 17.1,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 20.6,
+              "lo": 12.8,
+              "hi": 28.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 21.3,
+              "lo": 13.0,
+              "hi": 29.6,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 18.2,
+              "lo": 16.1,
+              "hi": 20.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 18.7,
+              "lo": 11.4,
+              "hi": 26.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 18.3,
+              "lo": 11.5,
+              "hi": 25.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 20.1,
+              "lo": 15.6,
+              "hi": 24.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 15.0,
+              "lo": 8.2,
+              "hi": 21.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 14.7,
+              "lo": 9.7,
+              "hi": 19.8,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Participated in WIC during pregnancy",
+          "group": "Nutrition Program Participation",
+          "values": {
+            "California": {
+              "p": 42.1,
+              "lo": 41.1,
+              "hi": 43.1
+            },
+            "Greater Sacramento Region": {
+              "p": 34.6,
+              "lo": 31.2,
+              "hi": 38.0,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 42.7,
+              "lo": 38.3,
+              "hi": 47.0,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 27.1,
+              "lo": 22.7,
+              "hi": 31.4,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 41.1,
+              "lo": 34.0,
+              "hi": 48.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 47.6,
+              "lo": 40.1,
+              "hi": 55.2,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 49.0,
+              "lo": 46.6,
+              "hi": 51.3,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 23.0,
+              "lo": 16.5,
+              "hi": 29.6,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 31.0,
+              "lo": 24.0,
+              "hi": 38.0,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 52.0,
+              "lo": 47.4,
+              "hi": 56.5,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 41.3,
+              "lo": 33.3,
+              "hi": 49.2,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 31.4,
+              "lo": 26.3,
+              "hi": 36.4,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Received CalFresh during pregnancy",
+          "group": "Nutrition Program Participation",
+          "values": {
+            "California": {
+              "p": 19.8,
+              "lo": 19.0,
+              "hi": 20.6
+            },
+            "Greater Sacramento Region": {
+              "p": 22.6,
+              "lo": 19.6,
+              "hi": 25.6,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 26.1,
+              "lo": 22.0,
+              "hi": 30.2,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 15.4,
+              "lo": 11.9,
+              "hi": 18.9,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 24.2,
+              "lo": 18.1,
+              "hi": 30.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 26.0,
+              "lo": 19.3,
+              "hi": 32.7,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 21.6,
+              "lo": 19.8,
+              "hi": 23.5,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 10.6,
+              "lo": 5.0,
+              "hi": 16.2,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 10.9,
+              "lo": 6.7,
+              "hi": 15.0,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 24.9,
+              "lo": 21.2,
+              "hi": 28.7,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 27.1,
+              "lo": 19.6,
+              "hi": 34.7,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 14.4,
+              "lo": 10.4,
+              "hi": 18.5,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Received CalFresh, postpartum",
+          "group": "Nutrition Program Participation",
+          "values": {
+            "California": {
+              "p": 23.7,
+              "lo": 22.9,
+              "hi": 24.6
+            },
+            "Greater Sacramento Region": {
+              "p": 25.7,
+              "lo": 22.5,
+              "hi": 28.9,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 26.7,
+              "lo": 22.6,
+              "hi": 30.7,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 17.3,
+              "lo": 13.6,
+              "hi": 21.0,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 28.1,
+              "lo": 21.7,
+              "hi": 34.5,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 27.0,
+              "lo": 20.4,
+              "hi": 33.6,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 27.7,
+              "lo": 25.6,
+              "hi": 29.7,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 11.4,
+              "lo": 5.8,
+              "hi": 17.0,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 14.1,
+              "lo": 9.3,
+              "hi": 18.9,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 29.7,
+              "lo": 25.7,
+              "hi": 33.8,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 25.0,
+              "lo": 17.7,
+              "hi": 32.2,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 15.2,
+              "lo": 11.2,
+              "hi": 19.2,
+              "sig": "lower"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Intimate Partner Violence",
+      "measures": [
+        {
+          "label": "Physical or psychological IPV during pregnancy",
+          "group": "Intimate Partner Violence (IPV)",
+          "values": {
+            "California": {
+              "p": 5.2,
+              "lo": 4.7,
+              "hi": 5.6
+            },
+            "Greater Sacramento Region": {
+              "p": 4.1,
+              "lo": 2.8,
+              "hi": 5.4,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 7.8,
+              "lo": 5.2,
+              "hi": 10.4,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 3.1,
+              "lo": 1.7,
+              "hi": 4.5,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 6.0,
+              "lo": 2.7,
+              "hi": 9.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 8.4,
+              "lo": 3.3,
+              "hi": 13.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 5.0,
+              "lo": 3.9,
+              "hi": 6.0,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 6.7,
+              "lo": 1.9,
+              "hi": 11.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 3.9,
+              "lo": 1.3,
+              "hi": 6.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 7.1,
+              "lo": 4.8,
+              "hi": 9.3,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 3.8,
+              "lo": 1.4,
+              "hi": 6.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 5.6,
+              "lo": 3.0,
+              "hi": 8.1,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Physical, psychological, or sexual IPV during pregnancy",
+          "group": "Intimate Partner Violence (IPV)",
+          "values": {
+            "California": {
+              "p": 5.4,
+              "lo": 5.0,
+              "hi": 5.9
+            },
+            "Greater Sacramento Region": {
+              "p": 4.3,
+              "lo": 3.0,
+              "hi": 5.6,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 8.1,
+              "lo": 5.5,
+              "hi": 10.7,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 3.1,
+              "lo": 1.7,
+              "hi": 4.5,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 6.0,
+              "lo": 2.7,
+              "hi": 9.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 8.4,
+              "lo": 3.3,
+              "hi": 13.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 5.1,
+              "lo": 4.1,
+              "hi": 6.2,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 7.0,
+              "lo": 2.1,
+              "hi": 11.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 3.9,
+              "lo": 1.3,
+              "hi": 6.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 7.3,
+              "lo": 5.0,
+              "hi": 9.6,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 3.9,
+              "lo": 1.5,
+              "hi": 6.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 6.0,
+              "lo": 3.4,
+              "hi": 8.6,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Physical, psychological, or sexual IPV, postpartum",
+          "group": "Intimate Partner Violence (IPV)",
+          "values": {
+            "California": {
+              "p": 3.7,
+              "lo": 3.3,
+              "hi": 4.2,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 3.5,
+              "lo": 1.9,
+              "hi": 5.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 5.5,
+              "lo": 2.9,
+              "hi": 8.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 3.8,
+              "lo": 1.6,
+              "hi": 6.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 3.9,
+              "lo": 0.4,
+              "hi": 7.4,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 6.5,
+              "lo": 0.4,
+              "hi": 12.6,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 3.2,
+              "lo": 2.2,
+              "hi": 4.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 5.8,
+              "lo": 0.4,
+              "hi": 11.2,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "San Bernardino": {
+              "p": 5.4,
+              "lo": 2.9,
+              "hi": 7.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Sonoma": {
+              "p": 3.3,
+              "lo": 1.4,
+              "hi": 5.3,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Substance Use",
+      "measures": [
+        {
+          "label": "Any alcohol use, 3rd trimester",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 7.3,
+              "lo": 6.8,
+              "hi": 7.8
+            },
+            "Greater Sacramento Region": {
+              "p": 6.9,
+              "lo": 5.3,
+              "hi": 8.6,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 9.9,
+              "lo": 7.1,
+              "hi": 12.6,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 11.0,
+              "lo": 7.9,
+              "hi": 14.0,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 6.3,
+              "lo": 3.1,
+              "hi": 9.4,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 9.7,
+              "lo": 5.4,
+              "hi": 14.0,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 7.3,
+              "lo": 6.1,
+              "hi": 8.6,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 14.6,
+              "lo": 10.0,
+              "hi": 19.3,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 13.7,
+              "lo": 7.8,
+              "hi": 19.6,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 4.1,
+              "lo": 2.5,
+              "hi": 5.7,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 9.3,
+              "lo": 3.6,
+              "hi": 15.0,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 10.3,
+              "lo": 7.3,
+              "hi": 13.2,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Any binge drinking, 3 months before pregnancy",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 15.6,
+              "lo": 14.9,
+              "hi": 16.3
+            },
+            "Greater Sacramento Region": {
+              "p": 14.8,
+              "lo": 12.5,
+              "hi": 17.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 17.7,
+              "lo": 14.5,
+              "hi": 20.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 12.1,
+              "lo": 9.0,
+              "hi": 15.3,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 16.5,
+              "lo": 11.4,
+              "hi": 21.5,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 24.8,
+              "lo": 17.7,
+              "hi": 31.9,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 13.8,
+              "lo": 12.2,
+              "hi": 15.4,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 12.6,
+              "lo": 8.1,
+              "hi": 17.0,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 16.5,
+              "lo": 10.9,
+              "hi": 22.0,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 16.2,
+              "lo": 12.8,
+              "hi": 19.7,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 16.8,
+              "lo": 11.1,
+              "hi": 22.5,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 20.1,
+              "lo": 16.1,
+              "hi": 24.1,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Any cannabis use during pregnancy",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 5.2,
+              "lo": 4.8,
+              "hi": 5.6
+            },
+            "Greater Sacramento Region": {
+              "p": 8.1,
+              "lo": 6.3,
+              "hi": 9.9,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 17.1,
+              "lo": 13.4,
+              "hi": 20.8,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 3.9,
+              "lo": 2.4,
+              "hi": 5.3,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 16.7,
+              "lo": 11.3,
+              "hi": 22.2,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 19.8,
+              "lo": 12.9,
+              "hi": 26.8,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 3.9,
+              "lo": 3.0,
+              "hi": 4.8,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 4.8,
+              "lo": 0.9,
+              "hi": 8.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 8.9,
+              "lo": 4.8,
+              "hi": 12.9,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 5.4,
+              "lo": 3.7,
+              "hi": 7.2,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 14.6,
+              "lo": 8.6,
+              "hi": 20.6,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 9.1,
+              "lo": 5.8,
+              "hi": 12.3,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Any cannabis use, postpartum",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 7.0,
+              "lo": 6.5,
+              "hi": 7.5
+            },
+            "Greater Sacramento Region": {
+              "p": 9.4,
+              "lo": 7.4,
+              "hi": 11.3,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 18.1,
+              "lo": 14.3,
+              "hi": 21.8,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 5.9,
+              "lo": 4.0,
+              "hi": 7.8,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 15.5,
+              "lo": 10.4,
+              "hi": 20.7,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 22.7,
+              "lo": 15.5,
+              "hi": 29.8,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 5.8,
+              "lo": 4.7,
+              "hi": 6.8,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 6.5,
+              "lo": 2.3,
+              "hi": 10.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 8.7,
+              "lo": 4.2,
+              "hi": 13.1,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 5.1,
+              "lo": 3.2,
+              "hi": 7.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 18.6,
+              "lo": 11.6,
+              "hi": 25.6,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 9.4,
+              "lo": 6.2,
+              "hi": 12.7,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Any cigarette smoking, 3 months before pregnancy",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 5.7,
+              "lo": 5.3,
+              "hi": 6.2
+            },
+            "Greater Sacramento Region": {
+              "p": 7.1,
+              "lo": 5.3,
+              "hi": 8.9,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 17.3,
+              "lo": 13.5,
+              "hi": 21.0,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 6.1,
+              "lo": 3.8,
+              "hi": 8.4,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 14.8,
+              "lo": 9.7,
+              "hi": 19.8,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 20.3,
+              "lo": 13.7,
+              "hi": 26.9,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 4.5,
+              "lo": 3.5,
+              "hi": 5.4,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": 6.1,
+              "lo": 2.9,
+              "hi": 9.2,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 6.9,
+              "lo": 4.5,
+              "hi": 9.3,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 9.8,
+              "lo": 6.0,
+              "hi": 13.6,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 6.0,
+              "lo": 3.4,
+              "hi": 8.6,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Any cigarette smoking, 3rd trimester",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 1.7,
+              "lo": 1.5,
+              "hi": 2.0
+            },
+            "Greater Sacramento Region": {
+              "p": 2.8,
+              "lo": 1.8,
+              "hi": 3.9,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 9.8,
+              "lo": 6.5,
+              "hi": 13.1,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 1.6,
+              "lo": 0.2,
+              "hi": 2.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 6.2,
+              "lo": 3.1,
+              "hi": 9.3,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 10.8,
+              "lo": 5.1,
+              "hi": 16.5,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 1.0,
+              "lo": 0.6,
+              "hi": 1.5,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 1.4,
+              "lo": 0.6,
+              "hi": 2.2,
+              "caution": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 5.7,
+              "lo": 2.6,
+              "hi": 8.8,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            }
+          }
+        },
+        {
+          "label": "Any cigarette smoking, postpartum",
+          "group": "Substance Use",
+          "values": {
+            "California": {
+              "p": 2.5,
+              "lo": 2.2,
+              "hi": 2.8
+            },
+            "Greater Sacramento Region": {
+              "p": 4.6,
+              "lo": 3.0,
+              "hi": 6.2,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 11.5,
+              "lo": 8.1,
+              "hi": 15.0,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 2.3,
+              "lo": 0.8,
+              "hi": 3.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 7.9,
+              "lo": 4.1,
+              "hi": 11.8,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 12.6,
+              "lo": 6.8,
+              "hi": 18.4,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 1.6,
+              "lo": 1.1,
+              "hi": 2.1,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": 2.7,
+              "lo": 0.5,
+              "hi": 4.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 2.9,
+              "lo": 1.4,
+              "hi": 4.3,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 6.5,
+              "lo": 3.4,
+              "hi": 9.7,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 2.8,
+              "lo": 0.7,
+              "hi": 4.9,
+              "caution": true,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Delivery Experiences",
+      "measures": [
+        {
+          "label": "Did not have a support person present during delivery",
+          "group": "Delivery Experiences",
+          "values": {
+            "California": {
+              "p": 2.8,
+              "lo": 2.5,
+              "hi": 3.2
+            },
+            "Greater Sacramento Region": {
+              "p": 1.7,
+              "lo": 0.6,
+              "hi": 2.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 1.7,
+              "lo": 0.7,
+              "hi": 2.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 1.8,
+              "lo": 0.8,
+              "hi": 2.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": 1.9,
+              "lo": 0.4,
+              "hi": 3.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 3.9,
+              "lo": 3.0,
+              "hi": 4.8,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 3.4,
+              "lo": 2.1,
+              "hi": 4.8,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            }
+          }
+        },
+        {
+          "label": "Rarely or never felt heard or listened to by providers during delivery",
+          "group": "Delivery Experiences",
+          "values": {
+            "California": {
+              "p": 10.2,
+              "lo": 9.4,
+              "hi": 10.9,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 10.1,
+              "lo": 7.4,
+              "hi": 12.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 9.5,
+              "lo": 6.6,
+              "hi": 12.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 7.2,
+              "lo": 4.3,
+              "hi": 10.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 9.4,
+              "lo": 3.7,
+              "hi": 15.1,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 9.0,
+              "lo": 4.5,
+              "hi": 13.6,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 11.1,
+              "lo": 9.3,
+              "hi": 12.8,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 10.3,
+              "lo": 2.9,
+              "hi": 17.7,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 8.3,
+              "lo": 3.3,
+              "hi": 13.2,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 15.2,
+              "lo": 11.0,
+              "hi": 19.4,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 10.2,
+              "lo": 4.9,
+              "hi": 15.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 11.3,
+              "lo": 6.3,
+              "hi": 16.3,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Family Planning",
+      "measures": [
+        {
+          "label": "Any contraception used, postpartum",
+          "group": "Postpartum Contraception Use",
+          "values": {
+            "California": {
+              "p": 79.3,
+              "lo": 78.3,
+              "hi": 80.3,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 82.1,
+              "lo": 79.0,
+              "hi": 85.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 82.2,
+              "lo": 77.9,
+              "hi": 86.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 70.0,
+              "lo": 64.5,
+              "hi": 75.5,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 87.9,
+              "lo": 82.7,
+              "hi": 93.0,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 76.2,
+              "lo": 68.1,
+              "hi": 84.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 78.2,
+              "lo": 76.0,
+              "hi": 80.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 75.1,
+              "lo": 67.6,
+              "hi": 82.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 84.8,
+              "lo": 78.7,
+              "hi": 90.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 81.4,
+              "lo": 77.3,
+              "hi": 85.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 82.3,
+              "lo": 75.4,
+              "hi": 89.3,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 84.7,
+              "lo": 79.3,
+              "hi": 90.0,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Least effective method of contraception used, postpartum",
+          "group": "Postpartum Contraception Use",
+          "values": {
+            "California": {
+              "p": 32.5,
+              "lo": 31.4,
+              "hi": 33.7,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 31.3,
+              "lo": 27.5,
+              "hi": 35.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 30.3,
+              "lo": 25.7,
+              "hi": 35.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 29.6,
+              "lo": 24.6,
+              "hi": 34.6,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 28.9,
+              "lo": 21.0,
+              "hi": 36.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 27.6,
+              "lo": 19.3,
+              "hi": 35.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 34.5,
+              "lo": 31.8,
+              "hi": 37.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 29.4,
+              "lo": 22.0,
+              "hi": 36.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 28.7,
+              "lo": 21.0,
+              "hi": 36.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 30.8,
+              "lo": 25.7,
+              "hi": 35.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 37.4,
+              "lo": 27.6,
+              "hi": 47.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 25.3,
+              "lo": 19.9,
+              "hi": 30.8,
+              "two_years": true,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Moderately effective method of contraception used, postpartum",
+          "group": "Postpartum Contraception Use",
+          "values": {
+            "California": {
+              "p": 21.0,
+              "lo": 20.0,
+              "hi": 21.9,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 23.8,
+              "lo": 20.1,
+              "hi": 27.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 23.7,
+              "lo": 19.3,
+              "hi": 28.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 12.7,
+              "lo": 8.9,
+              "hi": 16.6,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 31.9,
+              "lo": 22.2,
+              "hi": 41.5,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 21.8,
+              "lo": 13.6,
+              "hi": 30.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 19.7,
+              "lo": 17.5,
+              "hi": 21.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 20.7,
+              "lo": 13.3,
+              "hi": 28.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 26.7,
+              "lo": 18.4,
+              "hi": 35.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 23.2,
+              "lo": 18.5,
+              "hi": 27.8,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 18.6,
+              "lo": 12.1,
+              "hi": 25.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 22.7,
+              "lo": 17.1,
+              "hi": 28.4,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Most effective method of contraception used, postpartum",
+          "group": "Postpartum Contraception Use",
+          "values": {
+            "California": {
+              "p": 25.8,
+              "lo": 24.8,
+              "hi": 26.9,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 26.9,
+              "lo": 23.3,
+              "hi": 30.6,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 28.2,
+              "lo": 23.4,
+              "hi": 32.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 27.7,
+              "lo": 22.5,
+              "hi": 32.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 27.1,
+              "lo": 19.1,
+              "hi": 35.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 26.8,
+              "lo": 19.2,
+              "hi": 34.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 24.0,
+              "lo": 21.5,
+              "hi": 26.5,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 24.9,
+              "lo": 17.9,
+              "hi": 32.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 29.3,
+              "lo": 21.6,
+              "hi": 37.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 27.4,
+              "lo": 22.4,
+              "hi": 32.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 26.4,
+              "lo": 17.8,
+              "hi": 34.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 36.6,
+              "lo": 30.4,
+              "hi": 42.8,
+              "two_years": true,
+              "sig": "higher"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Infant Sleep",
+      "measures": [
+        {
+          "label": "Infant always or often shared bed",
+          "group": "Infant Sleep",
+          "values": {
+            "California": {
+              "p": 27.0,
+              "lo": 26.2,
+              "hi": 27.9
+            },
+            "Greater Sacramento Region": {
+              "p": 27.7,
+              "lo": 24.4,
+              "hi": 31.0,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 37.7,
+              "lo": 33.5,
+              "hi": 42.0,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 27.9,
+              "lo": 23.6,
+              "hi": 32.1,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 39.7,
+              "lo": 32.2,
+              "hi": 47.2,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 46.4,
+              "lo": 39.0,
+              "hi": 53.9,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 23.6,
+              "lo": 21.7,
+              "hi": 25.6,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 20.5,
+              "lo": 14.8,
+              "hi": 26.1,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 28.8,
+              "lo": 22.1,
+              "hi": 35.6,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 27.6,
+              "lo": 23.7,
+              "hi": 31.5,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 34.1,
+              "lo": 26.4,
+              "hi": 41.9,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 28.2,
+              "lo": 23.4,
+              "hi": 33.0,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Placed infant on back to sleep",
+          "group": "Infant Sleep",
+          "values": {
+            "California": {
+              "p": 87.3,
+              "lo": 86.7,
+              "hi": 88.0
+            },
+            "Greater Sacramento Region": {
+              "p": 91.2,
+              "lo": 89.2,
+              "hi": 93.2,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 85.7,
+              "lo": 82.6,
+              "hi": 88.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 90.5,
+              "lo": 88.0,
+              "hi": 93.0,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 88.4,
+              "lo": 84.0,
+              "hi": 92.7,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 83.9,
+              "lo": 77.6,
+              "hi": 90.2,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 86.0,
+              "lo": 84.4,
+              "hi": 87.6,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 93.0,
+              "lo": 89.2,
+              "hi": 96.7,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 91.0,
+              "lo": 86.7,
+              "hi": 95.4,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 84.6,
+              "lo": 81.5,
+              "hi": 87.8,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 88.0,
+              "lo": 82.3,
+              "hi": 93.7,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 90.2,
+              "lo": 87.2,
+              "hi": 93.3,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Breastfeeding",
+      "measures": [
+        {
+          "label": "Any breastfeeding, 1 month after delivery",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 85.7,
+              "lo": 85.0,
+              "hi": 86.4
+            },
+            "Greater Sacramento Region": {
+              "p": 87.0,
+              "lo": 84.6,
+              "hi": 89.4,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 90.1,
+              "lo": 87.7,
+              "hi": 92.4,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 92.5,
+              "lo": 90.1,
+              "hi": 94.9,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 88.4,
+              "lo": 83.9,
+              "hi": 92.9,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 90.3,
+              "lo": 85.5,
+              "hi": 95.2,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 84.6,
+              "lo": 82.9,
+              "hi": 86.3,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 97.0,
+              "lo": 95.2,
+              "hi": 98.8,
+              "caution": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 92.7,
+              "lo": 88.8,
+              "hi": 96.5,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 81.8,
+              "lo": 78.4,
+              "hi": 85.2,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 85.4,
+              "lo": 79.1,
+              "hi": 91.6,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 88.4,
+              "lo": 84.9,
+              "hi": 91.9,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Any breastfeeding, 1 week after delivery",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 92.3,
+              "lo": 91.8,
+              "hi": 92.8
+            },
+            "Greater Sacramento Region": {
+              "p": 92.4,
+              "lo": 90.4,
+              "hi": 94.3,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 94.9,
+              "lo": 93.3,
+              "hi": 96.5,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 97.1,
+              "lo": 95.7,
+              "hi": 98.5,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 91.6,
+              "lo": 87.7,
+              "hi": 95.4,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 95.0,
+              "lo": 92.0,
+              "hi": 98.0,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 91.5,
+              "lo": 90.2,
+              "hi": 92.8,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 98.2,
+              "lo": 96.8,
+              "hi": 99.7,
+              "caution": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 95.8,
+              "lo": 92.7,
+              "hi": 98.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 88.9,
+              "lo": 86.1,
+              "hi": 91.7,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 95.1,
+              "lo": 92.5,
+              "hi": 97.8,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 94.3,
+              "lo": 91.9,
+              "hi": 96.8,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Any breastfeeding, 3 months after delivery",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 71.7,
+              "lo": 70.7,
+              "hi": 72.8
+            },
+            "Greater Sacramento Region": {
+              "p": 77.1,
+              "lo": 73.7,
+              "hi": 80.5,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 75.1,
+              "lo": 70.5,
+              "hi": 79.6,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 82.1,
+              "lo": 77.7,
+              "hi": 86.5,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 75.7,
+              "lo": 68.1,
+              "hi": 83.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 80.9,
+              "lo": 72.5,
+              "hi": 89.3,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 69.2,
+              "lo": 66.7,
+              "hi": 71.7,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 88.9,
+              "lo": 83.0,
+              "hi": 94.8,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 80.4,
+              "lo": 73.5,
+              "hi": 87.2,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 62.3,
+              "lo": 57.3,
+              "hi": 67.3,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 69.0,
+              "lo": 60.3,
+              "hi": 77.7,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 78.6,
+              "lo": 73.1,
+              "hi": 84.1,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Ever breastfed",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 94.5,
+              "lo": 94.1,
+              "hi": 95.0
+            },
+            "Greater Sacramento Region": {
+              "p": 95.1,
+              "lo": 93.5,
+              "hi": 96.7,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 96.0,
+              "lo": 94.6,
+              "hi": 97.5,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 98.0,
+              "lo": 96.8,
+              "hi": 99.1,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 94.5,
+              "lo": 91.3,
+              "hi": 97.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 96.6,
+              "lo": 93.9,
+              "hi": 99.2,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 94.0,
+              "lo": 93.0,
+              "hi": 95.1,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 98.5,
+              "lo": 97.1,
+              "hi": 99.9,
+              "caution": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 91.1,
+              "lo": 88.5,
+              "hi": 93.7,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 95.5,
+              "lo": 93.0,
+              "hi": 98.1,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 97.1,
+              "lo": 95.6,
+              "hi": 98.7,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Exclusive breastfeeding, 1 month after delivery",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 41.3,
+              "lo": 40.3,
+              "hi": 42.2
+            },
+            "Greater Sacramento Region": {
+              "p": 52.0,
+              "lo": 48.4,
+              "hi": 55.6,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 59.7,
+              "lo": 55.4,
+              "hi": 64.0,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 44.8,
+              "lo": 39.9,
+              "hi": 49.6,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 65.6,
+              "lo": 58.9,
+              "hi": 72.4,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 57.5,
+              "lo": 49.9,
+              "hi": 65.1,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 35.9,
+              "lo": 33.6,
+              "hi": 38.2,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 62.8,
+              "lo": 55.7,
+              "hi": 70.0,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 49.2,
+              "lo": 41.3,
+              "hi": 57.0,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 40.2,
+              "lo": 35.7,
+              "hi": 44.7,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 54.0,
+              "lo": 45.8,
+              "hi": 62.2,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 52.8,
+              "lo": 47.3,
+              "hi": 58.2,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Exclusive breastfeeding, 1 week after delivery",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 51.8,
+              "lo": 50.7,
+              "hi": 52.8
+            },
+            "Greater Sacramento Region": {
+              "p": 61.1,
+              "lo": 57.6,
+              "hi": 64.6,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 70.7,
+              "lo": 66.7,
+              "hi": 74.6,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 55.3,
+              "lo": 50.5,
+              "hi": 60.1,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 74.6,
+              "lo": 68.5,
+              "hi": 80.6,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 69.5,
+              "lo": 62.3,
+              "hi": 76.7,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 45.7,
+              "lo": 43.3,
+              "hi": 48.1,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 72.8,
+              "lo": 66.0,
+              "hi": 79.7,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 57.5,
+              "lo": 49.5,
+              "hi": 65.5,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 49.8,
+              "lo": 45.3,
+              "hi": 54.4,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 64.9,
+              "lo": 57.2,
+              "hi": 72.7,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 65.5,
+              "lo": 60.3,
+              "hi": 70.7,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Exclusive breastfeeding, 3 months after delivery",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 30.8,
+              "lo": 29.7,
+              "hi": 31.9
+            },
+            "Greater Sacramento Region": {
+              "p": 43.3,
+              "lo": 39.2,
+              "hi": 47.5,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 43.4,
+              "lo": 38.3,
+              "hi": 48.5,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 36.5,
+              "lo": 31.0,
+              "hi": 42.1,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 49.3,
+              "lo": 40.7,
+              "hi": 57.8,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 47.0,
+              "lo": 37.9,
+              "hi": 56.1,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 25.6,
+              "lo": 23.2,
+              "hi": 28.1,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 51.7,
+              "lo": 42.6,
+              "hi": 60.7,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 32.6,
+              "lo": 24.6,
+              "hi": 40.5,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 27.0,
+              "lo": 22.4,
+              "hi": 31.7,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 43.9,
+              "lo": 34.1,
+              "hi": 53.6,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 39.4,
+              "lo": 33.2,
+              "hi": 45.6,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Intended to breastfeed exclusively, before birth",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 61.0,
+              "lo": 60.0,
+              "hi": 62.0
+            },
+            "Greater Sacramento Region": {
+              "p": 69.2,
+              "lo": 66.0,
+              "hi": 72.5,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 75.3,
+              "lo": 71.5,
+              "hi": 79.0,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 69.7,
+              "lo": 65.4,
+              "hi": 74.0,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 77.6,
+              "lo": 71.4,
+              "hi": 83.7,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 75.7,
+              "lo": 68.8,
+              "hi": 82.6,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 53.6,
+              "lo": 51.3,
+              "hi": 56.0,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 78.4,
+              "lo": 73.1,
+              "hi": 83.8,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 64.1,
+              "lo": 56.3,
+              "hi": 71.9,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 58.3,
+              "lo": 53.9,
+              "hi": 62.7,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 74.9,
+              "lo": 68.2,
+              "hi": 81.6,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 75.7,
+              "lo": 71.2,
+              "hi": 80.2,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Intended to breastfeed, before birth",
+          "group": "Breastfeeding",
+          "values": {
+            "California": {
+              "p": 92.3,
+              "lo": 91.8,
+              "hi": 92.8
+            },
+            "Greater Sacramento Region": {
+              "p": 93.2,
+              "lo": 91.5,
+              "hi": 95.0,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 94.7,
+              "lo": 92.9,
+              "hi": 96.4,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 95.2,
+              "lo": 93.2,
+              "hi": 97.3,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 93.5,
+              "lo": 89.7,
+              "hi": 97.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 95.3,
+              "lo": 92.7,
+              "hi": 98.0,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 91.4,
+              "lo": 90.1,
+              "hi": 92.7,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 95.9,
+              "lo": 93.4,
+              "hi": 98.4,
+              "caution": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 93.4,
+              "lo": 89.3,
+              "hi": 97.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 90.6,
+              "lo": 87.9,
+              "hi": 93.3,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 95.0,
+              "lo": 92.2,
+              "hi": 97.7,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 94.7,
+              "lo": 92.3,
+              "hi": 97.2,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Healthcare Utilization",
+      "measures": [
+        {
+          "label": "Had a postpartum medical visit",
+          "group": "Healthcare Utilization",
+          "values": {
+            "California": {
+              "p": 88.2,
+              "lo": 87.5,
+              "hi": 88.8
+            },
+            "Greater Sacramento Region": {
+              "p": 89.2,
+              "lo": 86.9,
+              "hi": 91.4,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 90.2,
+              "lo": 87.0,
+              "hi": 93.5,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 87.0,
+              "lo": 83.9,
+              "hi": 90.0,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 90.2,
+              "lo": 85.8,
+              "hi": 94.6,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 92.4,
+              "lo": 87.1,
+              "hi": 97.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 87.3,
+              "lo": 85.8,
+              "hi": 88.8,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 94.2,
+              "lo": 90.2,
+              "hi": 98.1,
+              "caution": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 86.5,
+              "lo": 80.5,
+              "hi": 92.5,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 84.4,
+              "lo": 81.1,
+              "hi": 87.7,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 87.3,
+              "lo": 82.4,
+              "hi": 92.3,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 91.7,
+              "lo": 88.8,
+              "hi": 94.6,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Initiated prenatal care in 1st trimester",
+          "group": "Healthcare Utilization",
+          "values": {
+            "California": {
+              "p": 90.3,
+              "lo": 89.7,
+              "hi": 90.9
+            },
+            "Greater Sacramento Region": {
+              "p": 88.8,
+              "lo": 86.5,
+              "hi": 91.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 88.5,
+              "lo": 85.1,
+              "hi": 91.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 92.5,
+              "lo": 90.0,
+              "hi": 95.0,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 86.3,
+              "lo": 81.1,
+              "hi": 91.5,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 88.7,
+              "lo": 82.9,
+              "hi": 94.6,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 90.3,
+              "lo": 88.9,
+              "hi": 91.7,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 96.3,
+              "lo": 92.7,
+              "hi": 99.9,
+              "caution": true,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 92.4,
+              "lo": 88.2,
+              "hi": 96.5,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 88.7,
+              "lo": 85.8,
+              "hi": 91.5,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 91.1,
+              "lo": 86.9,
+              "hi": 95.3,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 93.6,
+              "lo": 91.1,
+              "hi": 96.0,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Received a flu shot during pregnancy",
+          "group": "Healthcare Utilization",
+          "values": {
+            "California": {
+              "p": 62.1,
+              "lo": 61.2,
+              "hi": 63.1
+            },
+            "Greater Sacramento Region": {
+              "p": 60.2,
+              "lo": 56.8,
+              "hi": 63.7,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 50.7,
+              "lo": 46.4,
+              "hi": 55.0,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 80.3,
+              "lo": 76.6,
+              "hi": 84.0,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 42.5,
+              "lo": 35.3,
+              "hi": 49.8,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 45.9,
+              "lo": 38.6,
+              "hi": 53.2,
+              "sig": "lower"
+            },
+            "Los Angeles": {
+              "p": 60.1,
+              "lo": 57.9,
+              "hi": 62.4,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 84.0,
+              "lo": 78.4,
+              "hi": 89.6,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 66.9,
+              "lo": 59.6,
+              "hi": 74.2,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 49.7,
+              "lo": 45.3,
+              "hi": 54.1,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 42.1,
+              "lo": 34.1,
+              "hi": 50.1,
+              "sig": "lower"
+            },
+            "Sonoma": {
+              "p": 74.3,
+              "lo": 69.5,
+              "hi": 79.1,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Received a Tdap vaccine during pregnancy",
+          "group": "Healthcare Utilization",
+          "values": {
+            "California": {
+              "p": 65.8,
+              "lo": 64.9,
+              "hi": 66.8
+            },
+            "Greater Sacramento Region": {
+              "p": 69.1,
+              "lo": 65.8,
+              "hi": 72.4,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 56.7,
+              "lo": 52.3,
+              "hi": 61.0,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 80.0,
+              "lo": 76.3,
+              "hi": 83.8,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 57.9,
+              "lo": 50.8,
+              "hi": 65.0,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 50.3,
+              "lo": 43.0,
+              "hi": 57.7,
+              "sig": "lower"
+            },
+            "Los Angeles": {
+              "p": 63.8,
+              "lo": 61.6,
+              "hi": 66.0,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 82.3,
+              "lo": 76.9,
+              "hi": 87.7,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 81.4,
+              "lo": 75.9,
+              "hi": 86.9,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 54.7,
+              "lo": 50.3,
+              "hi": 59.1,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 51.2,
+              "lo": 43.1,
+              "hi": 59.3,
+              "sig": "lower"
+            },
+            "Sonoma": {
+              "p": 80.2,
+              "lo": 75.8,
+              "hi": 84.6,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Received dental care during pregnancy",
+          "group": "Healthcare Utilization",
+          "values": {
+            "California": {
+              "p": 41.9,
+              "lo": 41.0,
+              "hi": 42.9
+            },
+            "Greater Sacramento Region": {
+              "p": 46.3,
+              "lo": 42.8,
+              "hi": 49.8,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 45.8,
+              "lo": 41.5,
+              "hi": 50.1,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 47.1,
+              "lo": 42.4,
+              "hi": 51.8,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 40.9,
+              "lo": 33.8,
+              "hi": 48.0,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 51.8,
+              "lo": 44.4,
+              "hi": 59.2,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 38.9,
+              "lo": 36.6,
+              "hi": 41.1,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 62.8,
+              "lo": 55.9,
+              "hi": 69.7,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 51.1,
+              "lo": 43.5,
+              "hi": 58.8,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 32.3,
+              "lo": 28.1,
+              "hi": 36.4,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 46.6,
+              "lo": 38.5,
+              "hi": 54.7,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 58.8,
+              "lo": 53.5,
+              "hi": 64.1,
+              "sig": "higher"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health Insurance Coverage",
+      "measures": [
+        {
+          "label": "Infant Health Insurance: Medi-Cal",
+          "group": "Infant Health Insurance",
+          "values": {
+            "California": {
+              "p": 48.0,
+              "lo": 47.0,
+              "hi": 49.0
+            },
+            "Greater Sacramento Region": {
+              "p": 46.3,
+              "lo": 42.8,
+              "hi": 49.9,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 59.8,
+              "lo": 55.6,
+              "hi": 64.1,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 29.9,
+              "lo": 25.5,
+              "hi": 34.2,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 57.3,
+              "lo": 50.0,
+              "hi": 64.7,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 66.8,
+              "lo": 59.8,
+              "hi": 73.9,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 51.9,
+              "lo": 49.5,
+              "hi": 54.2,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 34.2,
+              "lo": 27.0,
+              "hi": 41.4,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 45.2,
+              "lo": 37.5,
+              "hi": 52.8,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 56.3,
+              "lo": 51.8,
+              "hi": 60.8,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 54.0,
+              "lo": 45.8,
+              "hi": 62.2,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 44.6,
+              "lo": 39.2,
+              "hi": 50.0,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Infant Health Insurance: Other",
+          "group": "Infant Health Insurance",
+          "values": {
+            "California": {
+              "p": 3.1,
+              "lo": 2.8,
+              "hi": 3.5
+            },
+            "Greater Sacramento Region": {
+              "p": 2.2,
+              "lo": 1.3,
+              "hi": 3.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 2.1,
+              "lo": 0.8,
+              "hi": 3.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 1.4,
+              "lo": 0.1,
+              "hi": 2.6,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Los Angeles": {
+              "p": 1.0,
+              "lo": 0.6,
+              "hi": 1.5,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 4.2,
+              "lo": 2.5,
+              "hi": 6.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": 1.6,
+              "lo": 0.2,
+              "hi": 3.0,
+              "caution": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Infant Health Insurance: Private",
+          "group": "Infant Health Insurance",
+          "values": {
+            "California": {
+              "p": 45.5,
+              "lo": 44.5,
+              "hi": 46.5
+            },
+            "Greater Sacramento Region": {
+              "p": 50.3,
+              "lo": 46.8,
+              "hi": 53.8,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 33.8,
+              "lo": 29.7,
+              "hi": 37.9,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 67.2,
+              "lo": 62.7,
+              "hi": 71.7,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 41.1,
+              "lo": 33.8,
+              "hi": 48.4,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 27.6,
+              "lo": 20.9,
+              "hi": 34.4,
+              "sig": "lower"
+            },
+            "Los Angeles": {
+              "p": 43.7,
+              "lo": 41.4,
+              "hi": 46.1,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 64.1,
+              "lo": 56.8,
+              "hi": 71.3,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 53.8,
+              "lo": 46.1,
+              "hi": 61.4,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 33.9,
+              "lo": 29.6,
+              "hi": 38.3,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 40.5,
+              "lo": 32.4,
+              "hi": 48.6,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 50.5,
+              "lo": 45.2,
+              "hi": 55.8,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Infant Health Insurance: Uninsured",
+          "group": "Infant Health Insurance",
+          "values": {
+            "California": {
+              "p": 3.4,
+              "lo": 3.0,
+              "hi": 3.8
+            },
+            "Greater Sacramento Region": {
+              "p": 1.2,
+              "lo": 0.6,
+              "hi": 1.9,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 4.2,
+              "lo": 2.4,
+              "hi": 6.1,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 1.6,
+              "lo": 0.4,
+              "hi": 2.8,
+              "caution": true,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": 4.2,
+              "lo": 1.2,
+              "hi": 7.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 3.3,
+              "lo": 2.5,
+              "hi": 4.2,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 5.5,
+              "lo": 3.3,
+              "hi": 7.7,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 4.9,
+              "lo": 1.0,
+              "hi": 8.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 3.3,
+              "lo": 1.2,
+              "hi": 5.4,
+              "caution": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Postpartum Health Insurance: Medi-Cal",
+          "group": "Postpartum Health Insurance",
+          "values": {
+            "California": {
+              "p": 44.1,
+              "lo": 43.2,
+              "hi": 45.1
+            },
+            "Greater Sacramento Region": {
+              "p": 42.3,
+              "lo": 38.8,
+              "hi": 45.8,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 59.7,
+              "lo": 55.4,
+              "hi": 63.9,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 27.5,
+              "lo": 23.2,
+              "hi": 31.8,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 56.0,
+              "lo": 48.8,
+              "hi": 63.2,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 65.5,
+              "lo": 58.5,
+              "hi": 72.4,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 46.9,
+              "lo": 44.6,
+              "hi": 49.3,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 30.3,
+              "lo": 23.1,
+              "hi": 37.4,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 38.4,
+              "lo": 31.1,
+              "hi": 45.7,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 54.7,
+              "lo": 50.3,
+              "hi": 59.2,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 51.8,
+              "lo": 43.6,
+              "hi": 59.9,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 38.0,
+              "lo": 32.7,
+              "hi": 43.3,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Postpartum Health Insurance: Other",
+          "group": "Postpartum Health Insurance",
+          "values": {
+            "California": {
+              "p": 3.4,
+              "lo": 3.0,
+              "hi": 3.7
+            },
+            "Greater Sacramento Region": {
+              "p": 3.0,
+              "lo": 1.9,
+              "hi": 4.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 1.8,
+              "lo": 0.6,
+              "hi": 3.0,
+              "caution": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 2.3,
+              "lo": 0.9,
+              "hi": 3.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Los Angeles": {
+              "p": 1.2,
+              "lo": 0.7,
+              "hi": 1.7,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 4.2,
+              "lo": 2.5,
+              "hi": 5.9,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": 2.5,
+              "lo": 0.6,
+              "hi": 4.3,
+              "caution": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Postpartum Health Insurance: Private",
+          "group": "Postpartum Health Insurance",
+          "values": {
+            "California": {
+              "p": 47.5,
+              "lo": 46.5,
+              "hi": 48.5
+            },
+            "Greater Sacramento Region": {
+              "p": 51.8,
+              "lo": 48.3,
+              "hi": 55.3,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 34.8,
+              "lo": 30.7,
+              "hi": 38.8,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 67.6,
+              "lo": 63.1,
+              "hi": 72.1,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 40.0,
+              "lo": 32.8,
+              "hi": 47.1,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 30.1,
+              "lo": 23.4,
+              "hi": 36.7,
+              "sig": "lower"
+            },
+            "Los Angeles": {
+              "p": 47.1,
+              "lo": 44.8,
+              "hi": 49.5,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 65.8,
+              "lo": 58.7,
+              "hi": 73.0,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 57.1,
+              "lo": 49.6,
+              "hi": 64.6,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 34.7,
+              "lo": 30.4,
+              "hi": 39.0,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 43.0,
+              "lo": 35.0,
+              "hi": 51.1,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 53.6,
+              "lo": 48.2,
+              "hi": 58.9,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Postpartum Health Insurance: Uninsured",
+          "group": "Postpartum Health Insurance",
+          "values": {
+            "California": {
+              "p": 5.0,
+              "lo": 4.6,
+              "hi": 5.4
+            },
+            "Greater Sacramento Region": {
+              "p": 2.9,
+              "lo": 1.7,
+              "hi": 4.1,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 3.8,
+              "lo": 2.2,
+              "hi": 5.4,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 2.6,
+              "lo": 1.1,
+              "hi": 4.0,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 3.6,
+              "lo": 1.0,
+              "hi": 6.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 2.9,
+              "lo": 0.6,
+              "hi": 5.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 4.7,
+              "lo": 3.8,
+              "hi": 5.7,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 3.7,
+              "lo": 1.5,
+              "hi": 5.8,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 3.3,
+              "lo": 0.9,
+              "hi": 5.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 6.4,
+              "lo": 4.1,
+              "hi": 8.6,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 4.5,
+              "lo": 0.8,
+              "hi": 8.2,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 6.0,
+              "lo": 3.4,
+              "hi": 8.5,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Had any gaps in insurance during pregnancy",
+          "group": "Prenatal Health Insurance",
+          "values": {
+            "California": {
+              "p": 9.6,
+              "lo": 9.0,
+              "hi": 10.2
+            },
+            "Greater Sacramento Region": {
+              "p": 7.4,
+              "lo": 5.5,
+              "hi": 9.3,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 10.0,
+              "lo": 7.4,
+              "hi": 12.6,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 6.8,
+              "lo": 4.5,
+              "hi": 9.1,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 5.5,
+              "lo": 2.8,
+              "hi": 8.3,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 10.0,
+              "lo": 5.5,
+              "hi": 14.5,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 10.7,
+              "lo": 9.3,
+              "hi": 12.1,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 1.9,
+              "lo": 0.5,
+              "hi": 3.2,
+              "caution": true,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 8.1,
+              "lo": 3.8,
+              "hi": 12.4,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 13.8,
+              "lo": 10.8,
+              "hi": 16.9,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 9.9,
+              "lo": 5.3,
+              "hi": 14.6,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 9.9,
+              "lo": 6.6,
+              "hi": 13.2,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Prenatal Health Insurance: Medi-Cal",
+          "group": "Prenatal Health Insurance",
+          "values": {
+            "California": {
+              "p": 46.8,
+              "lo": 45.8,
+              "hi": 47.8
+            },
+            "Greater Sacramento Region": {
+              "p": 45.6,
+              "lo": 42.1,
+              "hi": 49.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 59.0,
+              "lo": 54.7,
+              "hi": 63.2,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 29.3,
+              "lo": 24.9,
+              "hi": 33.6,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 54.7,
+              "lo": 47.4,
+              "hi": 62.1,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 66.2,
+              "lo": 59.3,
+              "hi": 73.1,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 49.4,
+              "lo": 47.1,
+              "hi": 51.8,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 32.0,
+              "lo": 25.0,
+              "hi": 39.1,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 40.5,
+              "lo": 33.0,
+              "hi": 47.9,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 58.4,
+              "lo": 54.0,
+              "hi": 62.8,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 53.9,
+              "lo": 45.8,
+              "hi": 62.1,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 40.5,
+              "lo": 35.3,
+              "hi": 45.8,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Prenatal Health Insurance: Other",
+          "group": "Prenatal Health Insurance",
+          "values": {
+            "California": {
+              "p": 3.6,
+              "lo": 3.2,
+              "hi": 4.0
+            },
+            "Greater Sacramento Region": {
+              "p": 2.5,
+              "lo": 1.5,
+              "hi": 3.4,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 2.5,
+              "lo": 1.1,
+              "hi": 3.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 1.3,
+              "lo": 0.2,
+              "hi": 2.4,
+              "caution": true,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": 2.3,
+              "lo": 0.3,
+              "hi": 4.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 1.6,
+              "lo": 1.0,
+              "hi": 2.3,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": 2.3,
+              "lo": 0.6,
+              "hi": 4.0,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 4.7,
+              "lo": 2.9,
+              "hi": 6.6,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": 3.4,
+              "lo": 1.2,
+              "hi": 5.5,
+              "caution": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Prenatal Health Insurance: Private",
+          "group": "Prenatal Health Insurance",
+          "values": {
+            "California": {
+              "p": 48.1,
+              "lo": 47.1,
+              "hi": 49.1
+            },
+            "Greater Sacramento Region": {
+              "p": 51.5,
+              "lo": 48.0,
+              "hi": 55.0,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 35.0,
+              "lo": 30.9,
+              "hi": 39.0,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 68.6,
+              "lo": 64.2,
+              "hi": 73.1,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 44.4,
+              "lo": 37.0,
+              "hi": 51.7,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 29.3,
+              "lo": 22.6,
+              "hi": 35.9,
+              "sig": "lower"
+            },
+            "Los Angeles": {
+              "p": 47.4,
+              "lo": 45.1,
+              "hi": 49.7,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 67.1,
+              "lo": 60.1,
+              "hi": 74.1,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 56.2,
+              "lo": 48.6,
+              "hi": 63.7,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 34.9,
+              "lo": 30.6,
+              "hi": 39.3,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 42.9,
+              "lo": 34.8,
+              "hi": 51.0,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 55.0,
+              "lo": 49.8,
+              "hi": 60.3,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Prenatal Health Insurance: Uninsured",
+          "group": "Prenatal Health Insurance",
+          "values": {
+            "California": {
+              "p": 1.5,
+              "lo": 1.3,
+              "hi": 1.7
+            },
+            "Greater Sacramento Region": {
+              "p": 0.4,
+              "lo": 0.1,
+              "hi": 0.7,
+              "caution": true,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 3.6,
+              "lo": 1.8,
+              "hi": 5.4,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 0.8,
+              "lo": 0.1,
+              "hi": 1.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Los Angeles": {
+              "p": 1.5,
+              "lo": 0.9,
+              "hi": 2.1,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 1.9,
+              "lo": 0.8,
+              "hi": 3.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            }
+          }
+        },
+        {
+          "label": "Pre-pregnancy Health Insurance: Medi-Cal",
+          "group": "Pre-pregnancy Health Insurance",
+          "values": {
+            "California": {
+              "p": 36.9,
+              "lo": 36.0,
+              "hi": 37.9
+            },
+            "Greater Sacramento Region": {
+              "p": 38.3,
+              "lo": 34.8,
+              "hi": 41.8,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 49.1,
+              "lo": 44.7,
+              "hi": 53.5,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 23.2,
+              "lo": 19.2,
+              "hi": 27.3,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 47.9,
+              "lo": 40.5,
+              "hi": 55.2,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 46.3,
+              "lo": 38.8,
+              "hi": 53.7,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 39.0,
+              "lo": 36.7,
+              "hi": 41.2,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 23.9,
+              "lo": 17.4,
+              "hi": 30.5,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 25.4,
+              "lo": 19.1,
+              "hi": 31.7,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 46.7,
+              "lo": 42.2,
+              "hi": 51.1,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 42.0,
+              "lo": 34.0,
+              "hi": 50.1,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 30.5,
+              "lo": 25.5,
+              "hi": 35.5,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Pre-pregnancy Health Insurance: Other",
+          "group": "Pre-pregnancy Health Insurance",
+          "values": {
+            "California": {
+              "p": 3.8,
+              "lo": 3.4,
+              "hi": 4.2
+            },
+            "Greater Sacramento Region": {
+              "p": 2.6,
+              "lo": 1.6,
+              "hi": 3.7,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 1.9,
+              "lo": 0.8,
+              "hi": 3.1,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 2.6,
+              "lo": 1.0,
+              "hi": 4.1,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Humboldt": {
+              "p": 2.4,
+              "lo": 0.4,
+              "hi": 4.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 1.8,
+              "lo": 1.2,
+              "hi": 2.5,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": 2.0,
+              "lo": 0.4,
+              "hi": 3.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 5.5,
+              "lo": 3.5,
+              "hi": 7.5,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 1.9,
+              "lo": 0.1,
+              "hi": 3.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 3.5,
+              "lo": 1.3,
+              "hi": 5.7,
+              "caution": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Pre-pregnancy Health Insurance: Private",
+          "group": "Pre-pregnancy Health Insurance",
+          "values": {
+            "California": {
+              "p": 49.9,
+              "lo": 48.9,
+              "hi": 50.9
+            },
+            "Greater Sacramento Region": {
+              "p": 53.8,
+              "lo": 50.2,
+              "hi": 57.3,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 40.2,
+              "lo": 35.9,
+              "hi": 44.6,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 68.6,
+              "lo": 64.2,
+              "hi": 73.0,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 45.6,
+              "lo": 38.3,
+              "hi": 52.9,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 37.4,
+              "lo": 30.3,
+              "hi": 44.6,
+              "sig": "lower"
+            },
+            "Los Angeles": {
+              "p": 48.2,
+              "lo": 45.9,
+              "hi": 50.5,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 70.9,
+              "lo": 64.2,
+              "hi": 77.6,
+              "sig": "higher"
+            },
+            "Napa": {
+              "p": 60.2,
+              "lo": 52.9,
+              "hi": 67.6,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 37.4,
+              "lo": 33.0,
+              "hi": 41.8,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 46.8,
+              "lo": 38.7,
+              "hi": 54.9,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 56.3,
+              "lo": 51.0,
+              "hi": 61.5,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Pre-pregnancy Health Insurance: Uninsured",
+          "group": "Pre-pregnancy Health Insurance",
+          "values": {
+            "California": {
+              "p": 9.4,
+              "lo": 8.8,
+              "hi": 10.0
+            },
+            "Greater Sacramento Region": {
+              "p": 5.3,
+              "lo": 3.8,
+              "hi": 6.8,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 8.7,
+              "lo": 6.7,
+              "hi": 10.7,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 5.6,
+              "lo": 3.7,
+              "hi": 7.5,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 6.3,
+              "lo": 3.5,
+              "hi": 9.0,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 13.9,
+              "lo": 8.7,
+              "hi": 19.1,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 11.0,
+              "lo": 9.5,
+              "hi": 12.5,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 4.5,
+              "lo": 2.2,
+              "hi": 6.8,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 12.4,
+              "lo": 7.5,
+              "hi": 17.3,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 10.5,
+              "lo": 7.8,
+              "hi": 13.1,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 9.3,
+              "lo": 4.9,
+              "hi": 13.6,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 9.7,
+              "lo": 6.5,
+              "hi": 12.9,
+              "sig": "same"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hardships and Support",
+      "measures": [
+        {
+          "label": "Had a lot of bills they couldn't pay, postpartum",
+          "group": "Hardships after Pregnancy",
+          "values": {
+            "California": {
+              "p": 17.9,
+              "lo": 17.0,
+              "hi": 18.9,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 15.7,
+              "lo": 12.7,
+              "hi": 18.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 20.7,
+              "lo": 16.3,
+              "hi": 25.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 13.8,
+              "lo": 10.0,
+              "hi": 17.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 17.5,
+              "lo": 10.1,
+              "hi": 25.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 23.1,
+              "lo": 15.0,
+              "hi": 31.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 19.2,
+              "lo": 17.1,
+              "hi": 21.3,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 13.9,
+              "lo": 8.6,
+              "hi": 19.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 14.1,
+              "lo": 8.2,
+              "hi": 19.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 23.7,
+              "lo": 19.1,
+              "hi": 28.4,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 21.3,
+              "lo": 13.3,
+              "hi": 29.3,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 20.3,
+              "lo": 15.1,
+              "hi": 25.5,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Homeless or did not have a regular place to sleep, postpartum",
+          "group": "Hardships after Pregnancy",
+          "values": {
+            "California": {
+              "p": 2.3,
+              "lo": 1.9,
+              "hi": 2.6,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 2.7,
+              "lo": 1.3,
+              "hi": 4.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 2.5,
+              "lo": 0.6,
+              "hi": 4.5,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 2.5,
+              "lo": 0.9,
+              "hi": 4.2,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Los Angeles": {
+              "p": 2.8,
+              "lo": 2.0,
+              "hi": 3.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "San Bernardino": {
+              "p": 2.2,
+              "lo": 1.0,
+              "hi": 3.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Sonoma": {
+              "p": 2.5,
+              "lo": 0.3,
+              "hi": 4.8,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Moved due to problems paying rent or mortgage, postpartum",
+          "group": "Hardships after Pregnancy",
+          "values": {
+            "California": {
+              "p": 3.9,
+              "lo": 3.4,
+              "hi": 4.3,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 2.5,
+              "lo": 1.3,
+              "hi": 3.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 3.9,
+              "lo": 1.7,
+              "hi": 6.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 3.7,
+              "lo": 1.3,
+              "hi": 6.2,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Los Angeles": {
+              "p": 3.9,
+              "lo": 2.8,
+              "hi": 4.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 2.8,
+              "lo": 0.5,
+              "hi": 5.1,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 4.3,
+              "lo": 0.6,
+              "hi": 8.0,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 5.7,
+              "lo": 3.1,
+              "hi": 8.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
+            "Sonoma": {
+              "p": 4.3,
+              "lo": 1.9,
+              "hi": 6.7,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Self or partner had pay or hours cut back, postpartum",
+          "group": "Hardships after Pregnancy",
+          "values": {
+            "California": {
+              "p": 17.7,
+              "lo": 16.8,
+              "hi": 18.6,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 14.5,
+              "lo": 11.7,
+              "hi": 17.2,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 16.9,
+              "lo": 13.0,
+              "hi": 20.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 16.7,
+              "lo": 12.4,
+              "hi": 21.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 18.0,
+              "lo": 10.2,
+              "hi": 25.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 13.8,
+              "lo": 7.2,
+              "hi": 20.3,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 22.6,
+              "lo": 20.3,
+              "hi": 24.9,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 18.5,
+              "lo": 12.5,
+              "hi": 24.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 21.2,
+              "lo": 14.2,
+              "hi": 28.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 21.0,
+              "lo": 16.6,
+              "hi": 25.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 18.1,
+              "lo": 11.3,
+              "hi": 24.9,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 18.2,
+              "lo": 12.6,
+              "hi": 23.7,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Self or partner lost job, postpartum",
+          "group": "Hardships after Pregnancy",
+          "values": {
+            "California": {
+              "p": 14.9,
+              "lo": 14.1,
+              "hi": 15.8,
+              "two_years": true
+            },
+            "Greater Sacramento Region": {
+              "p": 13.6,
+              "lo": 10.8,
+              "hi": 16.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 12.4,
+              "lo": 8.7,
+              "hi": 16.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 15.3,
+              "lo": 11.1,
+              "hi": 19.6,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 6.2,
+              "lo": 2.5,
+              "hi": 9.9,
+              "caution": true,
+              "two_years": true,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 13.3,
+              "lo": 6.4,
+              "hi": 20.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 17.4,
+              "lo": 15.3,
+              "hi": 19.5,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 12.4,
+              "lo": 7.7,
+              "hi": 17.1,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 18.5,
+              "lo": 11.7,
+              "hi": 25.2,
+              "two_years": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 21.2,
+              "lo": 16.6,
+              "hi": 25.8,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 13.6,
+              "lo": 6.7,
+              "hi": 20.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 12.9,
+              "lo": 8.2,
+              "hi": 17.6,
+              "two_years": true,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Became separated or divorced during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 6.3,
+              "lo": 5.8,
+              "hi": 6.8
+            },
+            "Greater Sacramento Region": {
+              "p": 5.4,
+              "lo": 3.9,
+              "hi": 6.9,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 7.1,
+              "lo": 4.8,
+              "hi": 9.3,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 4.0,
+              "lo": 2.2,
+              "hi": 5.8,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 5.9,
+              "lo": 2.7,
+              "hi": 9.0,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 6.2,
+              "lo": 2.4,
+              "hi": 10.0,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 6.0,
+              "lo": 5.0,
+              "hi": 7.1,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 2.3,
+              "lo": 0.8,
+              "hi": 3.8,
+              "caution": true,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 2.8,
+              "lo": 0.9,
+              "hi": 4.8,
+              "caution": true,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 7.9,
+              "lo": 5.5,
+              "hi": 10.3,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 5.5,
+              "lo": 1.8,
+              "hi": 9.2,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 6.6,
+              "lo": 3.5,
+              "hi": 9.8,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Had a lot of bills they couldn't pay during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 16.6,
+              "lo": 15.8,
+              "hi": 17.3
+            },
+            "Greater Sacramento Region": {
+              "p": 15.0,
+              "lo": 12.4,
+              "hi": 17.6,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 19.4,
+              "lo": 15.9,
+              "hi": 22.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 11.4,
+              "lo": 8.5,
+              "hi": 14.2,
+              "sig": "lower"
+            },
+            "Butte": {
+              "p": 12.0,
+              "lo": 7.8,
+              "hi": 16.1,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 19.7,
+              "lo": 13.5,
+              "hi": 25.8,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 17.7,
+              "lo": 15.9,
+              "hi": 19.4,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 11.6,
+              "lo": 6.9,
+              "hi": 16.4,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 10.7,
+              "lo": 6.4,
+              "hi": 15.0,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 23.0,
+              "lo": 19.2,
+              "hi": 26.8,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 17.0,
+              "lo": 11.0,
+              "hi": 23.1,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 17.4,
+              "lo": 13.2,
+              "hi": 21.6,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Had no practical or emotional support during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 4.2,
+              "lo": 3.8,
+              "hi": 4.6
+            },
+            "Greater Sacramento Region": {
+              "p": 3.7,
+              "lo": 2.4,
+              "hi": 5.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 2.9,
+              "lo": 1.6,
+              "hi": 4.1,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 3.8,
+              "lo": 1.9,
+              "hi": 5.6,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 2.4,
+              "lo": 0.4,
+              "hi": 4.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 2.7,
+              "lo": 0.6,
+              "hi": 4.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 5.2,
+              "lo": 4.1,
+              "hi": 6.2,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 3.8,
+              "lo": 1.3,
+              "hi": 6.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 4.7,
+              "lo": 1.8,
+              "hi": 7.6,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 2.2,
+              "lo": 1.1,
+              "hi": 3.4,
+              "sig": "lower"
+            },
+            "Shasta": {
+              "p": 1.7,
+              "lo": 0.1,
+              "hi": 3.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 2.0,
+              "lo": 0.7,
+              "hi": 3.2,
+              "caution": true,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Homeless or did not have a regular place to sleep during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 3.4,
+              "lo": 3.0,
+              "hi": 3.7
+            },
+            "Greater Sacramento Region": {
+              "p": 4.2,
+              "lo": 2.8,
+              "hi": 5.6,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 4.9,
+              "lo": 2.2,
+              "hi": 7.6,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 4.2,
+              "lo": 2.4,
+              "hi": 6.0,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 3.9,
+              "lo": 1.1,
+              "hi": 6.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 6.9,
+              "lo": 1.6,
+              "hi": 12.1,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 3.7,
+              "lo": 2.9,
+              "hi": 4.4,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 1.9,
+              "lo": 0.2,
+              "hi": 3.6,
+              "caution": true,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 4.2,
+              "lo": 1.1,
+              "hi": 7.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 4.2,
+              "lo": 2.6,
+              "hi": 5.9,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 2.8,
+              "lo": 1.1,
+              "hi": 4.6,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 5.0,
+              "lo": 2.1,
+              "hi": 7.8,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Moved due to problems paying rent or mortgage during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 5.3,
+              "lo": 4.9,
+              "hi": 5.8
+            },
+            "Greater Sacramento Region": {
+              "p": 5.2,
+              "lo": 3.7,
+              "hi": 6.7,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 5.9,
+              "lo": 3.8,
+              "hi": 7.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 4.1,
+              "lo": 2.4,
+              "hi": 5.8,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 5.3,
+              "lo": 1.9,
+              "hi": 8.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 5.6,
+              "lo": 1.3,
+              "hi": 9.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 5.2,
+              "lo": 4.2,
+              "hi": 6.2,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 2.3,
+              "lo": 0.6,
+              "hi": 4.0,
+              "caution": true,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 5.3,
+              "lo": 2.1,
+              "hi": 8.4,
+              "caution": true,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 6.4,
+              "lo": 4.3,
+              "hi": 8.4,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 1.5,
+              "lo": 0.3,
+              "hi": 2.7,
+              "caution": true,
+              "sig": "lower"
+            },
+            "Sonoma": {
+              "p": 6.4,
+              "lo": 3.6,
+              "hi": 9.2,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Self or partner had pay or hours cut back during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 19.9,
+              "lo": 19.1,
+              "hi": 20.7
+            },
+            "Greater Sacramento Region": {
+              "p": 17.1,
+              "lo": 14.5,
+              "hi": 19.6,
+              "sig": "lower"
+            },
+            "North/Mountain Region": {
+              "p": 21.6,
+              "lo": 18.1,
+              "hi": 25.2,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 16.7,
+              "lo": 13.1,
+              "hi": 20.3,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 18.4,
+              "lo": 12.4,
+              "hi": 24.3,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 21.5,
+              "lo": 15.3,
+              "hi": 27.8,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 23.2,
+              "lo": 21.2,
+              "hi": 25.1,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 18.8,
+              "lo": 13.2,
+              "hi": 24.4,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 25.4,
+              "lo": 19.1,
+              "hi": 31.8,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 24.9,
+              "lo": 21.0,
+              "hi": 28.8,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 22.3,
+              "lo": 15.2,
+              "hi": 29.4,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 18.0,
+              "lo": 14.1,
+              "hi": 22.0,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Self or partner lost job during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 18.5,
+              "lo": 17.8,
+              "hi": 19.3
+            },
+            "Greater Sacramento Region": {
+              "p": 16.9,
+              "lo": 14.4,
+              "hi": 19.3,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 16.7,
+              "lo": 13.6,
+              "hi": 19.9,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 16.0,
+              "lo": 12.6,
+              "hi": 19.4,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 12.1,
+              "lo": 8.0,
+              "hi": 16.1,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 19.6,
+              "lo": 13.2,
+              "hi": 25.9,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 20.7,
+              "lo": 18.9,
+              "hi": 22.5,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 15.8,
+              "lo": 10.7,
+              "hi": 20.9,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 24.5,
+              "lo": 18.1,
+              "hi": 30.9,
+              "sig": "higher"
+            },
+            "San Bernardino": {
+              "p": 23.0,
+              "lo": 19.2,
+              "hi": 26.7,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 15.6,
+              "lo": 10.1,
+              "hi": 21.1,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 16.6,
+              "lo": 12.4,
+              "hi": 20.9,
+              "sig": "same"
+            }
+          }
+        },
+        {
+          "label": "Self or partner went to jail during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 1.4,
+              "lo": 1.2,
+              "hi": 1.6
+            },
+            "Greater Sacramento Region": {
+              "p": 2.4,
+              "lo": 1.4,
+              "hi": 3.4,
+              "sig": "higher"
+            },
+            "North/Mountain Region": {
+              "p": 3.4,
+              "lo": 1.6,
+              "hi": 5.2,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 1.7,
+              "lo": 0.6,
+              "hi": 2.8,
+              "caution": true,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 2.9,
+              "lo": 0.4,
+              "hi": 5.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Los Angeles": {
+              "p": 1.5,
+              "lo": 0.9,
+              "hi": 2.0,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Napa": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "San Bernardino": {
+              "p": 1.9,
+              "lo": 0.8,
+              "hi": 3.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            }
+          }
+        },
+        {
+          "label": "Someone close to them had a substance use problem during pregnancy",
+          "group": "Hardships and Support during Pregnancy",
+          "values": {
+            "California": {
+              "p": 6.3,
+              "lo": 5.8,
+              "hi": 6.7
+            },
+            "Greater Sacramento Region": {
+              "p": 7.0,
+              "lo": 5.4,
+              "hi": 8.6,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 14.6,
+              "lo": 11.0,
+              "hi": 18.3,
+              "sig": "higher"
+            },
+            "Alameda": {
+              "p": 4.6,
+              "lo": 2.6,
+              "hi": 6.5,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 10.5,
+              "lo": 6.2,
+              "hi": 14.8,
+              "sig": "higher"
+            },
+            "Humboldt": {
+              "p": 17.0,
+              "lo": 10.7,
+              "hi": 23.3,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 4.9,
+              "lo": 3.9,
+              "hi": 5.8,
+              "sig": "lower"
+            },
+            "Marin": {
+              "p": 6.5,
+              "lo": 3.1,
+              "hi": 9.9,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 7.6,
+              "lo": 3.9,
+              "hi": 11.4,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 7.5,
+              "lo": 5.1,
+              "hi": 9.8,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 12.7,
+              "lo": 6.9,
+              "hi": 18.4,
+              "sig": "higher"
+            },
+            "Sonoma": {
+              "p": 10.6,
+              "lo": 7.2,
+              "hi": 13.9,
+              "sig": "higher"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Racial Discrimination",
+      "measures": [
+        {
+          "label": "Self or partner had to quit or change job due to child care problems",
+          "group": "Hardships after Pregnancy",
+          "values": {
+            "California": {
+              "p": 23.0,
+              "lo": 22.1,
+              "hi": 23.8
+            },
+            "Greater Sacramento Region": {
+              "p": 22.4,
+              "lo": 19.5,
+              "hi": 25.3,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 25.6,
+              "lo": 22.0,
+              "hi": 29.2,
+              "sig": "same"
+            },
+            "Alameda": {
+              "p": 19.8,
+              "lo": 16.1,
+              "hi": 23.4,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 27.8,
+              "lo": 20.8,
+              "hi": 34.8,
+              "sig": "same"
+            },
+            "Humboldt": {
+              "p": 29.4,
+              "lo": 22.9,
+              "hi": 35.9,
+              "sig": "higher"
+            },
+            "Los Angeles": {
+              "p": 24.5,
+              "lo": 22.5,
+              "hi": 26.6,
+              "sig": "same"
+            },
+            "Marin": {
+              "p": 20.0,
+              "lo": 14.2,
+              "hi": 25.7,
+              "sig": "same"
+            },
+            "Napa": {
+              "p": 24.7,
+              "lo": 17.6,
+              "hi": 31.7,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 26.1,
+              "lo": 22.1,
+              "hi": 30.0,
+              "sig": "same"
+            },
+            "Shasta": {
+              "p": 20.4,
+              "lo": 13.6,
+              "hi": 27.2,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 28.3,
+              "lo": 23.3,
+              "hi": 33.4,
+              "sig": "higher"
+            }
+          }
+        },
+        {
+          "label": "Often experienced racial discrimination over their lifetime",
+          "group": "Racial Discrimination Across Lifetime",
+          "values": {
+            "California": {
+              "p": 11.9,
+              "lo": 11.3,
+              "hi": 12.5
+            },
+            "Greater Sacramento Region": {
+              "p": 13.0,
+              "lo": 10.6,
+              "hi": 15.3,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 6.2,
+              "lo": 4.4,
+              "hi": 8.0,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 15.7,
+              "lo": 12.6,
+              "hi": 18.7,
+              "sig": "higher"
+            },
+            "Butte": {
+              "p": 6.2,
+              "lo": 3.3,
+              "hi": 9.2,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 11.4,
+              "lo": 5.9,
+              "hi": 16.8,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 13.5,
+              "lo": 12.0,
+              "hi": 15.0,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 6.3,
+              "lo": 3.2,
+              "hi": 9.4,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 4.8,
+              "lo": 1.8,
+              "hi": 7.8,
+              "caution": true,
+              "sig": "lower"
+            },
+            "San Bernardino": {
+              "p": 15.5,
+              "lo": 12.5,
+              "hi": 18.5,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 8.1,
+              "lo": 2.9,
+              "hi": 13.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Sonoma": {
+              "p": 7.0,
+              "lo": 4.5,
+              "hi": 9.5,
+              "sig": "lower"
+            }
+          }
+        },
+        {
+          "label": "Often worried about racial discrimination for self or loved one",
+          "group": "Racial Discrimination Across Lifetime",
+          "values": {
+            "California": {
+              "p": 30.4,
+              "lo": 29.5,
+              "hi": 31.3
+            },
+            "Greater Sacramento Region": {
+              "p": 32.8,
+              "lo": 29.5,
+              "hi": 36.1,
+              "sig": "same"
+            },
+            "North/Mountain Region": {
+              "p": 19.7,
+              "lo": 16.2,
+              "hi": 23.1,
+              "sig": "lower"
+            },
+            "Alameda": {
+              "p": 33.3,
+              "lo": 29.0,
+              "hi": 37.5,
+              "sig": "same"
+            },
+            "Butte": {
+              "p": 20.9,
+              "lo": 15.5,
+              "hi": 26.3,
+              "sig": "lower"
+            },
+            "Humboldt": {
+              "p": 26.8,
+              "lo": 20.0,
+              "hi": 33.6,
+              "sig": "same"
+            },
+            "Los Angeles": {
+              "p": 33.7,
+              "lo": 31.6,
+              "hi": 35.9,
+              "sig": "higher"
+            },
+            "Marin": {
+              "p": 20.6,
+              "lo": 15.2,
+              "hi": 26.1,
+              "sig": "lower"
+            },
+            "Napa": {
+              "p": 28.7,
+              "lo": 21.9,
+              "hi": 35.6,
+              "sig": "same"
+            },
+            "San Bernardino": {
+              "p": 37.1,
+              "lo": 32.8,
+              "hi": 41.3,
+              "sig": "higher"
+            },
+            "Shasta": {
+              "p": 15.2,
+              "lo": 9.1,
+              "hi": 21.4,
+              "sig": "lower"
+            },
+            "Sonoma": {
+              "p": 25.0,
+              "lo": 20.5,
+              "hi": 29.4,
+              "sig": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Self-reported survey of people with a recent live birth in California, conducted by CDPH with the University of California, San Francisco (UCSF) Center for Health Equity. Three-year aggregated estimates with 95 percent confidence intervals, as published by CDPH."
+}
