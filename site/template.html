@@ -678,6 +678,48 @@ A card with none of these shows the county's value alone.</li>
 </sc-if>
 </div>
 
+<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}">
+<section id="phil-miha" aria-labelledby="phil-miha-h" style="scroll-margin-top: 12px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 id="phil-miha-h" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 26px; line-height: 1.25; color: #30718d">Maternal and Infant Health Survey (<a href="{{miha.home}}" target="_blank" rel="noopener" style="color: #30718d; text-decoration: underline">MIHA</a>)</h3>
+<p style="margin: 0; max-width: 900px; font-size: 15px; line-height: 1.55; color: #24384d">{{miha.geoLine}}</p>
+<details style="max-width: 900px; font-size: 13.5px; line-height: 1.5; color: #526c87">
+<summary style="cursor: pointer; min-height: 32px; font-weight: 700; color: #496b9c">About these survey estimates</summary>
+<p style="margin: 8px 0 0">{{miha.about}} MIHA values are self-reported, so a MIHA measure and a card above on a similar topic from another source, such as first-trimester prenatal care from birth certificates or WIC enrollment counts, use different methods and are read separately.</p>
+<p style="margin: 8px 0 0"><span style="font-weight: 700; color: #3d556e">Comparison labels.</span> "Higher than the rest of California," "Lower than the rest of California," and "No statistical difference from the rest of California" are published by CDPH for each county and regional estimate, based on CDPH's statistical testing (<a href="{{miha.instructions}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">MIHA Dashboard Instructions</a>). PHIL runs no tests of its own. CDPH compares the estimate with the rest of California, meaning the state without that county or region, while the California bar on each card is the statewide estimate. The label color follows the legend at the top of this page; measures where a higher value is neither clearly better nor clearly worse, such as type of insurance or program participation, stay gray.</p>
+<p style="margin: 8px 0 0"><span style="font-weight: 700; color: #3d556e">Based on two of the three survey years.</span> Each MIHA estimate pools three years of survey responses, here {{miha.period}}. CDPH asked some questions in only two of those three years, and the estimate for those measures pools two years of responses. CDPH marks these measures in its data, and the cards note them.</p>
+<p style="margin: 8px 0 0"><span style="font-weight: 700; color: #3d556e">Interpret with caution.</span> CDPH marks an estimate this way when its relative standard error falls between 30 and 50 percent. CDPH does not publish an estimate when the relative standard error is above 50 percent or the sample is too small; those show as Suppressed.</p>
+<p style="margin: 8px 0 0">Source: <a href="{{miha.src}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">Maternal and Infant Health Assessment (MIHA) Data Snapshots</a>, California Department of Public Health (CDPH), Maternal, Child and Adolescent Health Division, with the University of California, San Francisco (UCSF) Center for Health Equity, in the <a href="{{miha.srcFile}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">MIHA data file</a>. Definitions: <a href="{{miha.methods}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">MIHA Methods</a>.</p>
+</details>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px">
+<sc-for list="{{miha.cards}}" as="c" hint-placeholder-count="3">
+<article style="border: 1px solid #dee3e8; border-radius: 8px; padding: 0 24px 24px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; overflow: hidden">
+<div style="margin: 0 -24px 4px; padding: 9px 24px; background: #e3eef8; border-bottom: 1px solid #30718d33; color: #1f4f7a; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; justify-content: space-between; gap: 8px"><span>MIHA survey, {{miha.period}}</span><span style="font-weight: 600; letter-spacing: 0; text-transform: none">{{c.count}}</span></div>
+<h4 style="margin: 0; font-size: 18px; line-height: 1.35; font-weight: 600; color: #12365b">{{c.title}}</h4>
+<div style="display: flex; flex-direction: column; gap: 18px; padding: 4px 0">
+<sc-for list="{{c.rows}}" as="m" hint-placeholder-count="3">
+<div class="phil-prow" style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; line-height: 1.35; font-weight: 700; color: #12365b">{{m.label}}</div>
+<sc-if value="{{m.hasPill}}" hint-placeholder-val="{{true}}"><div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="{{m.pillStyle}}">{{m.pill}}</span></div></sc-if>
+<sc-for list="{{m.bars}}" as="b" hint-placeholder-count="2">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px"><span style="color: #12365b">{{b.label}}</span><span style="font-weight: 600; color: #12365b; white-space: nowrap">{{b.value}}</span></div>
+<div style="height: 16px; background: #f4f6f8; border-radius: 4px; overflow: hidden"><div style="{{b.barStyle}}"></div></div>
+</div>
+</sc-for>
+<div style="font-size: 12px; line-height: 1.4; color: #526c87">{{m.ci}}</div>
+<sc-if value="{{m.hasFlags}}" hint-placeholder-val="{{false}}"><div style="font-size: 12px; line-height: 1.4; color: #8a3b12">{{m.flags}}</div></sc-if>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{c.hasMore}}" hint-placeholder-val="{{false}}"><button type="button" class="phil-noprint" onClick="{{c.toggle}}" aria-expanded="{{c.expanded}}" style="align-self: flex-start; min-height: 40px; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: #ffffff; color: #12365b; border: 1px solid #73889e">{{c.moreLabel}}</button></sc-if>
+</article>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; gap: 16px; align-items: center">
 <h3 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 22px; color: #30718d">How PHIL and Partners Are Working on This Topic</h3>
@@ -1873,6 +1915,7 @@ A card with none of these shows the county's value alone.</li>
 
     var allSet = {};
     Object.keys(WORK).forEach(function (k) { var w = WORK[k]; if (w.current) w.counties.forEach(function (c) { allSet[c] = true; }); });
+    var MIHA = __MIHA__;
     var dsMap = {}, dsOrder = [];
     TOPIC_ORDER.forEach(function (tid) {
       TOPICS[tid].indicators.forEach(function (k) {
@@ -1881,6 +1924,7 @@ A card with none of these shows the county's value alone.</li>
         if (dsMap[i.dataset].topics.indexOf(TOPICS[tid].title) < 0) dsMap[i.dataset].topics.push(TOPICS[tid].title);
       });
     });
+    if (MIHA && MIHA.topics && MIHA.topics.length) { dsMap["MIHA"] = { dataset: "Maternal and Infant Health Assessment (MIHA) Data Snapshots", publisher: "California Department of Public Health (CDPH)", cadence: "Three-year aggregated estimates", topics: [TOPICS.early.title] }; dsOrder.push("MIHA"); }
     var dataSources = dsOrder.map(function (d) { var x = dsMap[d]; return { dataset: x.dataset, publisher: x.publisher, cadence: x.cadence, topics: x.topics.join("; ") }; });
     var tiles = [
       { value: String(dataSources.length), label: "Public datasets, refreshed on each publisher's schedule" },
@@ -2419,6 +2463,82 @@ A card with none of these shows the county's value alone.</li>
     }
 
 
+    var miha = null;
+    // MIHA section: one card per group, built like the measure cards above. Mental health is split into three
+    // cards (screening, symptoms, need and receipt of care); every other card is one CDPH topic area.
+    var MIHA_CARDS = [
+      { title: "Mental Health Screening", labels: ["Screened for mental health conditions, prenatal or postpartum", "Screened for mental health conditions, prenatal", "Screened for mental health conditions, postpartum"] },
+      { title: "Depression and Anxiety Symptoms", labels: ["Prenatal depression symptoms", "Postpartum depression symptoms", "Anxiety or depression symptoms, prenatal or postpartum", "Prenatal anxiety symptoms", "Postpartum anxiety symptoms", "Depression before pregnancy"] },
+      { title: "Need for and Receipt of Mental Health Care", labels: ["Perceived need for mental health care", "Receipt of mental health care when needed"] },
+      { title: "Health Care Use", topic: "Healthcare Utilization" },
+      { title: "Hardships and Support", topic: "Hardships and Support", first: ["Had a lot of bills they couldn't pay during pregnancy", "Self or partner lost job during pregnancy", "Homeless or did not have a regular place to sleep during pregnancy"] },
+      { title: "Nutrition and Food Programs", topic: "Nutrition" },
+      { title: "Health Insurance Coverage", topic: "Health Insurance Coverage", first: ["Had any gaps in insurance during pregnancy", "Prenatal Health Insurance: Medi-Cal", "Postpartum Health Insurance: Uninsured"] },
+      { title: "Substance Use", topic: "Substance Use" },
+      { title: "Intimate Partner Violence", topic: "Intimate Partner Violence" },
+      { title: "Health before Pregnancy", topic: "Health before Pregnancy" },
+      { title: "Delivery Experiences", topic: "Delivery Experiences" },
+      { title: "Breastfeeding", topic: "Breastfeeding", first: ["Ever breastfed", "Any breastfeeding, 3 months after delivery", "Exclusive breastfeeding, 3 months after delivery"] },
+      { title: "Infant Sleep", topic: "Infant Sleep" },
+      { title: "Family Planning", topic: "Family Planning" },
+      { title: "Racial Discrimination", topic: "Racial Discrimination" }
+    ];
+    // Direction for coloring CDPH's comparison: "worse" when higher is a harm, "better" when higher is a benefit.
+    // Measures not listed stay neutral (for example insurance type, program participation, contraception type).
+    var MIHA_DIR = { better: ["Screened for mental health conditions, prenatal or postpartum", "Screened for mental health conditions, prenatal", "Screened for mental health conditions, postpartum", "Receipt of mental health care when needed", "Initiated prenatal care in 1st trimester", "Had a postpartum medical visit", "Received a flu shot during pregnancy", "Received a Tdap vaccine during pregnancy", "Received dental care during pregnancy", "Had a usual source of pre-pregnancy care", "In good to excellent health before pregnancy", "Daily folic acid use, month before pregnancy", "Placed infant on back to sleep", "Ever breastfed", "Any breastfeeding, 1 week after delivery", "Any breastfeeding, 1 month after delivery", "Any breastfeeding, 3 months after delivery", "Exclusive breastfeeding, 1 week after delivery", "Exclusive breastfeeding, 1 month after delivery", "Exclusive breastfeeding, 3 months after delivery"],
+      worse: ["Prenatal depression symptoms", "Postpartum depression symptoms", "Anxiety or depression symptoms, prenatal or postpartum", "Prenatal anxiety symptoms", "Postpartum anxiety symptoms", "Depression before pregnancy", "Had any gaps in insurance during pregnancy", "Pre-pregnancy Health Insurance: Uninsured", "Prenatal Health Insurance: Uninsured", "Postpartum Health Insurance: Uninsured", "Infant Health Insurance: Uninsured", "Food insecurity during pregnancy", "Food insecurity, postpartum", "Did not have a support person present during delivery", "Rarely or never felt heard or listened to by providers during delivery", "Often experienced racial discrimination over their lifetime", "Often worried about racial discrimination for self or loved one", "Self or partner had to quit or change job due to child care problems", "Asthma before pregnancy", "Diabetes before pregnancy", "Hypertension before pregnancy", "Any alcohol use, 3rd trimester", "Any binge drinking, 3 months before pregnancy", "Any cannabis use during pregnancy", "Any cannabis use, postpartum", "Any cigarette smoking, 3 months before pregnancy", "Any cigarette smoking, 3rd trimester", "Any cigarette smoking, postpartum", "Physical or psychological IPV during pregnancy", "Physical, psychological, or sexual IPV during pregnancy", "Physical, psychological, or sexual IPV, postpartum", "Mom or infant needed but couldn't afford care postpartum"] };
+    if (tab === "early" && hasCounty && MIHA && MIHA.geo && MIHA.geo[picked]) {
+      var mg = MIHA.geo[picked], mkey = mg.type === "county" ? picked : mg.name;
+      var mOpen = s.mihaOpen || {};
+      var hereName = mg.type === "county" ? mg.name : mg.name.replace(/ Region$/, "") + " Region";
+      var pct = function (v) { return typeof v === "number" ? v.toFixed(1) + "%" : ""; };
+      var SIGTXT = { higher: "Higher than the rest of California", lower: "Lower than the rest of California", same: "No statistical difference from the rest of California" };
+      var all = [];
+      MIHA.topics.forEach(function (T) { T.measures.forEach(function (m) { all.push(Object.assign({ topic: T.name }, m)); }); });
+      var used = {};
+      var mRow = function (m) {
+        var v = m.values[mkey] || {}, ca = m.values.California || {}, has = typeof v.p === "number";
+        var dir = MIHA_DIR.better.indexOf(m.label) >= 0 ? "better" : (MIHA_DIR.worse.indexOf(m.label) >= 0 ? "worse" : "");
+        var tone = !has || !v.sig || v.sig === "same" || !dir ? "neutral" : ((v.sig === "higher") === (dir === "worse") ? "worse" : "better");
+        var flags = [];
+        if (v.caution) flags.push("Interpret with caution (CDPH reliability flag)");
+        if (v.two_years || ca.two_years) flags.push("Based on two of the three survey years");
+        if (v.def_change) flags.push("Definition changed from earlier years");
+        var bars = [{ label: hereName, value: has ? pct(v.p) : "Suppressed", barStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #02784d; width: " + (has ? Math.min(100, v.p) : 0).toFixed(1) + "%" }];
+        if (typeof ca.p === "number") bars.push({ label: "California", value: pct(ca.p), barStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #1f6f95; width: " + Math.min(100, ca.p).toFixed(1) + "%" });
+        return { label: m.label, bars: bars, hasPill: has && !!v.sig, pill: SIGTXT[v.sig] || "", pillStyle: TONE[tone],
+          ci: has && typeof v.lo === "number" ? hereName + " 95% confidence interval: " + v.lo.toFixed(1) + " to " + v.hi.toFixed(1) + "." : (has ? "" : "CDPH did not publish this estimate for " + hereName + "."),
+          hasFlags: flags.length > 0, flags: flags.join(". ") + "." };
+      };
+      var cards = MIHA_CARDS.map(function (C) {
+        var ms;
+        if (C.labels) ms = C.labels.map(function (l) { return all.filter(function (m) { return m.label === l && !used[m.label + "|" + m.topic]; })[0]; }).filter(Boolean);
+        else {
+          ms = all.filter(function (m) { return m.topic === C.topic && !used[m.label + "|" + m.topic]; });
+          if (C.first) ms = C.first.map(function (l) { return ms.filter(function (m) { return m.label === l; })[0]; }).filter(Boolean).concat(ms.filter(function (m) { return C.first.indexOf(m.label) < 0; }));
+        }
+        ms.forEach(function (m) { used[m.label + "|" + m.topic] = true; });
+        return { C: C, ms: ms };
+      });
+      var rest = all.filter(function (m) { return !used[m.label + "|" + m.topic]; });
+      if (rest.length) cards.push({ C: { title: "More MIHA Measures" }, ms: rest });
+      var SHOW = 3;
+      miha = {
+        show: true, period: MIHA.period, place: hereName,
+        heading: "Maternal and Infant Health Survey (MIHA)",
+        geoLine: mg.type === "county"
+          ? "Survey estimates for " + mg.name + ", from the Maternal and Infant Health Assessment, " + MIHA.period + "."
+          : "MIHA publishes county estimates for the 35 California counties with the most births. " + picked + " County is in the MIHA " + mg.name + ", so these cards show the regional estimate shared by the " + mg.region_counties + " counties in that region, " + MIHA.period + ".",
+        about: MIHA.note, home: MIHA.home_url, instructions: MIHA.instructions_url, src: MIHA.page_url, srcFile: MIHA.source_url, methods: MIHA.methods_url,
+        cards: cards.filter(function (x) { return x.ms.length; }).map(function (x) {
+          var open = !!mOpen[x.C.title], more = x.ms.length > SHOW;
+          return { title: x.C.title, count: x.ms.length + (x.ms.length === 1 ? " measure" : " measures"),
+            rows: (open ? x.ms : x.ms.slice(0, SHOW)).map(mRow), hasMore: more,
+            moreLabel: open ? "Show fewer" : "Show all " + x.ms.length + " measures", expanded: open ? "true" : "false",
+            toggle: function () { var o = Object.assign({}, mOpen); o[x.C.title] = !open; self.setState({ mihaOpen: o }); } };
+        })
+      };
+    }
     if (topic) {
       var SC = [["#e6f5ec", "#02623f", "#039862"], ["#e2f2f1", "#0b5a55", "#14857d"], ["#e3eef8", "#1f4f7a", "#30718d"], ["#eef0f3", "#3d556e", "#73889e"], ["#f3e9d7", "#6b4e1e", "#a07a3a"]];
       var stSel = (s.stageSel && s.stageSel[tab]) || "all";
@@ -3284,7 +3404,7 @@ A card with none of these shows the county's value alone.</li>
       showSources: srcOpen, sourcesExpanded: srcOpen ? "true" : "false", sourcesLabel: srcOpen ? "Hide data sources" : "Show all data sources",
       toggleSources: function () { self.setState({ showSources: !srcOpen }); },
       dataSources: dataSources,
-      showOverview: tab === "overview", showTopic: !!TOPICS[tab],
+      showOverview: tab === "overview", showTopic: !!TOPICS[tab], miha: miha || { show: false, cards: [] },
       yrs: yrCtl,
       topic: topic || { stageFilters: [], flow: [], stages: [], hasStages: false, noStages: true, hasRealms: false, groupsHere: [], groupsOther: [], hasHere: false, noHere: false, hasOther: false, engagedLine: "", act: { has: false, open: false, works: [], state: [], county: {}, toggle: function () {} }, hasDet: false, goDet: function () {}, isMedi: false, showYears: false, isBhsa: false, plan: { has: false, goal: "", goalsList: "", status: "", fsp: "", hi: "", tr: "", src: "" }, onPage: [], hiddenNote: "", title: "", intro: "", population: "", workHere: "", groups: [], current: [], past: [], hasPast: false, counties: [], indicators: [] },
       countyLabel: countyLabel, cmp: cmp || { pickers: [], heads: [], rows: [], none: true, selectAll: function () {}, clearAll: function () {}, open: false, openAttr: "false", toggleLabel: "", btnBg: "#ffffff", btnFg: "#12365b", toggle: function () {} },
