@@ -10,6 +10,25 @@ COUNTIES = ["Butte","Colusa","Del Norte","Glenn","Humboldt","Lake","Mendocino","
 EXPECTED = ["hdmort","strokemort","places","placesRisk","placesBPmed","placesSocial","placesMH","placesAlc","placesSupport","placesHousing","placesAccess","od","pqiCardiac","pqiAll","pqiKids","hpsaPC","hpsaMH","acsPov","acsChild","acsYoung","medical","medicalKids","suicide","births","smhs05","smhsYouth","bhHousing","hdis","cdeAbs","cdeHomeless","ecm","ecm_tab","chdmort","diabmort","infmort","lbw","prenatal","firearm","homicide","mvc","bhPerf","bhPlan","bhPen","wic","asthmaED","acsHousing","acsVehicle","acsBroadband","acsDisability","acsLanguage","mcp_plans","strata","cdeGrad","jailRate","chrProviders","acsUnins6","opioidED","placesActivity","placesScreen","chrFood","chrActive","chrLunch","chrPrevent","chrDentists","chrJobs","chrAir","chrReading","chrChildMort","bhPlanInfo","hpiCardio","hpiEarly","hpiYouth","hpiHousing"]
 problems = []
 if not os.path.exists(os.path.join(OUT, "hpi_page.json")): problems.append("hpi_page: file missing")
+# MIHA (Maternal and Infant Health Assessment): every dashboard county maps to a published county or regional estimate,
+# the California column is present, and the survey period never goes backwards.
+_mf = os.path.join(OUT, "miha.json")
+if not os.path.exists(_mf): problems.append("miha: file missing")
+else:
+    _m = json.load(open(_mf))
+    _n = sum(len(t["measures"]) for t in _m.get("topics", []))
+    if _n < 60: problems.append(f"miha: only {_n} measures")
+    for _c in COUNTIES:
+        _g = _m.get("geo", {}).get(_c)
+        if not _g: problems.append(f"miha: no geography for {_c}"); continue
+        _k = _c if _g["type"] == "county" else _g["name"]
+        if not any(isinstance(mm["values"].get(_k, {}).get("p"), (int, float)) for t in _m["topics"] for mm in t["measures"]):
+            problems.append(f"miha: no values for {_c} ({_k})")
+    if not all("California" in mm["values"] for t in _m["topics"] for mm in t["measures"]): problems.append("miha: California missing for a measure")
+    try:
+        _old = json.loads(subprocess.check_output(["git", "show", "HEAD:data/out/miha.json"], cwd=ROOT, stderr=subprocess.DEVNULL))
+        if int(_old["period"][-4:]) > int(_m["period"][-4:]): problems.append("miha: period older than committed")
+    except Exception: pass
 def committed(path):
     try:
         return json.loads(subprocess.check_output(["git", "show", f"HEAD:{path}"], cwd=ROOT, stderr=subprocess.DEVNULL))
