@@ -1,0 +1,190 @@
+{
+  "key": "alzmort",
+  "measures": [
+    {
+      "id": "alzheimers_death_rate_aa_2021_2023",
+      "label": "Alzheimer's disease death rate, age adjusted, 3 year average",
+      "unit": "rate per 100,000",
+      "period": "2021 to 2023",
+      "values": {
+        "Butte": 30.9,
+        "Colusa": 39.3,
+        "Del Norte": 12.7,
+        "Glenn": 20.9,
+        "Humboldt": 16.9,
+        "Lake": 13.9,
+        "Mendocino": 10.8,
+        "Shasta": 42.5,
+        "Tehama": 26.9,
+        "Trinity": 9.0,
+        "Siskiyou": 35.5,
+        "Sierra": 12.4,
+        "Los Angeles": 34.7,
+        "San Bernardino": 36.7,
+        "Sonoma": 23.4,
+        "Marin": 27.2,
+        "Sutter": 36.0,
+        "Napa": 32.9,
+        "Alameda": 26.0
+      },
+      "california": 32.3,
+      "california_source": "published",
+      "higher_is_worse": true,
+      "hp_target": null,
+      "hp_objective": null,
+      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to Alzheimer's disease by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Del Norte, Trinity, Sierra. California value is the statewide value published in the same CDPH table. CDPH publishes no Healthy People 2030 objective target for this indicator. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Values flagged unreliable in earlier periods: 2017 to 2019: Del Norte, Trinity, Sierra; 2018 to 2020: Trinity, Sierra; 2019 to 2021: Del Norte, Trinity, Sierra; 2020 to 2022: Del Norte, Trinity, Sierra.",
+      "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
+      "trend": {
+        "periods": [
+          "2017 to 2019",
+          "2018 to 2020",
+          "2019 to 2021",
+          "2020 to 2022",
+          "2021 to 2023"
+        ],
+        "values": {
+          "Butte": [
+            46.5,
+            53.6,
+            44.6,
+            37.3,
+            30.9
+          ],
+          "Colusa": [
+            47.7,
+            40.6,
+            34.9,
+            34.9,
+            39.3
+          ],
+          "Del Norte": [
+            14.4,
+            17.7,
+            14.3,
+            12.7,
+            12.7
+          ],
+          "Glenn": [
+            43.1,
+            37.3,
+            30.9,
+            21.8,
+            20.9
+          ],
+          "Humboldt": [
+            19.1,
+            14.0,
+            14.0,
+            15.1,
+            16.9
+          ],
+          "Lake": [
+            19.2,
+            13.0,
+            15.3,
+            13.3,
+            13.9
+          ],
+          "Mendocino": [
+            13.3,
+            14.1,
+            13.2,
+            12.4,
+            10.8
+          ],
+          "Shasta": [
+            53.3,
+            59.0,
+            59.1,
+            53.0,
+            42.5
+          ],
+          "Tehama": [
+            37.9,
+            38.6,
+            35.5,
+            32.6,
+            26.9
+          ],
+          "Trinity": [
+            17.5,
+            14.1,
+            10.2,
+            9.5,
+            9.0
+          ],
+          "Siskiyou": [
+            30.1,
+            30.8,
+            37.0,
+            39.2,
+            35.5
+          ],
+          "Sierra": [
+            14.9,
+            9.3,
+            8.8,
+            8.8,
+            12.4
+          ],
+          "Los Angeles": [
+            35.2,
+            37.9,
+            38.0,
+            37.7,
+            34.7
+          ],
+          "San Bernardino": [
+            40.2,
+            42.5,
+            41.6,
+            41.0,
+            36.7
+          ],
+          "Sonoma": [
+            38.2,
+            36.6,
+            33.8,
+            27.7,
+            23.4
+          ],
+          "Marin": [
+            37.5,
+            32.5,
+            29.2,
+            28.1,
+            27.2
+          ],
+          "Sutter": [
+            36.5,
+            40.7,
+            38.1,
+            42.5,
+            36.0
+          ],
+          "Napa": [
+            35.1,
+            45.9,
+            43.1,
+            38.1,
+            32.9
+          ],
+          "Alameda": [
+            32.5,
+            34.6,
+            31.2,
+            29.0,
+            26.0
+          ]
+        },
+        "california": [
+          35.2,
+          37.7,
+          36.6,
+          35.5,
+          32.3
+        ]
+      }
+    }
+  ]
+}
