@@ -58,7 +58,7 @@ def editions():
 
 def indicator_rows(rid, desc):
     """Rows for one Health_Indicator_Desc in one edition (17 counties plus California), or None if absent."""
-    tab = sql(f'SELECT DISTINCT "Table" FROM "{rid}" WHERE "Health_Indicator_Desc" = \'{desc}\'')
+    tab = sql(f'SELECT DISTINCT "Table" FROM "{rid}" WHERE "Health_Indicator_Desc" = \'{desc.replace(chr(39), chr(39) * 2)}\'')
     if not tab:
         return None
     assert len(tab) == 1, tab
