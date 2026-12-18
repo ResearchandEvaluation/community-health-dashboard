@@ -64,8 +64,8 @@ cd public && python3 -m http.server 8000   # then open http://localhost:8000
 |---|---|---|
 | CDC PLACES, 2025 release | places.py | Chronic conditions, mental health, social needs (county only) |
 | CDC heart disease and stroke mortality | cvd_mortality.py | Cardiovascular deaths |
-| CDPH County Health Status Profiles | suicide.py, births.py, od.py, chsp_more.py | Suicide, adolescent births, drug overdose, coronary heart disease, diabetes, firearm, homicide and motor vehicle deaths; infant mortality, low birthweight, prenatal care |
-| HCAI preventable hospitalizations | hcai.py | Adult and child preventable hospital stays |
+| CDPH County Health Status Profiles | suicide.py, births.py, od.py, chsp_more.py | Suicide, adolescent births, drug overdose, coronary heart disease, diabetes, chronic lower respiratory disease, all cancers, chronic liver disease and cirrhosis, Alzheimer's disease, firearm, homicide and motor vehicle deaths; infant mortality, low birthweight, prenatal care |
+| HCAI preventable hospitalizations | hcai.py | Adult and child preventable hospital stays, including the chronic and diabetes composites |
 | HRSA shortage areas | hpsa.py | Primary care and mental health shortage scores |
 | U.S. Census Bureau ACS 5-year | acs.py, acs_medicaid.py, acs_more.py | Poverty, uninsured, Medi-Cal coverage, housing cost burden, vehicles, broadband, disability, language |
 | DHCS behavioral health performance data | dhcs_smhs.py | Children's specialty mental health services |
