@@ -73,6 +73,9 @@ cd public && python3 -m http.server 8000   # then open http://localhost:8000
 | DHCS Medi-Cal managed care enrollment | dhcs_mcp_enrollment.py | Plan enrollment on the ECM page |
 | CDPH asthma ED visit rates and WIC participants | hcai_asthma.py, cdph_wic.py | Asthma emergency visits, WIC enrollment |
 | HDIS system performance measures | hdis.py | People using homeless response services |
+| CDE education files (graduation outcomes, college-going, suspension, reclassification, Census Day enrollment, teaching assignments) and CAASPP Smarter Balanced research files | cde_edu.py | Education and Career Pathways county measures |
+| Census ACS 5-year (S1401, S1501) | acs_edu.py | Preschool enrollment, educational attainment, earnings by education |
+| California Cradle-to-Career Data System Student Pathways and the California School Dashboard College/Career Indicator | edudist.py | School district cards on Education and Career Pathways |
 | CDE absenteeism and homeless enrollment | cde.py | Chronic absenteeism, students experiencing homelessness |
 | DHCS ECM and Community Supports tables | ecm.py | ECM and Community Supports page |
 | CDPH Maternal and Infant Health Assessment (MIHA) Data Snapshots | miha.py | MIHA section of the Maternal and Early Childhood Behavioral Health page (county estimate where CDPH publishes one, MIHA regional estimate otherwise) |
