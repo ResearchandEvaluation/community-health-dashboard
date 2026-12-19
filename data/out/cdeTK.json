@@ -1,0 +1,146 @@
+{
+ "key": "cdeTK",
+ "measures": [
+  {
+   "id": "tk_enrollment",
+   "label": "Students enrolled in transitional kindergarten on Census Day",
+   "unit": "count",
+   "period": "2025-26 school year",
+   "values": {
+    "Butte": 1233.0,
+    "Colusa": 217.0,
+    "Del Norte": 142.0,
+    "Glenn": 321.0,
+    "Humboldt": 785.0,
+    "Lake": 367.0,
+    "Mendocino": 498.0,
+    "Shasta": 1064.0,
+    "Tehama": 400.0,
+    "Trinity": 35.0,
+    "Siskiyou": 239.0,
+    "Sierra": 14.0,
+    "Los Angeles": 43289.0,
+    "San Bernardino": 13134.0,
+    "Sonoma": 3135.0,
+    "Marin": 1276.0,
+    "Sutter": 1205.0,
+    "Napa": 711.0,
+    "Alameda": 7899.0
+   },
+   "california": 213313.0,
+   "california_source": "published",
+   "higher_is_worse": null,
+   "note": "Census Day enrollment published by CDE for public schools, including charter schools. Census Day is the first Wednesday in October. CDE began collecting transitional kindergarten as its own grade in 2023-24.",
+   "source_url": "https://www3.cde.ca.gov/demo-downloads/census/cdenroll2526.txt",
+   "trend": {
+    "periods": [
+     "2023-24",
+     "2024-25",
+     "2025-26"
+    ],
+    "values": {
+     "Butte": [
+      781.0,
+      945.0,
+      1233.0
+     ],
+     "Colusa": [
+      136.0,
+      140.0,
+      217.0
+     ],
+     "Del Norte": [
+      83.0,
+      94.0,
+      142.0
+     ],
+     "Glenn": [
+      158.0,
+      244.0,
+      321.0
+     ],
+     "Humboldt": [
+      625.0,
+      668.0,
+      785.0
+     ],
+     "Lake": [
+      261.0,
+      278.0,
+      367.0
+     ],
+     "Mendocino": [
+      234.0,
+      397.0,
+      498.0
+     ],
+     "Shasta": [
+      758.0,
+      927.0,
+      1064.0
+     ],
+     "Tehama": [
+      309.0,
+      348.0,
+      400.0
+     ],
+     "Trinity": [
+      24.0,
+      38.0,
+      35.0
+     ],
+     "Siskiyou": [
+      135.0,
+      232.0,
+      239.0
+     ],
+     "Sierra": [
+      13.0,
+      10.0,
+      14.0
+     ],
+     "Los Angeles": [
+      36164.0,
+      39444.0,
+      43289.0
+     ],
+     "San Bernardino": [
+      8978.0,
+      10797.0,
+      13134.0
+     ],
+     "Sonoma": [
+      2242.0,
+      2531.0,
+      3135.0
+     ],
+     "Marin": [
+      661.0,
+      934.0,
+      1276.0
+     ],
+     "Sutter": [
+      649.0,
+      897.0,
+      1205.0
+     ],
+     "Napa": [
+      450.0,
+      565.0,
+      711.0
+     ],
+     "Alameda": [
+      5258.0,
+      6413.0,
+      7899.0
+     ]
+    },
+    "california": [
+     151491.0,
+     177570.0,
+     213313.0
+    ]
+   }
+  }
+ ]
+}
