@@ -162,7 +162,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
 <button type="button" onClick="{{ov.goTopics}}" style="text-align: left; border: none; cursor: pointer; font-family: inherit; width: 100%; background: #12365b; color: #ffffff; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px; min-height: 140px">
 <span style="font-family: Archer, Georgia, Cambria, serif; font-size: 22px; font-weight: 700; color: #ffffff">Explore Health Data by Topic</span>
-<span style="font-size: 15px; line-height: 1.45; color: #f3e9d7">Five health topics, from cardiovascular health and chronic conditions to substance use and homelessness, with county data and trends.</span>
+<span style="font-size: 15px; line-height: 1.45; color: #f3e9d7">Six health topics, from cardiovascular health and chronic conditions to education and career pathways, with county data and trends.</span>
 </button>
 <button type="button" onClick="{{ov.goEcm}}" style="text-align: left; border: none; cursor: pointer; font-family: inherit; background: #02784d; color: #ffffff; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 8px; min-height: 140px">
 <span style="font-family: Archer, Georgia, Cambria, serif; font-size: 22px; font-weight: 700; color: #ffffff">Care and Coverage</span>
@@ -198,6 +198,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 <li>Maternal and early childhood behavioral health</li>
 <li>Youth behavioral health</li>
 <li>Substance use and homelessness</li>
+<li>Education and career pathways</li>
 <li>Care and coverage: county BHSA plans, access to care, Medi-Cal, ECM, and Community Supports</li>
 </ul>
 </div>
@@ -569,10 +570,24 @@ A card with none of these shows the county's value alone.</li>
 </sc-for>
 </div>
 </sc-if>
+<sc-if value="{{topic.isEdu}}" hint-placeholder-val="{{false}}">
+<section aria-labelledby="phil-c2c-h" style="background: #ffffff; border: 1px solid #dee3e8; border-left: 4px solid #30718d; border-radius: 8px; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 id="phil-c2c-h" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 20px; line-height: 1.3; color: #30718d">How This Page Works with California's Cradle-to-Career Data System</h3>
+<p style="margin: 0; max-width: 900px; font-size: 15px; line-height: 1.55">The California Cradle-to-Career Data System (C2C) links education, financial aid, and employment records from state agencies and publishes them statewide, by school district, and by legislative district. This page complements C2C for the counties PHIL serves. It:</p>
+<ul style="margin: 0; padding-left: 20px; max-width: 900px; font-size: 15px; line-height: 1.55; display: flex; flex-direction: column; gap: 4px">
+<li>Brings each county into one view, with every school district in the county listed side by side.</li>
+<li>Adds county measures that state agencies publish with a matching California value, such as college-going and graduation rates from the California Department of Education.</li>
+<li>Starts with early learning, before high school graduation, which is where C2C's Student Pathways data begins.</li>
+<li>Places education beside the county's health, behavioral health, and coverage data used in community health assessments, improvement plans, and Behavioral Health Services Act (BHSA) Integrated Plans.</li>
+</ul>
+<details style="max-width: 900px; font-size: 15px; line-height: 1.55"><summary style="cursor: pointer; min-height: 32px; font-weight: 700; color: #496b9c">Where the data comes from</summary><p style="margin: 6px 0 0">Cards marked By school district for college enrollment, completion, and earnings come from C2C, which links high school records to college and wage records. The College/Career Indicator, also by school district, comes from the California Department of Education (CDE). Every other card shows a county value with a matching California value, published by CDE, the U.S. Census Bureau, or County Health Rankings. CDE publishes county values where C2C publishes only districts, including rural counties where C2C withholds small groups, and covers transitional kindergarten through grade 12, college enrollment at private and out-of-state colleges, and teaching assignments. Each card names its source under About this data.</p></details>
+<p style="margin: 0; max-width: 900px; font-size: 15px; line-height: 1.55">Every value appears as its source publishes it. Explore statewide and district data on the <a href="https://c2c.ca.gov/cradle-to-career-dashboards/" target="_blank" rel="noopener" style="color: #496b9c; font-weight: 600">C2C dashboards</a>.</p>
+</section>
+</sc-if>
 <sc-if value="{{topic.hasStages}}" hint-placeholder-val="{{true}}">
 <div style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 12px; padding: 18px 22px; display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">How This Page Is Organized</span>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 0 6px"><span style="font-size: 13px; font-weight: 600; color: #3d556e">Show:</span><sc-for list="{{topic.stageFilters}}" as="st" hint-placeholder-count="5"><button type="button" onClick="{{st.pick}}" aria-pressed="{{st.pressed}}" style="{{st.style}}"><sc-if value="{{st.hasNum}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{st.dot}}">{{st.num}}</span></sc-if>{{st.title}}</button></sc-for></div><sc-if value="{{topic.lifeCourse}}" hint-placeholder-val="{{true}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the life course, from the earliest years through adulthood. The colored band on each card shows its stage, and the buttons above show one stage at a time.<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}"> The Maternal and Infant Health Survey (MIHA) cards cover pregnancy and the months after birth, so they sit with Prenatal and Birth.</sc-if> The life course framework draws on Nurius, Fleming, and Brindle (2019).</p></sc-if><sc-if value="{{topic.diseasePath}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the path of chronic disease: the conditions where people live, the risk factors that lead to disease, living with chronic conditions, care and prevention, preventable hospital stays, and deaths. Heart disease and other chronic conditions often occur together, so the page shows them side by side. The colored band on each card shows its stage, and the buttons above show one stage at a time.</p></sc-if></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 4px 0 6px"><span style="font-size: 13px; font-weight: 600; color: #3d556e">Show:</span><sc-for list="{{topic.stageFilters}}" as="st" hint-placeholder-count="5"><button type="button" onClick="{{st.pick}}" aria-pressed="{{st.pressed}}" style="{{st.style}}"><sc-if value="{{st.hasNum}}" hint-placeholder-val="{{true}}"><span aria-hidden="true" style="{{st.dot}}">{{st.num}}</span></sc-if>{{st.title}}</button></sc-for></div><sc-if value="{{topic.lifeCourse}}" hint-placeholder-val="{{true}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the life course, from the earliest years through adulthood. The colored band on each card shows its stage, and the buttons above show one stage at a time.<sc-if value="{{miha.show}}" hint-placeholder-val="{{false}}"> The Maternal and Infant Health Survey (MIHA) cards cover pregnancy and the months after birth, so they sit with Prenatal and Birth.</sc-if> The life course framework draws on Nurius, Fleming, and Brindle (2019).</p></sc-if><sc-if value="{{topic.eduPath}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the path from early learning through school, college, and work, in the groupings of the California Cradle-to-Career Data System dashboards. County cards show the county beside California. Cards marked By school district list every district in the county with its published value; select a district to see every year. The colored band on each card shows its stage, and the buttons above show one stage at a time.</p></sc-if><sc-if value="{{topic.diseasePath}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures follow the path of chronic disease: the conditions where people live, the risk factors that lead to disease, living with chronic conditions, care and prevention, preventable hospital stays, and deaths. Heart disease and other chronic conditions often occur together, so the page shows them side by side. The colored band on each card shows its stage, and the buttons above show one stage at a time.</p></sc-if></div>
 <sc-if value="{{topic.hasRealms}}" hint-placeholder-val="{{false}}">
 <div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 15px; line-height: 1.55; max-width: 900px">Measures related to childhood adversity also carry a tag for one of the <a href="https://pacesconnection.libguides.com/paces_science_resources/paces_connection_handouts" target="_blank" rel="noopener" style="color: #496b9c">three realms of ACEs</a>, the settings where adverse experiences can occur. The realms come from the PACEs science framework and apply to this topic only:</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px"><div style="background: #fde7d9; border: 1px solid #f2b48f; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #8a3b12">Realm 1: Within the household</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Caregiver mental health, substance use, and incarceration of a household member.</span></div><div style="background: #e6e1f5; border: 1px solid #bcb0e3; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #3f2f7a">Realm 2: Beyond the household</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Community violence and the social connections that surround a family.</span></div><div style="background: #dff1ea; border: 1px solid #9fd3bd; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; color: #0b5a40">Realm 3: Broader environment</span><span style="font-size: 13px; line-height: 1.45; color: #24384d">Poverty and the economic conditions of the community.</span></div></div></div>
@@ -669,6 +684,35 @@ A card with none of these shows the county's value alone.</li>
 <sc-if value="{{i.hasNote}}" hint-placeholder-val="{{false}}">
 <p style="margin: 0; font-size: 13px; line-height: 1.45; font-style: italic; color: #526c87">{{i.note}}</p>
 </sc-if>
+</article>
+</sc-if>
+<sc-if value="{{i.isDist}}" hint-placeholder-val="{{false}}">
+<article id="card-{{i.id}}" style="border: 1px solid #dee3e8; border-radius: 8px; padding: 0 24px 24px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; overflow: hidden">
+<div style="{{i.stageBand}}"><span style="{{i.stageDot}}">{{i.stageNum}}</span>{{i.stageTitle}}</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><h4 style="margin: 0; font-size: 18px; line-height: 1.35; font-weight: 600; color: #12365b">{{i.title}}</h4><div style="font-size: 14px; line-height: 1.4; font-weight: 700; color: #12365b">{{i.label}}</div><div style="font-size: 12px; font-weight: 600; color: #30718d">By school district · {{i.meta}}</div></div>
+<sc-if value="{{i.hasDims}}" hint-placeholder-val="{{true}}"><sc-for list="{{i.dims}}" as="d" hint-placeholder-count="1"><div class="phil-noprint" style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center"><span style="font-size: 12px; font-weight: 600; color: #3d556e">{{d.label}}:</span><sc-for list="{{d.options}}" as="o" hint-placeholder-count="3"><button type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="{{o.style}}">{{o.label}}</button></sc-for></div></sc-for></sc-if>
+<sc-if value="{{i.noRows}}" hint-placeholder-val="{{false}}"><p style="margin: 0; font-size: 14px; color: #526c87; font-style: italic">No school districts in this county appear in this file.</p></sc-if>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{i.rows}}" as="r" hint-placeholder-count="5">
+<div class="phil-prow" style="display: flex; flex-direction: column; gap: 4px">
+<button type="button" onClick="{{r.toggle}}" aria-expanded="{{r.expanded}}" style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 0; border: 0; background: transparent; font-family: inherit; font-size: 13px; cursor: pointer; text-align: left; color: #12365b"><span style="text-decoration: underline; text-decoration-color: #b5c2cf">{{r.name}}</span><span style="{{r.valueStyle}}">{{r.value}}</span></button>
+<sc-if value="{{r.hasBar}}" hint-placeholder-val="{{true}}"><div style="height: 12px; background: #f4f6f8; border-radius: 4px; overflow: hidden"><div style="{{r.barStyle}}"></div></div></sc-if>
+<sc-if value="{{r.open}}" hint-placeholder-val="{{false}}"><div style="display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 6px 10px; background: #f8fafb; border-radius: 6px; font-size: 12px; color: #3d556e"><sc-for list="{{r.hist}}" as="h" hint-placeholder-count="4"><span><span style="font-weight: 600">{{h.year}}:</span> {{h.value}}</span></sc-for></div></sc-if>
+</div>
+</sc-for>
+<sc-if value="{{i.hasState}}" hint-placeholder-val="{{true}}">
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 6px; border-top: 1px dashed #dee3e8">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 13px"><span style="color: #12365b">{{i.stateLabel}}</span><span style="font-weight: 600; color: #12365b; white-space: nowrap">{{i.stateValue}}</span></div>
+<sc-if value="{{i.stateBar}}" hint-placeholder-val="{{true}}"><div style="height: 12px; background: #f4f6f8; border-radius: 4px; overflow: hidden"><div style="{{i.stateBarStyle}}"></div></div></sc-if>
+</div>
+</sc-if>
+</div>
+<sc-if value="{{i.hasMore}}" hint-placeholder-val="{{false}}"><button type="button" class="phil-noprint" onClick="{{i.toggleAll}}" aria-expanded="{{i.moreExpanded}}" style="align-self: flex-start; min-height: 40px; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; background: #ffffff; color: #12365b; border: 1px solid #73889e">{{i.moreLabel}}</button></sc-if>
+<p style="margin: 0; font-size: 12px; color: #526c87">Select a district to see every year.</p>
+<details style="font-size: 13px; line-height: 1.5; color: #526c87"><summary style="cursor: pointer; min-height: 32px; font-weight: 700; color: #496b9c">About this data</summary>
+<p style="margin: 6px 0 0">{{i.note}}</p>
+<p style="margin: 6px 0 0">Source: <a href="{{i.page}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">{{i.srcName}}</a> (<a href="{{i.src}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">data file</a><sc-if value="{{i.hasDocs}}" hint-placeholder-val="{{true}}">, <a href="{{i.docs}}" target="_blank" rel="noopener" style="color: #496b9c; text-decoration: underline">documentation</a></sc-if>).</p>
+</details>
 </article>
 </sc-if>
 <sc-if value="{{i.isMihaHead}}" hint-placeholder-val="{{false}}">
@@ -1701,6 +1745,17 @@ A card with none of these shows the county's value alone.</li>
       acsVehicle: { name: "Households Without a Vehicle", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
       acsBroadband: { name: "Broadband Internet Access", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
       acsDisability: { name: "People With a Disability", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
+      cdeReady: { name: "Dropout, a-g Completion, and Graduation Seals", dataset: "Adjusted Cohort Graduation Rate Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by school year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      cdeCollege: { name: "College-Going Rate", dataset: "College-Going Rate (12 Month) Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by high school completion year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      cdeCollegeWhere: { name: "Where High School Completers Enrolled in College", dataset: "College-Going Rate (12 Month) Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by high school completion year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      cdeTest: { name: "State Test Results, English and Math", dataset: "California Assessment of Student Performance and Progress (CAASPP) Smarter Balanced Research Files", publisher: "California Department of Education (CDE)", cadence: "Annual, by school year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      cdeSusp: { name: "Suspension Rate", dataset: "Suspension Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by school year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      cdeRfep: { name: "English Learners Reclassified as Fluent English Proficient", dataset: "Annual Reclassified Fluent English Proficient (RFEP) Rate Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by school year", access: "Stable file download (Excel)", geoType: "county", level: "Community conditions", note: "" },
+      cdeTK: { name: "Transitional Kindergarten Enrollment", dataset: "Census Day Enrollment Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by school year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      cdeTeach: { name: "Teaching Assignments with a Clear Outcome", dataset: "Teaching Assignment Monitoring Outcomes (TAMO) Data", publisher: "California Department of Education (CDE)", cadence: "Annual, by school year", access: "Stable file download (text)", geoType: "county", level: "Community conditions", note: "" },
+      acsPre: { name: "Preschool Enrollment, Ages 3 and 4", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
+      acsAttain: { name: "Educational Attainment, Adults 25 and Older", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
+      acsEarnEd: { name: "Median Earnings by Education", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" },
       acsLanguage: { name: "Limited English Proficiency", dataset: "American Community Survey (ACS) 5-Year Estimates", publisher: "U.S. Census Bureau", cadence: "Annual", access: "API", geoType: "county", level: "Community conditions", note: "" }
     };
 
@@ -1795,6 +1850,16 @@ A card with none of these shows the county's value alone.</li>
     };
 
     var TOPICS = {
+      edu: {
+        title: "Education and Career Pathways",
+        population: "Children, youth, and families in rural Northern California",
+        intro: "PHIL connects practitioners who serve children and youth in rural Northern California with resources through the Northern ACEs Collaborative and its partnership with California's Children and Youth Behavioral Health Initiative (CYBHI).",
+        refs: [
+          ["nac", "Anchors the ten-county regional network that supports children, youth, and families, and convenes rural leaders, youth, practitioners, and state partners at the annual Rural ACEs Summit."],
+          ["cybhi", "Serves as regional outreach partner for Children and Youth Behavioral Health Initiative (CYBHI) resources, including Safe Spaces and Open Doors trainings for practitioners serving children and youth."]
+        ],
+        indicators: ["acsPre","cdeTK","acsYoung","cdeTest","cdeAbs","cdeSusp","cdeRfep","cdeHomeless","chrLunch","cdeGrad","cdeReady","cdeCollege","cdeCollegeWhere","acsAttain","acsEarnEd","chrJobs","cdeTeach"]
+      },
       cardio: {
         title: "Cardiovascular Health and Chronic Conditions",
         population: "People living with heart disease and other chronic conditions in rural communities, including Native American and Latinx communities, people experiencing homelessness, and people with substance use disorders",
@@ -1895,8 +1960,8 @@ A card with none of these shows the county's value alone.</li>
       ],
       indicators: ["bhPlanAlloc","bhPlanServed","bhPlanCost","bhPlanRevenue","bhPlanReserve"]
     };
-    var TOPIC_ORDER = ["cardio","aces","early","youth","sub","medi","bhsa"];
-    var HEALTH_TOPICS = ["cardio","aces","early","youth","sub"];
+    var TOPIC_ORDER = ["cardio","aces","early","youth","sub","edu","medi","bhsa"];
+    var HEALTH_TOPICS = ["cardio","aces","early","youth","sub","edu"];
 
     var topicsOf = {};
     TOPIC_ORDER.forEach(function (tid) { TOPICS[tid].refs.forEach(function (r) { (topicsOf[r[0]] = topicsOf[r[0]] || []).push(tid); }); });
@@ -1913,7 +1978,7 @@ A card with none of these shows the county's value alone.</li>
     var tabBase = "min-height: 44px; padding: 7px 12px; border-radius: 999px; font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; ";
     var tabs = TAB_DEFS.map(function (t) {
       var on = t.id === tab;
-      var NAVL = { overview: "Overview", cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", medi: "Access to Care", bhsa: "County Behavioral Health Plans", ecmcs: "ECM and Community Supports", conditions: "Community Conditions", detail: "Your County in Detail", profile: "Print County Profile", toolkit: "CHA and CHIP Toolkit", resources: "Resources" };
+      var NAVL = { overview: "Overview", cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", edu: "Education and Career Pathways", medi: "Access to Care", bhsa: "County Behavioral Health Plans", ecmcs: "ECM and Community Supports", conditions: "Community Conditions", detail: "Your County in Detail", profile: "Print County Profile", toolkit: "CHA and CHIP Toolkit", resources: "Resources" };
       return { id: t.id, label: t.label, navLabel: NAVL[t.id] || t.label, pick: go(t.id), current: on ? "page" : "false",
         style: tabBase + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b;" : "background: #ffffff; color: #12365b; border: 1px solid #73889e;") };
     });
@@ -1921,6 +1986,46 @@ A card with none of these shows the county's value alone.</li>
     var allSet = {};
     Object.keys(WORK).forEach(function (k) { var w = WORK[k]; if (w.current) w.counties.forEach(function (c) { allSet[c] = true; }); });
     var MIHA = __MIHA__;
+    var EDUD = __EDUDIST__;
+    // District cards on Education and Career Pathways: every school district in the county with its published value.
+    function eduCard(id) {
+      var c = (EDUD.cards || []).filter(function (x) { return x.id === id; })[0]; if (!c) return null;
+      var sel = (s.eduSel && s.eduSel[id]) || {}, dists = (EDUD.districts || {})[gCounty] || [];
+      var picks = c.dims.map(function (d) { return sel[d.id] || d.options[0][0]; });
+      var key = picks.length ? picks.join("|") : "all", ser = c.series[key];
+      if (!ser) return null;
+      var measure = sel.measure || "pct", unit = typeof c.unit === "object" ? c.unit[picks[c.dims.map(function (d) { return d.id; }).indexOf("measure")] || "pct"] : c.unit;
+      var has = function (v) { return typeof v === "number"; };
+      var li = -1;
+      for (var y = ser.years.length - 1; y >= 0 && li < 0; y--) { if (c.compare ? has(ser.state[y]) : (has(ser.state[y]) || dists.some(function (d) { return ser.d[d.code] && has(ser.d[d.code][y]); }))) li = y; }
+      if (li < 0) li = ser.years.length - 1;
+      var fmt = function (v) { if (!has(v)) return ""; if (unit === "years") return v + (v === 1 ? " year" : " years"); return fmtVal(v, unit); };
+      var vals = dists.map(function (d) { return ser.d[d.code] ? ser.d[d.code][li] : null; });
+      var mx = Math.max.apply(null, vals.filter(has).concat(c.compare && has(ser.state[li]) ? [ser.state[li]] : []).concat([0])) || 1;
+      var open = (s.eduOpen || {})[id], showAll = !!(s.eduAll || {})[id], LIM = 8;
+      var nPub = vals.filter(function (v) { return has(v) && !(c.zero_note && v === 0); }).length;
+      var setSel = function (dimId, opt) { return function () { var nx = Object.assign({}, s.eduSel || {}); nx[id] = Object.assign({}, sel); nx[id][dimId] = opt; self.setState({ eduSel: nx }); }; };
+      var CH = "min-height: 34px; padding: 4px 12px; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; ";
+      var dims = c.dims.map(function (d, di) { return { label: d.label, options: d.options.map(function (o) { var on = picks[di] === o[0];
+        return { label: o[1], pressed: on ? "true" : "false", pick: setSel(d.id, o[0]), style: CH + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b;" : "background: #ffffff; color: #12365b; border: 1px solid #b5c2cf;") }; }) }; });
+      var rows = dists.map(function (d, j) {
+        var v = vals[j], isOpen = open === d.code, zero = c.zero_note && v === 0;
+        var hist = ser.years.map(function (yy, k) { var hv = ser.d[d.code] ? ser.d[d.code][k] : null; return { year: yy, value: has(hv) ? fmt(hv) + (c.zero_note && hv === 0 ? " (as listed)" : "") : "Not published" }; });
+        return { name: d.name, value: has(v) ? fmt(v) + (zero ? " (as listed by " + c.src + ")" : "") : "Not published by " + c.src, valueStyle: "font-weight: 600; white-space: nowrap; " + (has(v) ? "color: #12365b;" : "color: #5f6d7a; font-style: italic; font-weight: 400;"),
+          hasBar: has(v) && v > 0, barStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #02784d; width: " + (has(v) ? (v / mx * 100).toFixed(1) : 0) + "%",
+          open: isOpen, expanded: isOpen ? "true" : "false", hist: hist, toggle: function () { var nx = Object.assign({}, s.eduOpen || {}); nx[id] = isOpen ? null : d.code; self.setState({ eduOpen: nx }); } };
+      });
+      var shown = showAll ? rows : rows.slice(0, LIM);
+      var st = ser.state[li];
+      return { id: id, title: c.title, label: c.label, dims: dims, hasDims: dims.length > 0, rows: shown, hasRows: shown.length > 0, noRows: !dists.length,
+        period: ser.years[li], srcName: c.src === "C2C" ? "California Cradle-to-Career Data System (C2C)" : "California Department of Education (CDE), California School Dashboard",
+        meta: (c.src === "C2C" ? "C2C Student Pathways" : "California School Dashboard") + ", " + ser.years[li] + " · " + nPub + " of " + dists.length + " districts published",
+        hasState: has(st), stateLabel: c.compare ? "California (all districts)" : "California total", stateValue: has(st) ? fmt(st) : "",
+        stateBar: c.compare && has(st), stateBarStyle: "height: 100%; border-radius: 0 4px 4px 0; background: #1f6f95; width: " + (has(st) ? (st / mx * 100).toFixed(1) : 0) + "%",
+        hasMore: rows.length > LIM, moreLabel: showAll ? "Show fewer districts" : "Show all " + rows.length + " districts", moreExpanded: showAll ? "true" : "false",
+        toggleAll: function () { var nx = Object.assign({}, s.eduAll || {}); nx[id] = !showAll; self.setState({ eduAll: nx }); },
+        note: c.note, src: c.url, page: c.src === "C2C" ? EDUD.c2c_page : (c.page || c.url), docs: c.src === "C2C" ? EDUD.c2c_docs : "", hasDocs: c.src === "C2C" };
+    }
     var dsMap = {}, dsOrder = [];
     TOPIC_ORDER.forEach(function (tid) {
       TOPICS[tid].indicators.forEach(function (k) {
@@ -1930,6 +2035,10 @@ A card with none of these shows the county's value alone.</li>
       });
     });
     if (MIHA && MIHA.topics && MIHA.topics.length) { dsMap["MIHA"] = { dataset: "Maternal and Infant Health Assessment (MIHA) Data Snapshots", publisher: "California Department of Public Health (CDPH)", cadence: "Three-year aggregated estimates", topics: [TOPICS.early.title] }; dsOrder.push("MIHA"); }
+    if (EDUD && EDUD.cards && EDUD.cards.length) {
+      dsMap["C2C"] = { dataset: "Student Pathways Dataset", publisher: "California Cradle-to-Career Data System (C2C)", cadence: "Annual release; files cover 2018-19 onward", topics: [TOPICS.edu.title] }; dsOrder.push("C2C");
+      dsMap["CCI"] = { dataset: "California School Dashboard College/Career Indicator Data Files", publisher: "California Department of Education (CDE)", cadence: "Annual", topics: [TOPICS.edu.title] }; dsOrder.push("CCI");
+    }
     var dataSources = dsOrder.map(function (d) { var x = dsMap[d]; return { dataset: x.dataset, publisher: x.publisher, cadence: x.cadence, topics: x.topics.join("; ") }; });
     var tiles = [
       { value: String(dataSources.length), label: "Public datasets, refreshed on each publisher's schedule" },
@@ -1949,7 +2058,7 @@ A card with none of these shows the county's value alone.</li>
     var topicCards = topicCardsAll.filter(function (c) { return c.id !== "medi" && c.id !== "bhsa"; });
     var careCards = ["bhsa", "medi"].map(function (id) { return topicCardsAll.filter(function (c) { return c.id === id; })[0]; }).concat([{ id: "ecmcs", title: "ECM and Community Supports", count: "Plan offerings, provider contracts, and members served", philHere: hasCounty && WORK.cpi.counties.indexOf(gCounty) >= 0, pick: go("ecmcs") }]);
 
-    var SHORT_T = { cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", medi: "Access to Care", bhsa: "County Behavioral Health Plans" };
+    var SHORT_T = { cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", edu: "Education and Career Pathways", medi: "Access to Care", bhsa: "County Behavioral Health Plans" };
     var matrixCols = TOPIC_ORDER.filter(function (tid) { return tid !== "bhsa"; }).map(function (tid) { return { label: SHORT_T[tid], pick: go(tid) }; });
     function bridgeRow(k, isChild) {
       var w = WORK[k];
@@ -2175,6 +2284,15 @@ A card with none of these shows the county's value alone.</li>
     var STRATA = __STRATA__;
     var REFRESH_LINE = "__REFRESH_LINE__";
     var STAGES = {
+      edu: [
+        { title: "Early Learning", desc: "Preschool and transitional kindergarten.", keys: ["acsPre", "cdeTK", "acsYoung"] },
+        { title: "K-12 School", desc: "Attendance, discipline, and English learner progress.", keys: ["cdeTest", "cdeAbs", "cdeSusp", "cdeRfep", "cdeHomeless", "chrLunch"] },
+        { title: "College and Career Readiness", desc: "Graduation and preparation for college and careers.", keys: ["cdeGrad", "cdeReady"], dist: ["cci"] },
+        { title: "College Enrollment", desc: "Whether and where high school graduates enroll in college.", keys: ["cdeCollege", "cdeCollegeWhere"], dist: ["c2c_enroll"] },
+        { title: "College Completion", desc: "Degrees and certificates and the time they take.", keys: [], dist: ["c2c_award", "c2c_time"] },
+        { title: "Work and Earnings", desc: "Earnings during and after college, and education across the adult workforce.", keys: ["acsAttain", "acsEarnEd", "chrJobs"], dist: ["c2c_work", "c2c_wage"] },
+        { title: "Teachers", desc: "Teaching assignments filled by teachers prepared for them.", keys: ["cdeTeach"] }
+      ],
       cardio: [
         { title: "Conditions That Shape Chronic Disease", desc: "Income, jobs, food, places to be active, transportation, and air quality where people live.", keys: ["placesSocial", "acsPov", "chrJobs", "chrFood", "chrActive", "chrAir", "hpiCardio"] },
         { title: "Risk Factors", desc: "Health conditions and behaviors that raise the risk of heart disease, stroke, and other chronic diseases.", keys: ["places", "placesRisk", "placesActivity"] },
@@ -2466,12 +2584,12 @@ A card with none of these shows the county's value alone.</li>
             tr: trText ? "The county requested a funding transfer between components for FY 2026-27. The allocation card below shows the final adjusted shares (base shares are 35, 35, and 30 percent)." : "No funding transfer between components requested for FY 2026-27.",
             src: BHSA_INFO.source_url || "" }; })(),
         onPage: T.indicators.filter(function (k) { return IND[k] && INDD[k]; }).map(function (k) { return { name: IND[k].name, jump: scrollToId("card-" + k) }; }),
-        hasStages: !!STAGES[tab], noStages: !STAGES[tab], lifeCourse: !!STAGES[tab] && tab !== "cardio", diseasePath: tab === "cardio", hasRealms: !!REALM_OF[tab],
-        stages: STAGES[tab] ? (function () { var used = {}; var out = STAGES[tab].map(function (st, n) { var items = st.keys.filter(function (k) { return T.indicators.indexOf(k) >= 0; }).map(function (k) { used[k] = true; return cardFor(k); }).filter(function (c) { return !c.allOut; });
-            return { num: String(n + 1), title: st.title, desc: st.desc, items: items, hasItems: items.length > 0 }; });
-          var rest = T.indicators.filter(function (k) { return !used[k]; }).map(cardFor).filter(function (c) { return !c.allOut; });
+        hasStages: !!STAGES[tab], noStages: !STAGES[tab], lifeCourse: !!STAGES[tab] && tab !== "cardio" && tab !== "edu", diseasePath: tab === "cardio", eduPath: tab === "edu", isEdu: tab === "edu", hasRealms: !!REALM_OF[tab],
+        stages: STAGES[tab] ? (function () { var used = {}; var out = STAGES[tab].map(function (st, n) { var items = st.keys.filter(function (k) { return T.indicators.indexOf(k) >= 0 && INDD[k] && IND[k]; }).map(function (k) { used[k] = true; return cardFor(k); }).filter(function (c) { return !c.allOut; });
+            var dist = (st.dist || []).filter(function (id) { return EDUD.cards.some(function (c) { return c.id === id; }); }); return { num: String(n + 1), title: st.title, desc: st.desc, items: items, dist: dist, hasItems: items.length > 0 || dist.length > 0 }; });
+          var rest = T.indicators.filter(function (k) { return !used[k] && INDD[k] && IND[k]; }).map(cardFor).filter(function (c) { return !c.allOut; });
           if (rest.length) out.push({ num: String(out.length + 1), title: "More measures", desc: "", items: rest, hasItems: true });
-          out = out.filter(function (x) { return x.hasItems; }); out.forEach(function (x, n) { x.notLast = n < out.length - 1; x.countText = x.items.length + (x.items.length === 1 ? " measure" : " measures"); }); return out; })() : [],
+          out = out.filter(function (x) { return x.hasItems; }); out.forEach(function (x, n) { x.notLast = n < out.length - 1; var nI = x.items.length + (x.dist || []).length; x.countText = nI + (nI === 1 ? " measure" : " measures"); }); return out; })() : [],
       };
     }
 
@@ -2553,7 +2671,7 @@ A card with none of these shows the county's value alone.</li>
       };
     }
     if (topic) {
-      var SC = [["#e6f5ec", "#02623f", "#039862"], ["#e2f2f1", "#0b5a55", "#14857d"], ["#e3eef8", "#1f4f7a", "#30718d"], ["#eef0f3", "#3d556e", "#73889e"], ["#f3e9d7", "#6b4e1e", "#a07a3a"], ["#f6e6ea", "#7a2337", "#a3485e"]];
+      var SC = [["#e6f5ec", "#02623f", "#039862"], ["#e2f2f1", "#0b5a55", "#14857d"], ["#e3eef8", "#1f4f7a", "#30718d"], ["#eef0f3", "#3d556e", "#73889e"], ["#f3e9d7", "#6b4e1e", "#a07a3a"], ["#f6e6ea", "#7a2337", "#a3485e"], ["#ece7f5", "#46327a", "#6a55a3"]];
       var stSel = (s.stageSel && s.stageSel[tab]) || "all";
       if (stSel !== "all" && !(topic.stages || []).some(function (st) { return st.num === stSel; })) stSel = "all";
       topic.flow = [];
@@ -2561,6 +2679,9 @@ A card with none of these shows the county's value alone.</li>
         var c = SC[(+st.num - 1) % SC.length];
         if (stSel !== "all" && stSel !== st.num) return;
         st.items.forEach(function (card) { topic.flow.push(Object.assign({}, card, { isCard: true, stageNum: st.num, stageTitle: st.title,
+          stageBand: "margin: 0 -24px 4px; padding: 9px 24px; background: " + c[0] + "; border-bottom: 1px solid " + c[2] + "33; color: " + c[1] + "; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 8px;",
+          stageDot: "width: 20px; height: 20px; border-radius: 50%; background: " + c[2] + "; color: #ffffff; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;" })); });
+        (st.dist || []).forEach(function (id) { var dc = eduCard(id); if (dc) topic.flow.push(Object.assign(dc, { isDist: true, stageNum: st.num, stageTitle: st.title,
           stageBand: "margin: 0 -24px 4px; padding: 9px 24px; background: " + c[0] + "; border-bottom: 1px solid " + c[2] + "33; color: " + c[1] + "; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 8px;",
           stageDot: "width: 20px; height: 20px; border-radius: 50%; background: " + c[2] + "; color: #ffffff; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;" })); });
         // MIHA covers pregnancy and the months after birth, so its cards sit with the Prenatal and Birth stage.
