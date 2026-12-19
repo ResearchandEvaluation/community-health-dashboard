@@ -1,0 +1,125 @@
+{
+ "key": "cdeRfep",
+ "measures": [
+  {
+   "id": "rfep_rate",
+   "label": "English learners reclassified as fluent English proficient during the year",
+   "unit": "percent",
+   "period": "2025-26 school year",
+   "values": {
+    "Butte": 12.6,
+    "Colusa": 9.8,
+    "Del Norte": 12.9,
+    "Glenn": 5.2,
+    "Humboldt": 8.0,
+    "Lake": 5.6,
+    "Mendocino": 9.5,
+    "Shasta": 13.0,
+    "Tehama": 11.4,
+    "Trinity": 11.8,
+    "Siskiyou": 8.9,
+    "Sierra": 6.2,
+    "Los Angeles": 16.4,
+    "San Bernardino": 11.9,
+    "Sonoma": 10.4,
+    "Marin": 10.0,
+    "Sutter": 13.3,
+    "Napa": 9.9,
+    "Alameda": 12.0
+   },
+   "california": 13.2,
+   "california_source": "published",
+   "higher_is_worse": false,
+   "note": "Annual reclassification rate published by CDE: students reclassified as fluent English proficient divided by English learners enrolled. CDE publishes the rate as a proportion; it is shown here as a percent. CDE did not produce annual reclassification rates from 2020 to 2024.",
+   "source_url": "https://www3.cde.ca.gov/demo-downloads/rfep/rfep2526.xlsx",
+   "trend": {
+    "periods": [
+     "2024-25",
+     "2025-26"
+    ],
+    "values": {
+     "Butte": [
+      13.1,
+      12.6
+     ],
+     "Colusa": [
+      16.3,
+      9.8
+     ],
+     "Del Norte": [
+      10.9,
+      12.9
+     ],
+     "Glenn": [
+      12.8,
+      5.2
+     ],
+     "Humboldt": [
+      13.6,
+      8.0
+     ],
+     "Lake": [
+      4.9,
+      5.6
+     ],
+     "Mendocino": [
+      13.6,
+      9.5
+     ],
+     "Shasta": [
+      10.7,
+      13.0
+     ],
+     "Tehama": [
+      11.7,
+      11.4
+     ],
+     "Trinity": [
+      8.1,
+      11.8
+     ],
+     "Siskiyou": [
+      7.3,
+      8.9
+     ],
+     "Sierra": [
+      26.1,
+      6.2
+     ],
+     "Los Angeles": [
+      17.8,
+      16.4
+     ],
+     "San Bernardino": [
+      12.4,
+      11.9
+     ],
+     "Sonoma": [
+      14.8,
+      10.4
+     ],
+     "Marin": [
+      9.3,
+      10.0
+     ],
+     "Sutter": [
+      14.7,
+      13.3
+     ],
+     "Napa": [
+      12.9,
+      9.9
+     ],
+     "Alameda": [
+      10.3,
+      12.0
+     ]
+    },
+    "california": [
+     13.8,
+     13.2
+    ]
+   }
+  }
+ ]
+}
