@@ -1,0 +1,188 @@
+{
+ "key": "cdeTeach",
+ "measures": [
+  {
+   "id": "tamo_clear",
+   "label": "Teaching assignments filled by a teacher fully prepared for the assignment (clear)",
+   "unit": "percent",
+   "period": "2024-25 school year",
+   "values": {
+    "Butte": 83.4,
+    "Colusa": 74.5,
+    "Del Norte": 65.9,
+    "Glenn": 72.5,
+    "Humboldt": 81.5,
+    "Lake": 67.2,
+    "Mendocino": 67.3,
+    "Shasta": 77.8,
+    "Tehama": 79.8,
+    "Trinity": 71.5,
+    "Siskiyou": 72.8,
+    "Sierra": 57.0,
+    "Los Angeles": 84.5,
+    "San Bernardino": 82.7,
+    "Sonoma": 82.3,
+    "Marin": 88.5,
+    "Sutter": 74.1,
+    "Napa": 85.4,
+    "Alameda": 77.3
+   },
+   "california": 83.4,
+   "california_source": "published",
+   "higher_is_worse": false,
+   "note": "Teaching Assignment Monitoring Outcomes published by CDE: the share of full-time equivalent classroom teaching assignments, all subjects, with a clear outcome, meaning the teacher holds the credential or authorization the assignment requires. Other outcomes are out-of-field, intern, ineffective, incomplete, and unknown.",
+   "source_url": "https://www3.cde.ca.gov/demo-downloads/tamo/tamo2425.txt",
+   "trend": {
+    "periods": [
+     "2020-21",
+     "2021-22",
+     "2022-23",
+     "2023-24",
+     "2024-25"
+    ],
+    "values": {
+     "Butte": [
+      83.3,
+      85.2,
+      82.9,
+      83.0,
+      83.4
+     ],
+     "Colusa": [
+      82.2,
+      83.9,
+      78.7,
+      76.8,
+      74.5
+     ],
+     "Del Norte": [
+      69.9,
+      69.0,
+      70.3,
+      66.1,
+      65.9
+     ],
+     "Glenn": [
+      81.6,
+      78.8,
+      78.4,
+      75.8,
+      72.5
+     ],
+     "Humboldt": [
+      79.5,
+      80.6,
+      79.7,
+      79.0,
+      81.5
+     ],
+     "Lake": [
+      69.0,
+      64.9,
+      64.5,
+      67.5,
+      67.2
+     ],
+     "Mendocino": [
+      66.3,
+      69.6,
+      68.6,
+      65.8,
+      67.3
+     ],
+     "Shasta": [
+      79.7,
+      79.7,
+      77.6,
+      77.0,
+      77.8
+     ],
+     "Tehama": [
+      83.9,
+      84.5,
+      82.8,
+      78.9,
+      79.8
+     ],
+     "Trinity": [
+      78.9,
+      76.3,
+      73.3,
+      70.7,
+      71.5
+     ],
+     "Siskiyou": [
+      72.3,
+      74.7,
+      73.7,
+      70.0,
+      72.8
+     ],
+     "Sierra": [
+      64.1,
+      66.5,
+      66.1,
+      67.6,
+      57.0
+     ],
+     "Los Angeles": [
+      83.5,
+      85.1,
+      84.1,
+      83.4,
+      84.5
+     ],
+     "San Bernardino": [
+      82.9,
+      83.5,
+      83.4,
+      82.1,
+      82.7
+     ],
+     "Sonoma": [
+      83.9,
+      83.7,
+      82.8,
+      81.7,
+      82.3
+     ],
+     "Marin": [
+      85.8,
+      88.1,
+      87.5,
+      86.4,
+      88.5
+     ],
+     "Sutter": [
+      76.4,
+      77.4,
+      75.5,
+      73.6,
+      74.1
+     ],
+     "Napa": [
+      89.0,
+      89.2,
+      88.2,
+      86.0,
+      85.4
+     ],
+     "Alameda": [
+      77.5,
+      79.5,
+      78.1,
+      76.4,
+      77.3
+     ]
+    },
+    "california": [
+     83.1,
+     84.0,
+     83.2,
+     82.5,
+     83.4
+    ]
+   }
+  }
+ ]
+}
