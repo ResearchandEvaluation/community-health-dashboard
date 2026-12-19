@@ -7,11 +7,21 @@ import os, json, glob, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
 OUT = os.path.join(ROOT, "data", "out")
 COUNTIES = ["Butte","Colusa","Del Norte","Glenn","Humboldt","Lake","Mendocino","Shasta","Tehama","Trinity","Siskiyou","Sierra","Los Angeles","San Bernardino","Sonoma","Marin","Sutter","Napa","Alameda"]
-EXPECTED = ["hdmort","strokemort","places","placesRisk","placesBPmed","placesSocial","placesMH","placesAlc","placesSupport","placesHousing","placesAccess","od","pqiCardiac","pqiAll","pqiKids","hpsaPC","hpsaMH","acsPov","acsChild","acsYoung","medical","medicalKids","suicide","births","smhs05","smhsYouth","bhHousing","hdis","cdeAbs","cdeHomeless","ecm","ecm_tab","chdmort","diabmort","infmort","lbw","prenatal","firearm","homicide","mvc","bhPerf","bhPlan","bhPen","wic","asthmaED","acsHousing","acsVehicle","acsBroadband","acsDisability","acsLanguage","mcp_plans","strata","cdeGrad","jailRate","chrProviders","acsUnins6","opioidED","placesActivity","placesScreen","chrFood","chrActive","chrLunch","chrPrevent","chrDentists","chrJobs","chrAir","chrReading","chrChildMort","bhPlanInfo","hpiCardio","hpiEarly","hpiYouth","hpiHousing","placesHeart","placesChronic","placesChol","pqiChronic","clrdmort","cancermort","livermort","alzmort"]
+EXPECTED = ["hdmort","strokemort","places","placesRisk","placesBPmed","placesSocial","placesMH","placesAlc","placesSupport","placesHousing","placesAccess","od","pqiCardiac","pqiAll","pqiKids","hpsaPC","hpsaMH","acsPov","acsChild","acsYoung","medical","medicalKids","suicide","births","smhs05","smhsYouth","bhHousing","hdis","cdeAbs","cdeHomeless","ecm","ecm_tab","chdmort","diabmort","infmort","lbw","prenatal","firearm","homicide","mvc","bhPerf","bhPlan","bhPen","wic","asthmaED","acsHousing","acsVehicle","acsBroadband","acsDisability","acsLanguage","mcp_plans","strata","cdeGrad","jailRate","chrProviders","acsUnins6","opioidED","placesActivity","placesScreen","chrFood","chrActive","chrLunch","chrPrevent","chrDentists","chrJobs","chrAir","chrReading","chrChildMort","bhPlanInfo","hpiCardio","hpiEarly","hpiYouth","hpiHousing","placesHeart","placesChronic","placesChol","pqiChronic","clrdmort","cancermort","livermort","alzmort","cdeReady","cdeCollege","cdeCollegeWhere","cdeSusp","cdeRfep","cdeTK","cdeTeach","cdeTest"]
 problems = []
 if not os.path.exists(os.path.join(OUT, "hpi_page.json")): problems.append("hpi_page: file missing")
 # MIHA (Maternal and Infant Health Assessment): every dashboard county maps to a published county or regional estimate,
 # the California column is present, and the survey period never goes backwards.
+# Education district file (C2C Student Pathways and the College/Career Indicator): every card present, every county mapped.
+_ef = os.path.join(OUT, "edudist.json")
+if not os.path.exists(_ef): problems.append("edudist: file missing")
+else:
+    _e = json.load(open(_ef))
+    _ids = {c["id"] for c in _e.get("cards", [])}
+    for _id in ("cci", "c2c_enroll", "c2c_award", "c2c_time", "c2c_work", "c2c_wage"):
+        if _id not in _ids: problems.append(f"edudist: card {_id} missing")
+    for _c in COUNTIES:
+        if not _e.get("districts", {}).get(_c): problems.append(f"edudist: no districts for {_c}")
 _mf = os.path.join(OUT, "miha.json")
 if not os.path.exists(_mf): problems.append("miha: file missing")
 else:
