@@ -4,7 +4,7 @@ Writes data/out/bhHousing.json.
 Source: data.chhs.ca.gov dataset 'bh-county-profile', resource
 "Behavioral Health Public County Profile - Homeless/Housing" (39b4a109-39e0-4a39-9940-6ae0d3349444).
 Measures: DIMENSION 'Reduce Homelessness', the two published rates per 10,000 Medi-Cal members.
-Sutter County is reported by DHCS only as the combined 'Sutter-Yuba' behavioral health county.
+Sutter and Yuba counties are reported by DHCS only as the combined 'Sutter-Yuba' behavioral health county.
 """
 import json
 import os
@@ -14,8 +14,8 @@ API = "https://data.chhs.ca.gov/api/3/action/datastore_search"
 RES = "39b4a109-39e0-4a39-9940-6ae0d3349444"
 SRC = "https://data.chhs.ca.gov/dataset/bh-county-profile/resource/39b4a109-39e0-4a39-9940-6ae0d3349444"
 COUNTIES = ["Butte", "Colusa", "Del Norte", "Glenn", "Humboldt", "Lake", "Mendocino", "Shasta", "Tehama",
-            "Trinity", "Siskiyou", "Sierra", "Los Angeles", "San Bernardino", "Sonoma", "Marin", "Sutter", "Napa", "Alameda"]
-ALIAS = {"Sutter": "Sutter-Yuba"}
+            "Trinity", "Siskiyou", "Sierra", "Lassen", "Modoc", "Plumas", "Nevada", "Los Angeles", "San Bernardino", "Sonoma", "Marin", "Sutter", "Napa", "Yolo", "Solano", "Placer", "Yuba", "Alameda"]
+ALIAS = {"Sutter": "Sutter-Yuba", "Yuba": "Sutter-Yuba"}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 
 MEASURES = [
@@ -60,8 +60,8 @@ def main():
             "california_source": "published",
             "higher_is_worse": True,
             "note": ("DHCS Behavioral Health Transformation 'Reduce Homelessness' measure, published in the "
-                     "Behavioral Health Public County Profile as '" + dtl + "'. Sutter County value is the "
-                     "combined Sutter-Yuba behavioral health county value (DHCS does not publish Sutter alone). "
+                     "Behavioral Health Public County Profile as '" + dtl + "'. Sutter and Yuba counties show the "
+                     "combined Sutter-Yuba behavioral health county value (DHCS does not publish either county alone). "
                      "California value is the DHCS 'State' row."),
             "source_url": SRC,
         })
