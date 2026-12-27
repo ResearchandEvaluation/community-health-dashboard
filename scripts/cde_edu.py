@@ -225,13 +225,17 @@ CAASPP = "https://caaspp-elpac.ets.org/caaspp/"
 
 def caaspp():
     import re, zipfile, datetime
-    years, data = [], {}
+    years, data, down = [], {}, 0
     for y in range(datetime.date.today().year + 1, 2014, -1):
         if y == 2020:
             continue  # no statewide testing in 2019-20
+        if down >= 2:
+            break  # the site is down; stop asking
         try:
             html = cde.get(CAASPP + f"ResearchFileListSB?ps=true&lstTestYear={y}&lstTestType=B&lstCounty=00&lstDistrict=00000&lstFocus=a").text
+            down = 0
         except Exception:
+            down += 1
             continue
         links = re.findall(r'href="([^"]*sb_ca%d_1_csv_v\d+\.zip)"' % y, html)
         if not links:
