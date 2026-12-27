@@ -30,9 +30,10 @@ COC = {
     "Humboldt": "CA-522", "Lake": "CA-529", "Mendocino": "CA-509", "Tehama": "CA-527",
     "Los Angeles": "Los Angeles County", "San Bernardino": "CA-609", "Sonoma": "CA-504",
     "Marin": "CA-507", "Sutter": "CA-524", "Napa": "CA-517", "Alameda": "CA-502",
+    "Lassen": "CA-516", "Modoc": "CA-516", "Plumas": "CA-516", "Nevada": "CA-531", "Placer": "CA-515", "Solano": "CA-518", "Yolo": "CA-521", "Yuba": "CA-524",
 }
 ORDER = ["Butte", "Colusa", "Del Norte", "Glenn", "Humboldt", "Lake", "Mendocino", "Shasta", "Tehama",
-         "Trinity", "Siskiyou", "Sierra", "Los Angeles", "San Bernardino", "Sonoma", "Marin", "Sutter", "Napa", "Alameda"]
+         "Trinity", "Siskiyou", "Sierra", "Lassen", "Modoc", "Plumas", "Nevada", "Los Angeles", "San Bernardino", "Sonoma", "Marin", "Sutter", "Napa", "Yolo", "Solano", "Placer", "Yuba", "Alameda"]
 
 COC_NOTE = ("Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), "
             "so counties that share a CoC show the same number. County to CoC: {maps}. Los Angeles uses the "
