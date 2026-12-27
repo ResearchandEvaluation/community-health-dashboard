@@ -14,6 +14,7 @@ COUNTIES = {
     "Lake": "033", "Mendocino": "045", "Shasta": "089", "Tehama": "103", "Trinity": "105", "Sierra": "091",
     "Siskiyou": "093", "Los Angeles": "037", "San Bernardino": "071", "Sonoma": "097",
     "Marin": "041", "Sutter": "101", "Napa": "055", "Alameda": "001",
+    "Lassen": "035", "Modoc": "049", "Nevada": "057", "Placer": "061", "Plumas": "063", "Solano": "095", "Yolo": "113", "Yuba": "115",
 }
 KEY = os.environ.get("CENSUS_API_KEY", "")
 
