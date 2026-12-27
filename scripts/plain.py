@@ -5,6 +5,7 @@ ACS="U.S. Census Bureau American Community Survey estimate for 2020 to 2024. Est
 SM="DHCS count for fiscal year 2022-23. DHCS publishes counts for this measure and does not publish rates. DHCS withholds small counts to protect privacy."
 HP="The Health Resources and Services Administration (HRSA) designates places and populations with too few providers, and scores each designation from 0 to 25. A higher score means a greater shortage. A county can hold several designations: a geographic area, a population group such as low-income residents, or a clinic that serves underserved patients. The value shown is the score of the county's highest-scoring designation. A value of 0 means the county has no designation."
 MC="U.S. Census Bureau American Community Survey estimate for 2020 to 2024. Includes Medi-Cal and other public health coverage based on income (means-tested coverage)."
+CHU="County Health Rankings & Roadmaps March 2026 update. California is the statewide value published in the same file."
 CHR="County Health Rankings & Roadmaps 2025 release. California is the statewide value published in the same file."
 PL="CDC PLACES estimate, modeled from a national survey and adjusted for age. California is the state's own value from the direct BRFSS survey, so small differences should not be read as real differences."
 PQC=PQI+" The chronic conditions rate combines hospital stays for diabetes, chronic obstructive pulmonary disease (COPD), asthma, high blood pressure, and heart failure. The diabetes rate combines stays for short-term and long-term diabetes complications, uncontrolled diabetes, and lower-limb amputation. HCAI withholds rates for counties with small numbers. Rates based on fewer than 11 hospital stays are statistically unstable; this applies to the Sierra County diabetes rate, which is based on 1 hospital stay."
@@ -44,15 +45,15 @@ P={
 "jailRate":[("People in jail per 100,000 residents ages 15 to 64","Vera Institute of Justice rate, from Bureau of Justice Statistics and state and local jail data. Average daily jail population.")],
 "placesActivity":[("Adults with no leisure-time physical activity",PL)],
 "placesScreen":[("Adults ages 45 to 75 screened for colorectal cancer",PL+" Data year 2022."),("Adults who visited a dentist in the past year",PL+" Data year 2022.")],
-"chrFood":[("Food environment index, 0 (worst) to 10 (best)",CHR+" Combines limited access to healthy foods and food insecurity."),("People who are low income and live far from a grocery store",CHR)],
+"chrFood":[("Food environment index, 0 (worst) to 10 (best)",CHU+" Combines limited access to healthy foods and food insecurity. Data years: 2019 and 2023."),("People who are low income and live far from a grocery store",CHR)],
 "chrActive":[("People who live close to a park or recreational facility",CHR)],
-"chrLunch":[("Public school students eligible for free or reduced-price lunch",CHR)],
-"chrPrevent":[("Medicare enrollees 65 and older who received a flu vaccination",CHR+" Fee-for-service Medicare enrollees only."),("Women ages 65 to 74 on Medicare who received a mammogram",CHR+" Fee-for-service Medicare enrollees only.")],
+"chrLunch":[("Public school students eligible for free or reduced-price lunch",CHU+" Data year: 2023-24 school year.")],
+"chrPrevent":[("Medicare enrollees 65 and older who received a flu vaccination",CHU+" Data year: 2023. Fee-for-service Medicare enrollees only."),("Women ages 65 to 74 on Medicare who received a mammogram",CHU+" Data year: 2023. Fee-for-service Medicare enrollees only.")],
 "chrDentists":[("Residents per dentist",CHR)],
-"chrJobs":[("Unemployment rate, people ages 16 and older",CHR+" From the Bureau of Labor Statistics annual average.")],
+"chrJobs":[("Unemployment rate, people ages 16 and older",CHU+" From the Bureau of Labor Statistics annual average for 2024.")],
 "chrAir":[("Average daily fine particulate matter (PM2.5), micrograms per cubic meter",CHR+" From the CDC Environmental Public Health Tracking Network.")],
 "chrReading":[("Average reading grade level, students in grades 3 to 8",CHR+" From the Stanford Education Data Archive. A value of 3.0 means third graders read at grade level on average.")],
-"chrChildMort":[("Deaths among children under 18 per 100,000 children",CHR+" Four years of deaths pooled; small counties may be unreliable.")],
+"chrChildMort":[("Deaths among children under 18 per 100,000 children",CHU+" Four years of deaths pooled, 2020 to 2023; small counties may be unreliable.")],
 "chrProviders":[("Residents per mental health provider","County Health Rankings & Roadmaps ratio. Mental health providers include psychiatrists, psychologists, licensed clinical social workers, counselors, marriage and family therapists, and advanced practice nurses specializing in mental health care."),("Residents per primary care physician","County Health Rankings & Roadmaps ratio. Primary care physicians practice general practice, family medicine, internal medicine, or pediatrics.")],
 "acsUnins6":[("Children under 6 without health insurance","Census ACS 5-year estimate, published with a margin of error.")],
 "cdeAbs":[("Students in grades K to 12 who were chronically absent","CDE rate. A student is chronically absent after missing 10 percent or more of school days. CDE published no data for 2019-20 because of COVID-19.")],

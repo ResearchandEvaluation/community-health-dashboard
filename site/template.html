@@ -76,6 +76,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 <input id="phil-find" type="search" name="q" value="{{find.q}}" autocomplete="off" placeholder="Try: stroke, youth mental health, housing, foster care, BHSA" aria-label="Find data on this dashboard" style="flex: 1 1 320px; min-width: 0; min-height: 42px; padding: 8px 14px; border: 1px solid #73889e; border-radius: 999px; font-family: inherit; font-size: 15px; color: #12365b; background: #ffffff">
 <button type="submit" style="min-height: 42px; padding: 8px 18px; border-radius: 999px; border: none; background: #12365b; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Search</button>
 <button id="phil-find-clear" type="button" onClick="{{find.clear}}" style="display: none; min-height: 42px; padding: 8px 14px; border-radius: 999px; border: 1px solid #c9d3dd; background: #ffffff; color: #12365b; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Clear</button>
+<button type="button" onClick="{{find.all}}" style="min-height: 42px; padding: 8px 4px; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: underline">See all data</button>
 </form>
 </div>
 </sc-if>
@@ -214,6 +215,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 <li><span style="font-weight: 600">Open a health topic</span> for indicators, trends, and PHIL's projects.</li>
 <li><span style="font-weight: 600">Open Care and Coverage</span> for county Behavioral Health Services Act (BHSA) plans, access to care, Medi-Cal, ECM, and Community Supports.</li>
 <li><span style="font-weight: 600">See how PHIL works</span> in your community and how to connect.</li>
+<li><span style="font-weight: 600">Open All Data</span> to search the measures from every topic page in one list.</li>
 <li><span style="font-weight: 600">Open Resources</span> for state dashboards, PHIL toolkits, and data sources.</li>
 <li><span style="font-weight: 600">Planning a community health assessment or Behavioral Health Services Act (BHSA) Integrated Plan?</span> <button type="button" onClick="{{ov.goPlan}}" style="padding: 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; text-decoration: underline">See how PHIL can help</button>.</li>
 </ol>
@@ -732,7 +734,7 @@ A card with none of these shows the county's value alone.</li>
 </div>
 </sc-if>
 <sc-if value="{{i.isMiha}}" hint-placeholder-val="{{false}}">
-<article style="border: 1px solid #dee3e8; border-radius: 8px; padding: 0 24px 24px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; overflow: hidden">
+<article id="{{i.anchor}}" style="border: 1px solid #dee3e8; border-radius: 8px; padding: 0 24px 24px; display: flex; flex-direction: column; gap: 12px; background: #ffffff; overflow: hidden">
 <div style="{{i.stageBand}}"><span style="{{i.stageDot}}">{{i.stageNum}}</span>{{i.stageTitle}}</div>
 <div style="display: flex; flex-direction: column; gap: 2px"><h4 style="margin: 0; font-size: 18px; line-height: 1.35; font-weight: 600; color: #12365b">{{i.title}}</h4><div style="font-size: 12px; font-weight: 600; color: #30718d">MIHA survey, {{miha.period}} · {{i.count}}</div></div>
 <div style="display: flex; flex-direction: column; gap: 18px; padding: 4px 0">
@@ -1365,6 +1367,9 @@ A card with none of these shows the county's value alone.</li>
 </section>
 </sc-if>
 
+<sc-if value="{{showAllData}}" hint-placeholder-val="{{false}}">
+<section aria-labelledby="alldata-h"><div id="phil-alldata" style="display: flex; flex-direction: column; gap: 24px"></div></section>
+</sc-if>
 
 <sc-if value="{{showConditions}}" hint-placeholder-val="{{false}}">
 <section aria-labelledby="hpi-h" style="display: flex; flex-direction: column; gap: 32px">
@@ -1727,6 +1732,9 @@ A card with none of these shows the county's value alone.</li>
       diabmort: { name: "Diabetes Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       clrdmort: { name: "Chronic Lower Respiratory Disease Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       cancermort: { name: "Cancer Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      cancertypes: { name: "Cancer Deaths by Type", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      sti: { name: "Sexually Transmitted Infections", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
+      hiv: { name: "People Living with HIV", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       livermort: { name: "Chronic Liver Disease and Cirrhosis Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       alzmort: { name: "Alzheimer's Disease Deaths", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
       infmort: { name: "Infant Mortality", dataset: "County Health Status Profiles", publisher: "California Department of Public Health (CDPH)", cadence: "Annual edition, 3-year averages", access: "API", geoType: "county", level: "Population health outcome", note: "" },
@@ -1877,7 +1885,7 @@ A card with none of these shows the county's value alone.</li>
           ["westsac", "A PHIL case study of the West Sacramento Accountable Community for Health, a California Accountable Communities for Health Initiative (CACHI) site, which engaged and convened residents to reduce high rates of heart disease."],
           ["cachi", "Supported California Accountable Communities for Health Initiative (CACHI) sites in building the cross-sector partnerships and structures needed to operate as Accountable Communities for Health."]
         ],
-        indicators: ["placesSocial","acsPov","chrJobs","chrFood","chrActive","chrAir","hpiCardio","places","placesRisk","placesActivity","placesHeart","placesChronic","placesBPmed","placesChol","hpsaPC","pqiCardiac","pqiChronic","hdmort","strokemort","diabmort","clrdmort","cancermort","livermort","alzmort"]
+        indicators: ["placesSocial","acsPov","chrJobs","chrFood","chrActive","chrAir","hpiCardio","places","placesRisk","placesActivity","placesHeart","placesChronic","placesBPmed","placesChol","hpsaPC","pqiCardiac","pqiChronic","hdmort","strokemort","diabmort","clrdmort","cancermort","cancertypes","livermort","alzmort"]
       },
       aces: {
         title: "ACEs and Trauma",
@@ -1950,7 +1958,7 @@ A card with none of these shows the county's value alone.</li>
           ["practice", "Supported ACEs Aware, the California Department of Health Care Services initiative that trains and pays Medi-Cal providers to screen for ACEs."],
           ["pathta", "Provided no-cost technical assistance to California-based organizations through the PATH Technical Assistance Marketplace."]
         ],
-        indicators: ["placesAccess","pqiAll","medical","ecm","hpsaPC","chrProviders","acsVehicle","acsLanguage","acsDisability","acsBroadband","acsPov","placesScreen","chrPrevent","chrDentists"]
+        indicators: ["placesAccess","pqiAll","medical","ecm","hpsaPC","chrProviders","acsVehicle","acsLanguage","acsDisability","acsBroadband","acsPov","placesScreen","chrPrevent","chrDentists","sti","hiv"]
       }
     };
     TOPICS.bhsa = {
@@ -1979,11 +1987,11 @@ A card with none of these shows the county's value alone.</li>
       return Object.keys(set).sort();
     }
 
-    var TAB_DEFS = [{ id: "overview", label: "Overview" }].concat(TOPIC_ORDER.map(function (tid) { return { id: tid, label: TOPICS[tid].title }; })).concat([{ id: "ecmcs", label: "ECM and Community Supports" }, { id: "conditions", label: "Community Conditions" }, { id: "detail", label: "Your County in Detail" }, { id: "profile", label: "Print County Profile" }, { id: "toolkit", label: "CHA and CHIP Planning Toolkit" }, { id: "resources", label: "Resources" }]);
+    var TAB_DEFS = [{ id: "overview", label: "Overview" }].concat(TOPIC_ORDER.map(function (tid) { return { id: tid, label: TOPICS[tid].title }; })).concat([{ id: "ecmcs", label: "ECM and Community Supports" }, { id: "conditions", label: "Community Conditions" }, { id: "detail", label: "Your County in Detail" }, { id: "profile", label: "Print County Profile" }, { id: "toolkit", label: "CHA and CHIP Planning Toolkit" }, { id: "alldata", label: "All Data" }, { id: "resources", label: "Resources" }]);
     var tabBase = "min-height: 44px; padding: 7px 12px; border-radius: 999px; font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; ";
     var tabs = TAB_DEFS.map(function (t) {
       var on = t.id === tab;
-      var NAVL = { overview: "Overview", cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", edu: "Education and Career Pathways", medi: "Access to Care", bhsa: "County Behavioral Health Plans", ecmcs: "ECM and Community Supports", conditions: "Community Conditions", detail: "Your County in Detail", profile: "Print County Profile", toolkit: "CHA and CHIP Toolkit", resources: "Resources" };
+      var NAVL = { overview: "Overview", cardio: "Cardiovascular Health and Chronic Conditions", aces: "ACEs and Trauma", early: "Maternal and Early Childhood Behavioral Health", youth: "Youth Behavioral Health", sub: "Substance Use and Homelessness", edu: "Education and Career Pathways", medi: "Access to Care", bhsa: "County Behavioral Health Plans", ecmcs: "ECM and Community Supports", conditions: "Community Conditions", detail: "Your County in Detail", profile: "Print County Profile", toolkit: "CHA and CHIP Toolkit", alldata: "All Data", resources: "Resources" };
       return { id: t.id, label: t.label, navLabel: NAVL[t.id] || t.label, pick: go(t.id), current: on ? "page" : "false",
         style: tabBase + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b;" : "background: #ffffff; color: #12365b; border: 1px solid #73889e;") };
     });
@@ -2128,7 +2136,7 @@ A card with none of these shows the county's value alone.</li>
     function yearsOf(p) {
       if (!p) return null;
       var s2 = String(p), ys = [];
-      if (/as of|published|release|designation/i.test(s2)) return null;
+      if (/as of|published|release|update|designation/i.test(s2)) return null;
       s2.replace(/(\d{4})(?:\s*[-\/]\s*(\d{2,4}))?/g, function (all, a, b2) {
         ys.push(+a);
         if (b2) ys.push(b2.length === 2 ? Math.floor(+a / 100) * 100 + (+b2) : +b2);
@@ -2304,7 +2312,7 @@ A card with none of these shows the county's value alone.</li>
         { title: "Living with Chronic Conditions", desc: "Adults who have been told by a health professional that they have a chronic condition.", keys: ["placesHeart", "placesChronic"] },
         { title: "Care and Prevention", desc: "Routine care, screening, and treatment that prevent and manage chronic conditions, and the supply of primary care.", keys: ["placesBPmed", "placesChol", "hpsaPC"] },
         { title: "Preventable Hospital Stays", desc: "Hospital stays that good outpatient care can often prevent.", keys: ["pqiCardiac", "pqiChronic"] },
-        { title: "Deaths", desc: "Deaths from heart disease, stroke, and other chronic conditions.", keys: ["hdmort", "strokemort", "diabmort", "clrdmort", "cancermort", "livermort", "alzmort"] }
+        { title: "Deaths", desc: "Deaths from heart disease, stroke, and other chronic conditions.", keys: ["hdmort", "strokemort", "diabmort", "clrdmort", "cancermort", "cancertypes", "livermort", "alzmort"] }
       ],
       aces: [
         { title: "Childhood", desc: "The economic conditions children grow up in.", keys: ["acsChild", "chrJobs"] },
@@ -2600,6 +2608,7 @@ A card with none of these shows the county's value alone.</li>
 
 
     var miha = null;
+    function mihaAnchor(t) { return "miha-" + t.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
     // MIHA section: one card per group, built like the measure cards above. Mental health is split into three
     // cards (screening, symptoms, need and receipt of care); every other card is one CDPH topic area.
     var MIHA_CARDS = [
@@ -2668,7 +2677,7 @@ A card with none of these shows the county's value alone.</li>
         about: MIHA.note, home: MIHA.home_url, instructions: MIHA.instructions_url, src: MIHA.page_url, srcFile: MIHA.source_url, methods: MIHA.methods_url,
         cards: cards.filter(function (x) { return x.ms.length; }).map(function (x) {
           var open = !!mOpen[x.C.title], more = x.ms.length > SHOW;
-          return { title: x.C.title, count: x.ms.length + (x.ms.length === 1 ? " measure" : " measures"),
+          return { title: x.C.title, anchor: mihaAnchor(x.C.title), count: x.ms.length + (x.ms.length === 1 ? " measure" : " measures"),
             rows: (open ? x.ms : x.ms.slice(0, SHOW)).map(mRow), hasMore: more,
             moreLabel: open ? "Show fewer" : "Show all " + x.ms.length + " measures", expanded: open ? "true" : "false",
             toggle: function () { var o = Object.assign({}, mOpen); o[x.C.title] = !open; self.setState({ mihaOpen: o }); } };
@@ -2923,7 +2932,7 @@ A card with none of these shows the county's value alone.</li>
       ["kids", "children", "child", "youth", "kid"], ["teen", "adolescent", "adolescents", "teens"], ["school", "students", "student", "absenteeism", "graduation", "reading", "lunch"],
       ["food", "nutrition", "hunger", "grocery", "lunch", "snap", "calfresh", "wic", "insecurity"], ["jail", "incarceration", "justice", "prison"],
       ["foster", "welfare"], ["dentist", "dental", "oral"], ["doctor", "physician", "provider", "shortage", "hpsa", "workforce"],
-      ["air", "pollution", "particulate", "pm2.5"], ["vaccine", "flu", "immunization", "vaccination", "influenza"], ["cancer", "screening", "mammography", "mammogram", "colorectal"],
+      ["air", "pollution", "particulate", "pm2.5"], ["vaccine", "flu", "immunization", "vaccination", "influenza"], ["cancer", "mammography", "mammogram", "colorectal"], ["screening", "screened", "mammogram"], ["sti", "stis", "std", "stds", "sexually transmitted", "chlamydia", "gonorrhea", "syphilis"], ["hiv", "aids"], ["voter", "voting", "vote", "turnout"], ["breastfeeding", "breastfed", "lactation"], ["postpartum", "perinatal"], ["college", "university", "postsecondary"],
       ["birth", "births", "prenatal", "infant", "maternal", "pregnancy", "pregnant", "birthweight", "newborn"], ["bhsa", "behavioral health services act", "integrated plan", "prudent reserve", "mhsa"],
       ["ecm", "enhanced care management", "calaim", "community supports"], ["unemployment", "jobs", "employment", "work"], ["broadband", "internet"],
       ["transportation", "vehicle", "car", "transit"], ["disability", "disabled"], ["language", "english"], ["exercise", "activity", "inactivity", "physical", "park"],
@@ -2933,6 +2942,110 @@ A card with none of these shows the county's value alone.</li>
     var STOP = { health: 1, data: 1, the: 1, of: 1, in: 1, for: 1, on: 1, and: 1, a: 1, an: 1, county: 1, counties: 1, rate: 1, rates: 1, about: 1, info: 1, information: 1, stats: 1, statistics: 1, numbers: 1, show: 1, me: 1, find: 1, what: 1, is: 1, there: 1, any: 1, do: 1, you: 1, have: 1, with: 1, to: 1 };
     function stem(w) { w = w.toLowerCase(); if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + "y"; if (w.length > 4 && /(es|ed)$/.test(w)) return w.slice(0, -2); if (w.length > 3 && /s$/.test(w) && !/ss$/.test(w)) return w.slice(0, -1); return w; }
     function alts(tok) { var out = [tok, stem(tok)]; SYN.forEach(function (g) { if (g.some(function (s) { return s === tok || s === stem(tok) || stem(s) === stem(tok); })) g.forEach(function (s) { out.push(s); }); }); return out.filter(function (v, i, a) { return v && a.indexOf(v) === i; }); }
+    // ---- One list of every measure on the dashboard, used by Find data and the All Data page
+    var TAB_TITLE = { conditions: "Community Conditions" }; TOPIC_ORDER.forEach(function (tid) { TAB_TITLE[tid] = TOPICS[tid].title; });
+    var EXTRA_ROWS = (function () {
+      var out = [], mg = hasCounty && MIHA.geo ? MIHA.geo[gCounty] : null, mk = mg ? (mg.type === "county" ? gCounty : mg.name) : "";
+      var HP = "Public Health Alliance of Southern California", sc = HPIP.ind.hpiscore;
+      if (sc) out.push({ group: "Community Conditions", tab: "conditions", open: "hpi:", name: "Healthy Places Index (HPI) score", label: "HPI score percentile among California counties", val: hasCounty ? (typeof sc.p[gCounty] === "number" ? sc.p[gCounty] + " of 100" : "Not published") : "", ca: "Not in this dataset", period: "HPI 3.0 (" + sc.year + ")", pub: HP, url: "https://www.healthyplacesindex.org/", kw: "healthy places index" });
+      HPIP.domains.forEach(function (d) { d.ind.forEach(function (v) { var x = HPIP.ind[v]; if (!x) return;
+        out.push({ group: "Community Conditions", tab: "conditions", open: "hpi:" + v, name: x.title + " (Healthy Places Index)", label: x.def.replace(/ This is a Well-Being in the Nation \(WIN\) indicator\./, ""),
+          val: hasCounty ? hpiVal(x.v[gCounty], x.unit) : "", ca: hpiVal(x.ca, x.unit), period: x.year, pub: HP + (x.src ? "; " + x.src : ""), url: x.url || "https://www.healthyplacesindex.org/", kw: d.label + " healthy places index" }); }); });
+      (MIHA.topics || []).forEach(function (T) { T.measures.forEach(function (m) {
+        var C = MIHA_CARDS.filter(function (c) { return c.labels && c.labels.indexOf(m.label) >= 0; })[0] || MIHA_CARDS.filter(function (c) { return c.topic === T.name; })[0] || { title: "More MIHA Measures" };
+        var v = m.values[mk] || {}, ca = m.values.California || {};
+        out.push({ group: TOPICS.early.title, tab: "early", card: true, open: "miha:" + C.title, name: C.title + " (Maternal and Infant Health Assessment)", label: m.label,
+          val: !hasCounty ? "" : typeof v.p === "number" ? v.p.toFixed(1) + "%" : "Suppressed", sub: mg && mg.type !== "county" ? mg.name : "", ca: typeof ca.p === "number" ? ca.p.toFixed(1) + "%" : "Not published",
+          period: MIHA.period, pub: "California Department of Public Health (CDPH)", url: MIHA.page_url, kw: "miha maternal infant pregnancy survey" }); }); });
+      (EDUD.cards || []).forEach(function (c) {
+        var key = c.dims.length ? c.dims.map(function (d) { return d.options[0][0]; }).join("|") : "all", ser = c.series[key] || { years: [] };
+        out.push({ group: TOPICS.edu.title, tab: "edu", open: "card:" + c.id, name: c.title, label: c.label, val: hasCounty ? "By school district" : "", ca: "On the card", period: ser.years.length ? ser.years[ser.years.length - 1] + " school year" : "",
+          pub: c.src === "C2C" ? "California Cradle-to-Career Data System (C2C)" : "California Department of Education (CDE)", url: c.page || c.url, kw: "school district" }); });
+      return out;
+    })();
+    function openData(ref, tid) {
+      var i = ref.indexOf(":"), kind = ref.slice(0, i), id = ref.slice(i + 1), st = { tab: tid }, anchor = "card-" + id;
+      if (TOPICS[tid]) { st.stageSel = Object.assign({}, s.stageSel || {}); st.stageSel[tid] = "all"; }
+      if (kind === "miha") { st.mihaOpen = Object.assign({}, s.mihaOpen || {}); st.mihaOpen[id] = true; anchor = mihaAnchor(id); }
+      if (kind === "hpi") anchor = id ? "hpi-ind-" + id : "hpi-h";
+      FS.q = ""; self.setState(st); toTop();
+      setTimeout(function () { try { var el = document.getElementById(anchor); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {} }, 120);
+    }
+    var ALL_ROWS = tab !== "alldata" ? [] : (function () {
+      var out = [], seen = {};
+      TOPIC_ORDER.forEach(function (tid) { TOPICS[tid].indicators.forEach(function (k) {
+        if (seen[k] || !INDD[k] || !IND[k]) return; seen[k] = true;
+        var also = TOPIC_ORDER.filter(function (x) { return x !== tid && TOPICS[x].indicators.indexOf(k) >= 0; });
+        INDD[k].m.forEach(function (m) { var cv = m.v[gCounty], w = m.u === "percent" || m.u === "count" || m.u === "dollars" ? "" : unitWord(m.u);
+          out.push({ group: TOPICS[tid].title, tab: tid, also: also, open: "card:" + k, name: IND[k].name, label: m.l, val: hasCounty ? fmtVal(cv, m.u) + (typeof cv === "number" ? w + moeOf(m, gCounty) : "") : "",
+            ca: typeof m.ca === "number" ? fmtVal(m.ca, m.u) + w + (m.cs ? "*" : "") : "Not in this dataset", period: m.p || "", pub: IND[k].publisher, url: m.s || "", kw: IND[k].dataset }); }); }); });
+      out = out.concat(EXTRA_ROWS);
+      return out;
+    })();
+    var ADS = (window.__philAll = window.__philAll || { q: "", topic: "", src: "" });
+    function adPub(r) { return r.pub.split(";")[0].replace(/, University of Wisconsin.*/, ""); }
+    function adRows() {
+      var toks = ADS.q.toLowerCase().split(/[^a-z0-9.\-]+/).filter(function (w) { return w && !STOP[w]; });
+      return ALL_ROWS.filter(function (r) {
+        if (ADS.topic && r.tab !== ADS.topic && (r.also || []).indexOf(ADS.topic) < 0) return false;
+        if (ADS.src && adPub(r) !== ADS.src) return false;
+        var strong = (r.name + " | " + r.label).toLowerCase(), all = strong + " | " + (r.pub + " | " + (r.kw || "") + " | " + r.group).toLowerCase();
+        return toks.every(function (t) { return alts(t).some(function (a) { var hay = a === t || a === stem(t) ? all : strong; return a.length > 1 && (a.length > 3 ? hay.indexOf(a) >= 0 : new RegExp("(^|[^a-z0-9])" + a.replace(/[^a-z0-9]/g, "") + "([^a-z0-9]|$)").test(hay)); }); });
+      });
+    }
+    function adTable() {
+      var rows = adRows(), order = ["conditions"].concat(TOPIC_ORDER), TD = "padding: 10px 12px; vertical-align: top; ";
+      var n = rows.length, h = '<div role="status" style="font-size: 14px; color: #3d556e; margin-bottom: 10px">' + (n === ALL_ROWS.length ? n + " measures" : n + " of " + ALL_ROWS.length + " measures") + (hasCounty ? ", shown for " + esc(gCounty) + " County" : "") + '</div>';
+      if (!n) return h + '<div style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 10px; padding: 18px 20px; font-size: 15px; line-height: 1.5">No measures match. Try a broader word, or write to <a href="mailto:research@pophealthinnovationlab.org?subject=' + encodeURIComponent("Data request: " + ADS.q) + '" style="color: #496b9c">research@pophealthinnovationlab.org</a> and PHIL can check whether a public source exists.</div>';
+      var cols = hasCounty ? 5 : 4;
+      h += '<div style="overflow-x: auto; border: 1px solid #dee3e8; border-radius: 10px; background: #ffffff"><table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 760px"><thead><tr style="background: #f3e9d7; text-align: left">'
+        + ["Measure"].concat(hasCounty ? [esc(gCounty) + " County"] : []).concat(["California", "Years", "Source"]).map(function (t) { return '<th scope="col" style="padding: 10px 12px">' + t + '</th>'; }).join("") + '</tr></thead><tbody>';
+      order.forEach(function (tid) {
+        var g = rows.filter(function (r) { return ADS.topic ? tid === ADS.topic : r.tab === tid; }); if (!g.length) return;
+        h += '<tr><th scope="colgroup" colspan="' + cols + '" style="padding: 10px 12px; text-align: left; background: #eef4f8; color: #12365b; font-size: 15px">' + esc(TAB_TITLE[tid]) + ' <span style="font-weight: 400; color: #526c87">(' + g.length + ')</span></th></tr>';
+        g.forEach(function (r) {
+          var num = /\d/.test(r.val), cnum = /\d/.test(r.ca);
+          h += '<tr style="border-top: 1px solid #eef1f4"><td style="' + TD + 'max-width: 380px"><button type="button" data-open="' + esc(r.open) + '" data-tab="' + esc(ADS.topic && r.tab !== ADS.topic ? ADS.topic : r.tab) + '" style="padding: 0; border: none; background: transparent; text-align: left; font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.4; color: #496b9c; text-decoration: underline; cursor: pointer">' + esc(r.label) + '</button><div style="font-size: 12.5px; line-height: 1.4; color: #526c87; margin-top: 2px">' + esc(r.name) + '</div></td>'
+            + (hasCounty ? '<td style="' + TD + (num ? "font-weight: 700;" : "color: #5f6d7a; font-style: italic;") + '">' + esc(r.val) + (r.sub ? '<div style="font-size: 12px; font-weight: 400; color: #526c87">' + esc(r.sub) + '</div>' : "") + '</td>' : "")
+            + '<td style="' + TD + (cnum ? "" : "color: #5f6d7a; font-style: italic;") + '">' + esc(r.ca) + '</td><td style="' + TD + 'font-size: 13px">' + esc(r.period) + '</td>'
+            + '<td style="' + TD + 'font-size: 12.5px; line-height: 1.4; max-width: 240px">' + (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener" style="color: #496b9c">' + esc(r.pub) + '</a>' : esc(r.pub)) + '</td></tr>';
+        });
+      });
+      h += '</tbody></table></div>';
+      if (rows.some(function (r) { return /\*$/.test(r.ca); })) h += '<p style="margin: 10px 0 0; font-size: 12.5px; line-height: 1.5; color: #526c87">* California value from the state\'s Behavioral Risk Factor Surveillance System (BRFSS) survey. The county value is a CDC PLACES modeled estimate, so the two are shown for reference.</p>';
+      return h;
+    }
+    function fillAll() {
+      try {
+        var box = document.getElementById("phil-alldata"); if (!box) return;
+        var key = hasCounty ? gCounty : "-";
+        if (box.firstChild && box.getAttribute("data-k") === key) return;
+        box.setAttribute("data-k", key);
+        var SEL = "min-height: 44px; max-width: 100%; padding: 8px 12px; border: 1px solid #73889e; border-radius: 8px; font-family: inherit; font-size: 15px; color: #12365b; background: #ffffff", LB = "font-size: 13px; font-weight: 600; color: #30718d";
+        var pubs2 = ALL_ROWS.map(adPub).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort();
+        var opt = function (v, t, cur) { return '<option value="' + esc(v) + '"' + (v === cur ? " selected" : "") + '>' + esc(t) + '</option>'; };
+        box.innerHTML = '<div style="display: flex; flex-direction: column; gap: 10px"><h2 id="alldata-h" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 34px; line-height: 1.2; color: #039862">All Data</h2>'
+          + '<p style="margin: 0; max-width: 860px; font-size: 16px; line-height: 1.55">The measures from every topic page in one list, with the latest value each source publishes. Select a measure to open its card with charts, trends, and notes.' + (hasCounty ? "" : " Choose a county at the top of the page to add its values.") + '</p>'
+          + '<p style="margin: 0; font-size: 15px; line-height: 1.5">Need a report? <button type="button" data-go="profile" style="padding: 0; border: none; background: transparent; font-family: inherit; font-size: 15px; font-weight: 600; color: #496b9c; text-decoration: underline; cursor: pointer">Print County Profile</button> lets you choose topics and measures and save them as a PDF.</p></div>'
+          + '<div style="display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; background: #f8fafb; border: 1px solid #dee3e8; border-radius: 10px; padding: 16px 18px">'
+          + '<div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 260px"><label for="ad-q" style="' + LB + '">Search all data</label><input id="ad-q" type="search" autocomplete="off" value="' + esc(ADS.q) + '" placeholder="Try: cancer, HIV, breastfeeding, voting" style="' + SEL + '; width: 100%; box-sizing: border-box"></div>'
+          + '<div style="display: flex; flex-direction: column; gap: 4px; flex: 0 1 300px; min-width: 0"><label for="ad-t" style="' + LB + '">Topic</label><select id="ad-t" style="' + SEL + '">' + opt("", "All topics", ADS.topic) + ["conditions"].concat(TOPIC_ORDER).map(function (t) { return opt(t, TAB_TITLE[t], ADS.topic); }).join("") + '</select></div>'
+          + '<div style="display: flex; flex-direction: column; gap: 4px; flex: 0 1 300px; min-width: 0"><label for="ad-s" style="' + LB + '">Source</label><select id="ad-s" style="' + SEL + '">' + opt("", "All sources", ADS.src) + pubs2.map(function (t) { return opt(t, t, ADS.src); }).join("") + '</select></div>'
+          + '<button type="button" data-clear="1" style="min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 1px solid #73889e; background: #ffffff; color: #12365b; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Clear</button></div>'
+          + '<div id="ad-out"></div>';
+        var $ = function (id) { return document.getElementById(id); }, tm = null, draw = function () { $("ad-out").innerHTML = adTable(); };
+        $("ad-q").addEventListener("input", function (ev) { ADS.q = ev.target.value.trim(); if (tm) clearTimeout(tm); tm = setTimeout(draw, 120); });
+        $("ad-t").addEventListener("change", function (ev) { ADS.topic = ev.target.value; draw(); });
+        $("ad-s").addEventListener("change", function (ev) { ADS.src = ev.target.value; draw(); });
+        box.onclick = function (ev) {
+          var b = ev.target && ev.target.closest ? ev.target.closest("button") : null; if (!b) return;
+          if (b.getAttribute("data-open")) openData(b.getAttribute("data-open"), b.getAttribute("data-tab"));
+          else if (b.getAttribute("data-go")) { self.setState({ tab: b.getAttribute("data-go") }); toTop(); }
+          else if (b.getAttribute("data-clear")) { ADS.q = ""; ADS.topic = ""; ADS.src = ""; $("ad-q").value = ""; $("ad-t").value = ""; $("ad-s").value = ""; draw(); }
+        };
+        draw();
+      } catch (e) { try { console.error(e); } catch (e2) {} }
+    }
     var FINDEX = (function () {
       var idx = [];
       Object.keys(IND).forEach(function (k) {
@@ -2941,8 +3054,13 @@ A card with none of these shows the county's value alone.</li>
         if (!tops.length) return;
         var strong = [IND[k].name].concat(d.m.map(function (m) { return m.l; })).join(" | ").toLowerCase();
         var weak = (d.m.map(function (m) { return m.n || ""; }).join(" ") + " " + IND[k].publisher + " " + IND[k].dataset + " " + tops.map(function (tid) { return TOPICS[tid].title; }).join(" ")).toLowerCase();
-        idx.push({ key: k, name: IND[k].name, labels: d.m.map(function (m) { return m.l; }), period: d.m[0].p || "", publisher: IND[k].publisher, tops: tops, strong: strong, weak: weak,
+        idx.push({ key: k, name: IND[k].name, labels: d.m.map(function (m) { return m.l; }), period: d.m[0].p || "", publisher: IND[k].publisher, tops: tops, strong: strong, weak: weak, open: "card:" + k,
           det: ({ hdmort: "cardio", strokemort: "cardio", acsPov: "medi", cdeAbs: "youth", cdeGrad: "youth", asthmaED: "youth", smhsYouth: "youth" })[k] || "" });
+      });
+      EXTRA_ROWS.forEach(function (r) {
+        var e = r.card && idx.filter(function (x) { return x.open === r.open; })[0];
+        if (e) { e.labels.push(r.label); e.strong += " | " + r.label.toLowerCase(); return; }
+        idx.push({ key: "", name: r.name, labels: [r.label], period: r.period, publisher: r.pub, tops: [r.tab], strong: (r.name + " | " + r.label).toLowerCase(), weak: (r.pub + " " + (r.kw || "") + " " + r.group).toLowerCase(), open: r.open, det: "" });
       });
       return idx;
     })();
@@ -2978,11 +3096,11 @@ A card with none of these shows the county's value alone.</li>
       if (!res.length) h += '<div style="display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; background: #ffffff; border-radius: 8px; padding: 14px 18px; font-size: 14px; line-height: 1.5; color: #12365b"><span>PHIL can check whether a public, regularly updated source exists for what you need.</span><a href="' + esc(ask) + '" style="min-height: 38px; display: inline-flex; align-items: center; padding: 6px 16px; border-radius: 999px; background: #02784d; color: #ffffff; font-size: 14px; font-weight: 600; text-decoration: none">Ask PHIL about this data</a></div>';
       h += '<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px">';
       res.slice(0, 40).forEach(function (e) {
-        var tid = e.tops[0], more = e.tops.length > 1 ? "Also on " + e.tops.slice(1).map(function (x) { return TOPICS[x].title; }).join(", ") : "";
-        h += '<div style="display: flex; flex-direction: column; gap: 4px"><button type="button" data-open="' + esc(e.key) + '" data-tab="' + esc(tid) + '" style="text-align: left; font-family: inherit; cursor: pointer; background: #ffffff; border: 1px solid #dee3e8; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; color: #12365b; flex: 1">'
-          + '<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">' + esc(TOPICS[tid].title) + '</span>'
+        var tid = e.tops[0], more = e.tops.length > 1 ? "Also on " + e.tops.slice(1).map(function (x) { return TAB_TITLE[x]; }).join(", ") : "";
+        h += '<div style="display: flex; flex-direction: column; gap: 4px"><button type="button" data-open="' + esc(e.open) + '" data-tab="' + esc(tid) + '" style="text-align: left; font-family: inherit; cursor: pointer; background: #ffffff; border: 1px solid #dee3e8; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; color: #12365b; flex: 1">'
+          + '<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">' + esc(TAB_TITLE[tid]) + '</span>'
           + '<span style="font-size: 15px; font-weight: 600; line-height: 1.3">' + esc(e.name) + '</span>'
-          + '<span style="font-size: 13px; line-height: 1.4; color: #3d556e">' + esc(e.labels.join("; ")) + '</span>'
+          + '<span style="font-size: 13px; line-height: 1.4; color: #3d556e">' + esc(e.labels.length > 5 ? e.labels.slice(0, 5).join("; ") + "; and " + (e.labels.length - 5) + " more" : e.labels.join("; ")) + '</span>'
           + '<span style="font-size: 12px; color: #526c87">' + esc(e.publisher + ", " + e.period + ". " + more) + '</span>'
           + '<span style="font-size: 13px; font-weight: 600; color: #496b9c; text-decoration: underline">Open this card</span></button>';
         if (DET_OF[e.key]) h += '<button type="button" data-det="' + esc(DET_OF[e.key]) + '" style="align-self: flex-start; padding: 2px 4px; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: underline">Breakdowns by race, sex, or age on Your County in Detail</button>';
@@ -3005,7 +3123,7 @@ A card with none of these shows the county's value alone.</li>
           box.__wired = true;
           box.addEventListener("click", function (ev) {
             var b = ev.target && ev.target.closest ? ev.target.closest("button[data-open],button[data-det]") : null; if (!b) return;
-            if (b.getAttribute("data-open")) { var k = b.getAttribute("data-open"), tid = b.getAttribute("data-tab"); FS.q = ""; self.setState({ tab: tid }); setTimeout(function () { try { var el = document.getElementById("card-" + k); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {} }, 60); }
+            if (b.getAttribute("data-open")) openData(b.getAttribute("data-open"), b.getAttribute("data-tab"));
             else { var d = b.getAttribute("data-det"); FS.q = ""; self.setState(d === "all" ? { tab: "detail" } : { tab: "detail", detTopic: d }); toTop(); }
           });
         }
@@ -3013,7 +3131,7 @@ A card with none of these shows the county's value alone.</li>
     }
     var findTimer = (window.__philFindTimer = window.__philFindTimer || null);
     var find = {
-      q: fq, show: tab !== "profile",
+      q: fq, show: tab !== "profile" && tab !== "alldata", all: function () { FS.q = ""; self.setState({ tab: "alldata" }); toTop(); },
       submit: function (ev) { try { if (ev && ev.preventDefault) ev.preventDefault(); } catch (e) {} var el = document.getElementById("phil-find"); FS.q = el ? el.value.trim() : ""; fillFind(); try { if (el) el.blur(); } catch (e) {} },
       clear: function () { FS.q = ""; var el = document.getElementById("phil-find"); if (el) el.value = ""; fillFind(); }
     };
@@ -3090,7 +3208,7 @@ A card with none of these shows the county's value alone.</li>
         d.ind.forEach(function (v) {
           var x = I[v]; if (!x) return;
           var cp = x.p[county];
-          h += '<tr style="border-top: 1px solid #eef1f4"><td style="padding: 10px 12px; max-width: 320px"><div style="font-weight: 600">' + esc(x.title) + '</div><div style="font-size: 12.5px; color: #526c87">' + esc(x.def.replace(/ This is a Well-Being in the Nation \(WIN\) indicator\./, "")) + '</div></td>'
+          h += '<tr id="hpi-ind-' + v + '" style="border-top: 1px solid #eef1f4"><td style="padding: 10px 12px; max-width: 320px"><div style="font-weight: 600">' + esc(x.title) + '</div><div style="font-size: 12.5px; color: #526c87">' + esc(x.def.replace(/ This is a Well-Being in the Nation \(WIN\) indicator\./, "")) + '</div></td>'
             + '<td style="padding: 10px 12px; font-weight: 700; white-space: nowrap">' + hpiVal(x.v[county], x.unit) + '</td><td style="padding: 10px 12px; white-space: nowrap">' + hpiVal(x.ca, x.unit) + '</td>'
             + '<td style="padding: 10px 12px"><span style="display: inline-flex; align-items: center; gap: 8px">' + hpiSwatch(cp) + hpiPct(cp) + '</span></td>'
             + '<td style="padding: 10px 12px; font-size: 12.5px; color: #3d556e">' + esc(x.year) + (x.src ? ", " + esc(x.src) : "") + '</td></tr>';
@@ -3169,11 +3287,12 @@ A card with none of these shows the county's value alone.</li>
       } catch (e) {}
     }
     if (tab === "conditions") setTimeout(fillHPI, 0);
+    if (tab === "alldata") setTimeout(fillAll, 0);
     setTimeout(fillFind, 0);
     var tabsHome = tabs.filter(function (t) { return t.id === "overview" || t.id === "detail" || t.id === "profile"; });
     var tabsTopics = tabs.filter(function (t) { return t.id === "conditions"; }).concat(tabs.filter(function (t) { return TOPICS[t.id] && t.id !== "medi" && t.id !== "bhsa"; }));
     var tabsServices = ["bhsa", "medi", "ecmcs"].map(function (id) { return tabs.filter(function (t) { return t.id === id; })[0]; });
-    var tabsMore = tabs.filter(function (t) { return t.id === "resources"; });
+    var tabsMore = tabs.filter(function (t) { return t.id === "alldata" || t.id === "resources"; });
     var tabsPlanning = tabs.filter(function (t) { return t.id === "toolkit"; });
     // CHA and CHIP Planning Toolkit
     var TKS = (window.__philTK = window.__philTK || (function () { try { return JSON.parse(localStorage.getItem("phil-toolkit") || "{}"); } catch (e) { return {}; } })());
@@ -3556,7 +3675,7 @@ A card with none of these shows the county's value alone.</li>
       yrs: yrCtl,
       topic: topic || { stageFilters: [], flow: [], stages: [], hasStages: false, noStages: true, hasRealms: false, groupsHere: [], groupsOther: [], hasHere: false, noHere: false, hasOther: false, engagedLine: "", act: { has: false, open: false, works: [], state: [], county: {}, toggle: function () {} }, hasDet: false, goDet: function () {}, isMedi: false, showYears: false, isBhsa: false, plan: { has: false, goal: "", goalsList: "", status: "", fsp: "", hi: "", tr: "", src: "" }, onPage: [], hiddenNote: "", title: "", intro: "", population: "", workHere: "", groups: [], current: [], past: [], hasPast: false, counties: [], indicators: [] },
       countyLabel: countyLabel, cmp: cmp || { pickers: [], heads: [], rows: [], none: true, selectAll: function () {}, clearAll: function () {}, open: false, openAttr: "false", toggleLabel: "", btnBg: "#ffffff", btnFg: "#12365b", toggle: function () {} },
-      showEcm: tab === "ecmcs", goProfile: go("profile"), refreshLine: REFRESH_LINE, showDetail: tab === "detail", showConditions: tab === "conditions", showProfile: tab === "profile", prof: prof || { sections: [], counties: [], topics: [], noTopics: false, hasSections: false, allPressed: "false", allStyle: "", pickAll: function () {}, pickNone: function () {}, hasCounty: false, noCounty: false, countyLabel: "", doPrint: function () {} }, det: det || { sections: [], counties: [], dimPills: [], topicPills: [], cards: [], hasCards: false, noCards: false, hasCounty: false, noCounty: false, countyLabel: "" }, showResources: tab === "resources", res: res || { groups: [], countyLine: "" }, tabsMore: tabsMore, tabsPlanning: tabsPlanning, showToolkit: tab === "toolkit", tkBack: tkBack, tk: tk || { savedChips: [], countyChips: [], pickOpen: false, howto: { ways: [], steps: [] }, plan: { phases: [], dates: [], asks: [] }, after: { items: [] }, support: { levels: [], options: [] }, coreToggle: {}, subs: [], isStart: false, isPhase: false, isFit: false, snap: { rows: [] }, whoChips: [], moves: [], cal: [], badge: {}, phaseCards: [], phase: { actions: [], meetings: [], tools: [], nav: [], bh: {} }, fit: { components: [], ways: [], profile: [], download: function () {} } },
+      showEcm: tab === "ecmcs", goProfile: go("profile"), refreshLine: REFRESH_LINE, showDetail: tab === "detail", showConditions: tab === "conditions", showProfile: tab === "profile", prof: prof || { sections: [], counties: [], topics: [], noTopics: false, hasSections: false, allPressed: "false", allStyle: "", pickAll: function () {}, pickNone: function () {}, hasCounty: false, noCounty: false, countyLabel: "", doPrint: function () {} }, det: det || { sections: [], counties: [], dimPills: [], topicPills: [], cards: [], hasCards: false, noCards: false, hasCounty: false, noCounty: false, countyLabel: "" }, showResources: tab === "resources", showAllData: tab === "alldata", res: res || { groups: [], countyLine: "" }, tabsMore: tabsMore, tabsPlanning: tabsPlanning, showToolkit: tab === "toolkit", tkBack: tkBack, tk: tk || { savedChips: [], countyChips: [], pickOpen: false, howto: { ways: [], steps: [] }, plan: { phases: [], dates: [], asks: [] }, after: { items: [] }, support: { levels: [], options: [] }, coreToggle: {}, subs: [], isStart: false, isPhase: false, isFit: false, snap: { rows: [] }, whoChips: [], moves: [], cal: [], badge: {}, phaseCards: [], phase: { actions: [], meetings: [], tools: [], nav: [], bh: {} }, fit: { components: [], ways: [], profile: [], download: function () {} } },
       ecm: ecm || { countyLabel: "", periodYear: "", enrollMonth: "", philHere: "", goMedi: function () {}, counties: [], tiles: [], plans: [], services: [], contractsAsOf: "", pofAsOf: "", hasPending: false, pendingNote: "", compare: [], pofGroups: [], planRows: [], periodLabel: "", useCharts: [], usePlans: [], useMultiPlan: false, useQuarter: "" }
     };
   }

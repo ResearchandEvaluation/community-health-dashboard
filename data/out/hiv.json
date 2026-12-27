@@ -1,0 +1,254 @@
+{
+  "key": "hiv",
+  "measures": [
+    {
+      "id": "hiv_prevalence_rate_2020_2022",
+      "label": "People living with HIV or AIDS per 100,000 residents ages 13 and older",
+      "unit": "rate per 100,000",
+      "period": "2020 to 2022",
+      "values": {
+        "Butte": 137.8,
+        "Colusa": 106.4,
+        "Del Norte": 197.1,
+        "Glenn": 85.7,
+        "Humboldt": 213.4,
+        "Lake": 267.3,
+        "Mendocino": 236.4,
+        "Shasta": 152.7,
+        "Tehama": 91.2,
+        "Trinity": 120.6,
+        "Siskiyou": 173.6,
+        "Sierra": "suppressed",
+        "Lassen": 108.7,
+        "Modoc": "suppressed",
+        "Plumas": 147.2,
+        "Nevada": 162.2,
+        "Los Angeles": 607.4,
+        "San Bernardino": 292.0,
+        "Sonoma": 333.7,
+        "Marin": 353.0,
+        "Sutter": 150.4,
+        "Napa": 242.9,
+        "Yolo": 178.6,
+        "Solano": 374.0,
+        "Placer": 118.9,
+        "Yuba": 169.0,
+        "Alameda": 433.9
+      },
+      "california": 418.7,
+      "california_source": "published",
+      "higher_is_worse": null,
+      "hp_target": null,
+      "hp_objective": null,
+      "note": "CDPH County Health Status Profiles 2025, 2020 to 2022, not adjusted for age. The rate counts everyone living with diagnosed HIV or AIDS, including people diagnosed in earlier years, so it can rise as people live longer with treatment. CDPH flags rates based on a small number of events, which can change a lot from year to year, and withholds rates based on fewer than 11 events. Withheld HIV or AIDS rates: Sierra and Modoc.",
+      "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
+      "trend": {
+        "periods": [
+          "2016 to 2018",
+          "2017 to 2019",
+          "2018 to 2020",
+          "2019 to 2021",
+          "2020 to 2022"
+        ],
+        "values": {
+          "Butte": [
+            139.5,
+            139.5,
+            146.2,
+            149.1,
+            137.8
+          ],
+          "Colusa": [
+            63.4,
+            84.3,
+            98.4,
+            103.2,
+            106.4
+          ],
+          "Del Norte": [
+            117.6,
+            141.9,
+            155.3,
+            173.3,
+            197.1
+          ],
+          "Glenn": [
+            93.1,
+            96.6,
+            96.2,
+            90.4,
+            85.7
+          ],
+          "Humboldt": [
+            200.5,
+            200.5,
+            201.9,
+            208.8,
+            213.4
+          ],
+          "Lake": [
+            272.6,
+            271.6,
+            273.2,
+            270.1,
+            267.3
+          ],
+          "Mendocino": [
+            243.2,
+            236.3,
+            235.2,
+            239.1,
+            236.4
+          ],
+          "Shasta": [
+            144.9,
+            147.6,
+            148.9,
+            148.7,
+            152.7
+          ],
+          "Tehama": [
+            92.4,
+            89.3,
+            86.9,
+            83.5,
+            91.2
+          ],
+          "Trinity": [
+            154.9,
+            146.6,
+            138.1,
+            125.3,
+            120.6
+          ],
+          "Siskiyou": [
+            168.0,
+            175.1,
+            175.7,
+            167.3,
+            173.6
+          ],
+          "Sierra": [
+            199.7,
+            189.1,
+            178.3,
+            143.0,
+            "suppressed"
+          ],
+          "Lassen": [
+            101.1,
+            108.0,
+            106.8,
+            104.7,
+            108.7
+          ],
+          "Modoc": [
+            "suppressed",
+            "suppressed",
+            44.4,
+            "suppressed",
+            "suppressed"
+          ],
+          "Plumas": [
+            118.5,
+            122.9,
+            122.2,
+            135.8,
+            147.2
+          ],
+          "Nevada": [
+            142.3,
+            149.3,
+            157.2,
+            162.5,
+            162.2
+          ],
+          "Los Angeles": [
+            599.7,
+            603.8,
+            609.2,
+            612.9,
+            607.4
+          ],
+          "San Bernardino": [
+            250.6,
+            266.0,
+            275.7,
+            284.7,
+            292.0
+          ],
+          "Sonoma": [
+            343.9,
+            340.3,
+            339.8,
+            338.3,
+            333.7
+          ],
+          "Marin": [
+            368.0,
+            362.2,
+            361.9,
+            358.8,
+            353.0
+          ],
+          "Sutter": [
+            112.1,
+            123.0,
+            129.3,
+            139.2,
+            150.4
+          ],
+          "Napa": [
+            222.5,
+            224.2,
+            229.7,
+            237.7,
+            242.9
+          ],
+          "Yolo": [
+            154.6,
+            162.6,
+            168.7,
+            173.9,
+            178.6
+          ],
+          "Solano": [
+            361.5,
+            358.6,
+            360.5,
+            367.4,
+            374.0
+          ],
+          "Placer": [
+            106.8,
+            107.7,
+            108.2,
+            113.5,
+            118.9
+          ],
+          "Yuba": [
+            147.8,
+            147.8,
+            147.5,
+            152.5,
+            169.0
+          ],
+          "Alameda": [
+            456.4,
+            451.7,
+            445.0,
+            438.4,
+            433.9
+          ]
+        },
+        "california": [
+          408.4,
+          411.4,
+          414.1,
+          417.1,
+          418.7
+        ]
+      }
+    }
+  ]
+}

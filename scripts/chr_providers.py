@@ -17,6 +17,7 @@ MEASURES = [("chr_mh_ratio", "Ratio of population to mental health providers.", 
 
 
 ARCHIVE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "archive", "chr_analytic_data2025_v3.csv")
+UPDATE = os.path.join(os.path.dirname(ARCHIVE), "chr_analytic_supplement_20260325.csv")
 YEAR = "2025"
 SOURCE_URL = SITE + "/sites/default/files/media/document/analytic_data2025_v3.csv"
 
@@ -25,6 +26,12 @@ def load():
     """Rows, release year, and source link of the 2025 file, the final CHR&R annual release, saved unchanged in data/archive."""
     with open(ARCHIVE, encoding="latin-1", newline="") as f:
         return list(csv.reader(f)), YEAR, SOURCE_URL
+
+
+def load_update():
+    """Rows of the March 2026 update file, the last CHR&R data release, saved unchanged in data/archive."""
+    with open(UPDATE, encoding="latin-1", newline="") as f:
+        return list(csv.reader(f))
 
 
 def main():

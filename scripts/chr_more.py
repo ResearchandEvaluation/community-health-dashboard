@@ -1,5 +1,6 @@
 """Additional County Health Rankings & Roadmaps (CHR&R) measures, University of Wisconsin Population Health Institute.
 Same national analytic data CSV as chr_providers.py (the 2025 release, saved in data/archive).
+Measures listed in UPDATED use the March 2026 update file, also saved in data/archive.
 Published CHR&R values only, with the published California value from the same file. Proportions are shown as
 percents (the published value times 100); no other calculation is done.
 
@@ -16,7 +17,7 @@ Writes one file per dashboard card:
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from chr_providers import load, OUT, COUNTIES
+from chr_providers import load, load_update, SITE, OUT, COUNTIES
 
 PUB = "Published by County Health Rankings & Roadmaps (University of Wisconsin Population Health Institute) in its annual national data file. "
 # key -> list of (measure id, CSV column, label, unit, kind, higher_is_worse, note)
@@ -64,6 +65,17 @@ FILES = {
     ],
 }
 
+# Measures with newer values in the March 2026 update: measure id -> (column in the update file, data years in its codebook)
+UPDATED = {
+    "chr_food_env": ("v133_rawvalue", "2019 and 2023"),
+    "chr_frpl": ("v065_rawvalue", "2023-24 school year"),
+    "chr_flu": ("v155_rawvalue", "2023"),
+    "chr_mammo": ("v050_rawvalue", "2023"),
+    "chr_unemployment": ("v023_rawvalue", "2024"),
+    "chr_child_mortality": ("v128_rawvalue", "2020 to 2023"),
+}
+UPDATE_URL = SITE + "/sites/default/files/media/document/analytic_supplement_20260325%5B1%5D.csv"
+
 
 def conv(v, kind):
     if v in ("", None):
@@ -80,26 +92,36 @@ def main():
     rows, year, url = load()
     h = rows[0]
     st, name = h.index("State Abbreviation"), h.index("Name")
+    up = load_update()
+    uh = up[0]
+    ust, uname = uh.index("state"), uh.index("county")
     for key, specs in FILES.items():
         out = []
         for mid, col, label, unit, kind, worse, extra in specs:
-            i = h.index(col)
+            if mid in UPDATED:
+                ucol, years = UPDATED[mid]
+                data, i, s_i, n_i, src = up[1:], uh.index(ucol), ust, uname, UPDATE_URL
+                period = "County Health Rankings March 2026 update"
+                extra = extra + f" Data years: {years}."
+            else:
+                data, i, s_i, n_i, src = rows[2:], h.index(col), st, name, url
+                period = f"County Health Rankings {year} release"
             ca, vals, all58 = None, {}, {}
-            for r in rows[2:]:
-                if r[st] != "CA":
+            for r in data:
+                if r[s_i] != "CA":
                     continue
                 v = conv(r[i], kind)
-                if r[name] == "California":
+                if r[n_i] == "California":
                     ca = v
                 else:
-                    c = r[name].replace(" County", "")
+                    c = r[n_i].replace(" County", "")
                     vals[c] = v
                     if v is not None:
                         all58[c] = v
-            out.append({"id": mid, "label": label, "unit": unit, "period": f"County Health Rankings {year} release",
+            out.append({"id": mid, "label": label, "unit": unit, "period": period,
                         "values": {c: vals.get(c) for c in COUNTIES}, "california": ca, "california_source": "published",
                         "higher_is_worse": worse, "note": PUB + extra + " The California value is the statewide value published in the same file.",
-                        "source_url": url, "all_ca_counties": all58})
+                        "source_url": src, "all_ca_counties": all58})
         json.dump({"key": key, "measures": out}, open(os.path.join(OUT, key + ".json"), "w"), indent=1)
         print("wrote", key, year, [m["values"]["Lake"] for m in out])
 
