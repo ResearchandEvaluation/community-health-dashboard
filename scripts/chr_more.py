@@ -1,5 +1,5 @@
 """Additional County Health Rankings & Roadmaps (CHR&R) measures, University of Wisconsin Population Health Institute.
-Same national analytic data CSV as chr_providers.py (newest release found on the CHR&R data documentation page).
+Same national analytic data CSV as chr_providers.py (the 2025 release, saved in data/archive).
 Published CHR&R values only, with the published California value from the same file. Proportions are shown as
 percents (the published value times 100); no other calculation is done.
 
@@ -14,9 +14,9 @@ Writes one file per dashboard card:
   chrReading   reading scores, grades 3 to 8
   chrChildMort child mortality
 """
-import csv, io, json, os, re, sys
+import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from chr_providers import get, DOC, SITE, OUT, COUNTIES
+from chr_providers import load, OUT, COUNTIES
 
 PUB = "Published by County Health Rankings & Roadmaps (University of Wisconsin Population Health Institute) in its annual national data file. "
 # key -> list of (measure id, CSV column, label, unit, kind, higher_is_worse, note)
@@ -77,11 +77,7 @@ def conv(v, kind):
 
 
 def main():
-    html = get(DOC).text
-    links = sorted(set(re.findall(r'href="([^"]*analytic_data(20\d\d)[^"]*\.csv)"', html)), key=lambda x: x[1])
-    href, year = links[-1]
-    url = href if href.startswith("http") else SITE + href
-    rows = list(csv.reader(io.StringIO(get(url).content.decode("latin-1"))))
+    rows, year, url = load()
     h = rows[0]
     st, name = h.index("State Abbreviation"), h.index("Name")
     for key, specs in FILES.items():

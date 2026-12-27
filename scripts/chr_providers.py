@@ -1,10 +1,9 @@
 """chrProviders: population per mental health provider and per primary care physician, County Health Rankings &
-Roadmaps (CHR&R), University of Wisconsin Population Health Institute. The newest national analytic data CSV is found
-on https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation . Published CHR&R ratios
+Roadmaps (CHR&R), University of Wisconsin Population Health Institute. Reads the 2025 national
+analytic data CSV, the final annual release, saved in data/archive. Published CHR&R ratios
 only, with the published California value."""
-import csv, io, json, os, re, time, requests
+import csv, json, os
 
-DOC = "https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation"
 SITE = "https://www.countyhealthrankings.org"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "out")
 COUNTIES = ["Butte", "Colusa", "Del Norte", "Glenn", "Humboldt", "Lake", "Mendocino", "Shasta", "Tehama", "Trinity",
@@ -17,21 +16,19 @@ MEASURES = [("chr_mh_ratio", "Ratio of population to mental health providers.", 
              "medicine, internal medicine, or pediatrics.")]
 
 
-def get(url):
-    for i in range(4):
-        try:
-            r = requests.get(url, timeout=300, headers={"User-Agent": "PHIL-Community-Health-Dashboard/1.0"}); r.raise_for_status(); return r
-        except requests.exceptions.RequestException:
-            if i == 3: raise
-            time.sleep(15 * (i + 1))
+ARCHIVE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "archive", "chr_analytic_data2025_v3.csv")
+YEAR = "2025"
+SOURCE_URL = SITE + "/sites/default/files/media/document/analytic_data2025_v3.csv"
+
+
+def load():
+    """Rows, release year, and source link of the 2025 file, the final CHR&R annual release, saved unchanged in data/archive."""
+    with open(ARCHIVE, encoding="latin-1", newline="") as f:
+        return list(csv.reader(f)), YEAR, SOURCE_URL
 
 
 def main():
-    html = get(DOC).text
-    links = sorted(set(re.findall(r'href="([^"]*analytic_data(20\d\d)[^"]*\.csv)"', html)), key=lambda x: x[1])
-    href, year = links[-1]
-    url = href if href.startswith("http") else SITE + href
-    rows = list(csv.reader(io.StringIO(get(url).content.decode("latin-1"))))
+    rows, year, url = load()
     h = rows[0]
     st, name = h.index("State Abbreviation"), h.index("Name")
     out = []
