@@ -64,6 +64,26 @@
       "name": "North/Mountain Region",
       "region_counties": 23
     },
+    "Lassen": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Modoc": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Plumas": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
+    "Nevada": {
+      "type": "region",
+      "name": "North/Mountain Region",
+      "region_counties": 23
+    },
     "Los Angeles": {
       "type": "county",
       "name": "Los Angeles County"
@@ -88,6 +108,23 @@
     "Napa": {
       "type": "county",
       "name": "Napa County"
+    },
+    "Yolo": {
+      "type": "county",
+      "name": "Yolo County"
+    },
+    "Solano": {
+      "type": "county",
+      "name": "Solano County"
+    },
+    "Placer": {
+      "type": "county",
+      "name": "Placer County"
+    },
+    "Yuba": {
+      "type": "region",
+      "name": "Greater Sacramento Region",
+      "region_counties": 6
     },
     "Alameda": {
       "type": "county",
@@ -164,6 +201,13 @@
               "two_years": true,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 79.8,
+              "lo": 73.3,
+              "hi": 86.2,
+              "two_years": true,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 69.0,
               "lo": 64.0,
@@ -178,10 +222,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 83.5,
+              "lo": 78.9,
+              "hi": 88.1,
+              "two_years": true,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 80.8,
               "lo": 75.0,
               "hi": 86.6,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 80.3,
+              "lo": 73.7,
+              "hi": 86.8,
               "two_years": true,
               "sig": "higher"
             }
@@ -253,6 +311,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 75.1,
+              "lo": 68.3,
+              "hi": 82.0,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 68.4,
               "lo": 63.4,
@@ -267,12 +332,26 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 69.5,
+              "lo": 63.5,
+              "hi": 75.4,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 76.7,
               "lo": 71.2,
               "hi": 82.2,
               "two_years": true,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 70.3,
+              "lo": 62.6,
+              "hi": 77.9,
+              "two_years": true,
+              "sig": "same"
             }
           }
         },
@@ -343,6 +422,13 @@
               "two_years": true,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 91.3,
+              "lo": 86.4,
+              "hi": 96.2,
+              "two_years": true,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 82.8,
               "lo": 78.8,
@@ -357,10 +443,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 92.1,
+              "lo": 88.8,
+              "hi": 95.4,
+              "two_years": true,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 90.9,
               "lo": 87.0,
               "hi": 94.8,
+              "two_years": true,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 90.3,
+              "lo": 85.5,
+              "hi": 95.1,
               "two_years": true,
               "sig": "higher"
             }
@@ -423,6 +523,12 @@
               "hi": 15.0,
               "sig": "same"
             },
+            "Placer": {
+              "p": 14.6,
+              "lo": 10.1,
+              "hi": 19.1,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 11.9,
               "lo": 8.9,
@@ -435,11 +541,23 @@
               "hi": 27.3,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 15.6,
+              "lo": 11.8,
+              "hi": 19.5,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 15.2,
               "lo": 11.5,
               "hi": 18.8,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 14.1,
+              "lo": 9.5,
+              "hi": 18.8,
+              "sig": "same"
             }
           }
         },
@@ -500,6 +618,12 @@
               "hi": 14.5,
               "sig": "same"
             },
+            "Placer": {
+              "p": 14.5,
+              "lo": 10.0,
+              "hi": 18.9,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 17.0,
               "lo": 13.8,
@@ -512,10 +636,22 @@
               "hi": 23.8,
               "sig": "same"
             },
+            "Solano": {
+              "p": 18.7,
+              "lo": 14.6,
+              "hi": 22.7,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 14.1,
               "lo": 10.1,
               "hi": 18.1,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 15.0,
+              "lo": 9.9,
+              "hi": 20.0,
               "sig": "same"
             }
           }
@@ -577,6 +713,12 @@
               "hi": 20.2,
               "sig": "same"
             },
+            "Placer": {
+              "p": 22.0,
+              "lo": 16.8,
+              "hi": 27.2,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 22.2,
               "lo": 18.6,
@@ -589,10 +731,22 @@
               "hi": 30.6,
               "sig": "same"
             },
+            "Solano": {
+              "p": 28.1,
+              "lo": 23.2,
+              "hi": 32.9,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 24.9,
               "lo": 20.3,
               "hi": 29.5,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 19.7,
+              "lo": 14.1,
+              "hi": 25.2,
               "sig": "same"
             }
           }
@@ -654,6 +808,12 @@
               "hi": 14.5,
               "sig": "same"
             },
+            "Placer": {
+              "p": 13.9,
+              "lo": 9.7,
+              "hi": 18.2,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 15.7,
               "lo": 12.6,
@@ -666,10 +826,22 @@
               "hi": 20.9,
               "sig": "same"
             },
+            "Solano": {
+              "p": 18.3,
+              "lo": 14.1,
+              "hi": 22.6,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 14.9,
               "lo": 11.3,
               "hi": 18.5,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 12.2,
+              "lo": 7.6,
+              "hi": 16.8,
               "sig": "same"
             }
           }
@@ -731,6 +903,12 @@
               "hi": 20.4,
               "sig": "same"
             },
+            "Placer": {
+              "p": 22.9,
+              "lo": 17.6,
+              "hi": 28.2,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 17.9,
               "lo": 14.5,
@@ -743,11 +921,23 @@
               "hi": 27.9,
               "sig": "same"
             },
+            "Solano": {
+              "p": 24.4,
+              "lo": 19.8,
+              "hi": 29.0,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 24.9,
               "lo": 20.5,
               "hi": 29.4,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 19.1,
+              "lo": 13.7,
+              "hi": 24.5,
+              "sig": "same"
             }
           }
         },
@@ -808,6 +998,12 @@
               "hi": 32.1,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 39.7,
+              "lo": 33.4,
+              "hi": 46.0,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 35.9,
               "lo": 31.6,
@@ -820,11 +1016,23 @@
               "hi": 45.7,
               "sig": "same"
             },
+            "Solano": {
+              "p": 43.4,
+              "lo": 38.2,
+              "hi": 48.7,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 41.1,
               "lo": 35.9,
               "hi": 46.3,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 38.0,
+              "lo": 31.1,
+              "hi": 44.9,
+              "sig": "same"
             }
           }
         },
@@ -885,6 +1093,12 @@
               "hi": 38.1,
               "sig": "same"
             },
+            "Placer": {
+              "p": 37.1,
+              "lo": 30.9,
+              "hi": 43.3,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 32.6,
               "lo": 28.4,
@@ -897,11 +1111,23 @@
               "hi": 37.3,
               "sig": "same"
             },
+            "Solano": {
+              "p": 34.9,
+              "lo": 29.8,
+              "hi": 39.9,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 38.8,
               "lo": 33.6,
               "hi": 44.0,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 28.7,
+              "lo": 22.5,
+              "hi": 35.0,
+              "sig": "same"
             }
           }
         },
@@ -962,6 +1188,12 @@
               "hi": 69.6,
               "sig": "same"
             },
+            "Placer": {
+              "p": 52.0,
+              "lo": 41.8,
+              "hi": 62.2,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 47.2,
               "lo": 39.3,
@@ -974,11 +1206,23 @@
               "hi": 85.0,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 64.6,
+              "lo": 56.3,
+              "hi": 73.0,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 69.9,
               "lo": 61.4,
               "hi": 78.4,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 60.8,
+              "lo": 48.3,
+              "hi": 73.3,
+              "sig": "same"
             }
           }
         }
@@ -1044,6 +1288,12 @@
               "hi": 14.0,
               "sig": "same"
             },
+            "Placer": {
+              "p": 13.3,
+              "lo": 8.7,
+              "hi": 17.8,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 11.1,
               "lo": 8.3,
@@ -1056,10 +1306,22 @@
               "hi": 15.9,
               "sig": "same"
             },
+            "Solano": {
+              "p": 18.5,
+              "lo": 14.0,
+              "hi": 23.1,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 16.3,
               "lo": 12.3,
               "hi": 20.4,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 14.7,
+              "lo": 9.3,
+              "hi": 20.2,
               "sig": "higher"
             }
           }
@@ -1121,6 +1383,11 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 2.7,
               "lo": 1.2,
@@ -1132,10 +1399,23 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 3.2,
+              "lo": 1.4,
+              "hi": 5.1,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 3.1,
               "lo": 1.5,
               "hi": 4.7,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 3.1,
+              "lo": 0.7,
+              "hi": 5.5,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -1201,6 +1481,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 3.5,
+              "lo": 0.8,
+              "hi": 6.1,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 3.8,
               "lo": 2.1,
@@ -1212,10 +1499,23 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 3.2,
+              "lo": 1.5,
+              "hi": 4.8,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 3.7,
               "lo": 1.7,
               "hi": 5.6,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 4.0,
+              "lo": 1.2,
+              "hi": 6.8,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -1278,6 +1578,13 @@
               "hi": 96.8,
               "sig": "same"
             },
+            "Placer": {
+              "p": 95.9,
+              "lo": 93.3,
+              "hi": 98.6,
+              "caution": true,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 91.5,
               "lo": 88.9,
@@ -1290,10 +1597,22 @@
               "hi": 96.0,
               "sig": "same"
             },
+            "Solano": {
+              "p": 88.4,
+              "lo": 84.9,
+              "hi": 91.9,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 93.3,
               "lo": 90.2,
               "hi": 96.5,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 93.2,
+              "lo": 89.7,
+              "hi": 96.8,
               "sig": "same"
             }
           }
@@ -1360,6 +1679,12 @@
               "hi": 25.0,
               "sig": "same"
             },
+            "Placer": {
+              "p": 10.5,
+              "lo": 6.4,
+              "hi": 14.7,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 24.2,
               "lo": 20.3,
@@ -1372,10 +1697,22 @@
               "hi": 18.9,
               "sig": "lower"
             },
+            "Solano": {
+              "p": 23.4,
+              "lo": 18.8,
+              "hi": 28.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 22.5,
               "lo": 17.9,
               "hi": 27.2,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 14.9,
+              "lo": 10.0,
+              "hi": 19.9,
               "sig": "same"
             }
           }
@@ -1446,6 +1783,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 12.5,
+              "lo": 6.8,
+              "hi": 18.2,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 20.1,
               "lo": 15.6,
@@ -1460,10 +1804,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 19.4,
+              "lo": 14.0,
+              "hi": 24.7,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 14.7,
               "lo": 9.7,
               "hi": 19.8,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 12.9,
+              "lo": 7.4,
+              "hi": 18.4,
               "two_years": true,
               "sig": "same"
             }
@@ -1526,6 +1884,12 @@
               "hi": 38.0,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 16.3,
+              "lo": 11.4,
+              "hi": 21.3,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 52.0,
               "lo": 47.4,
@@ -1538,10 +1902,22 @@
               "hi": 49.2,
               "sig": "same"
             },
+            "Solano": {
+              "p": 34.2,
+              "lo": 29.2,
+              "hi": 39.2,
+              "sig": "lower"
+            },
             "Sonoma": {
               "p": 31.4,
               "lo": 26.3,
               "hi": 36.4,
+              "sig": "lower"
+            },
+            "Yolo": {
+              "p": 31.0,
+              "lo": 24.5,
+              "hi": 37.5,
               "sig": "lower"
             }
           }
@@ -1603,6 +1979,12 @@
               "hi": 15.0,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 10.4,
+              "lo": 6.3,
+              "hi": 14.4,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 24.9,
               "lo": 21.2,
@@ -1615,11 +1997,23 @@
               "hi": 34.7,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 16.2,
+              "lo": 12.4,
+              "hi": 19.9,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 14.4,
               "lo": 10.4,
               "hi": 18.5,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 20.3,
+              "lo": 14.4,
+              "hi": 26.1,
+              "sig": "same"
             }
           }
         },
@@ -1680,6 +2074,12 @@
               "hi": 18.9,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 10.5,
+              "lo": 6.3,
+              "hi": 14.7,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 29.7,
               "lo": 25.7,
@@ -1692,11 +2092,23 @@
               "hi": 32.2,
               "sig": "same"
             },
+            "Solano": {
+              "p": 21.0,
+              "lo": 16.9,
+              "hi": 25.1,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 15.2,
               "lo": 11.2,
               "hi": 19.2,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 21.8,
+              "lo": 15.8,
+              "hi": 27.8,
+              "sig": "same"
             }
           }
         }
@@ -1765,6 +2177,11 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 7.1,
               "lo": 4.8,
@@ -1778,11 +2195,24 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 6.5,
+              "lo": 4.0,
+              "hi": 9.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 5.6,
               "lo": 3.0,
               "hi": 8.1,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.2,
+              "lo": 0.5,
+              "hi": 4.0,
+              "caution": true,
+              "sig": "lower"
             }
           }
         },
@@ -1846,6 +2276,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 2.8,
+              "lo": 0.2,
+              "hi": 5.4,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 7.3,
               "lo": 5.0,
@@ -1859,10 +2296,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 7.0,
+              "lo": 4.3,
+              "hi": 9.7,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 6.0,
               "lo": 3.4,
               "hi": 8.6,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.7,
+              "lo": 0.7,
+              "hi": 4.8,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -1935,6 +2385,12 @@
               "hi": null,
               "two_years": true
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
             "San Bernardino": {
               "p": 5.4,
               "lo": 2.9,
@@ -1948,6 +2404,13 @@
               "hi": null,
               "two_years": true
             },
+            "Solano": {
+              "p": 5.2,
+              "lo": 2.2,
+              "hi": 8.1,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 3.3,
               "lo": 1.4,
@@ -1955,6 +2418,12 @@
               "caution": true,
               "two_years": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
             }
           }
         }
@@ -2020,6 +2489,12 @@
               "hi": 19.6,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 9.0,
+              "lo": 5.3,
+              "hi": 12.7,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 4.1,
               "lo": 2.5,
@@ -2033,11 +2508,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 7.8,
+              "lo": 4.8,
+              "hi": 10.8,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 10.3,
               "lo": 7.3,
               "hi": 13.2,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 6.3,
+              "lo": 3.3,
+              "hi": 9.3,
+              "sig": "same"
             }
           }
         },
@@ -2098,6 +2585,12 @@
               "hi": 22.0,
               "sig": "same"
             },
+            "Placer": {
+              "p": 14.9,
+              "lo": 10.3,
+              "hi": 19.6,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 16.2,
               "lo": 12.8,
@@ -2110,11 +2603,23 @@
               "hi": 22.5,
               "sig": "same"
             },
+            "Solano": {
+              "p": 17.4,
+              "lo": 13.4,
+              "hi": 21.4,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 20.1,
               "lo": 16.1,
               "hi": 24.1,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 16.4,
+              "lo": 11.4,
+              "hi": 21.5,
+              "sig": "same"
             }
           }
         },
@@ -2176,6 +2681,12 @@
               "hi": 12.9,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 5.0,
+              "lo": 2.4,
+              "hi": 7.6,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 5.4,
               "lo": 3.7,
@@ -2188,11 +2699,23 @@
               "hi": 20.6,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 5.4,
+              "lo": 3.4,
+              "hi": 7.4,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 9.1,
               "lo": 5.8,
               "hi": 12.3,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 6.9,
+              "lo": 3.4,
+              "hi": 10.4,
+              "sig": "same"
             }
           }
         },
@@ -2254,6 +2777,12 @@
               "hi": 13.1,
               "sig": "same"
             },
+            "Placer": {
+              "p": 6.6,
+              "lo": 3.6,
+              "hi": 9.5,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 5.1,
               "lo": 3.2,
@@ -2266,10 +2795,22 @@
               "hi": 25.6,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 10.8,
+              "lo": 7.5,
+              "hi": 14.1,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 9.4,
               "lo": 6.2,
               "hi": 12.7,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 6.1,
+              "lo": 3.0,
+              "hi": 9.2,
               "sig": "same"
             }
           }
@@ -2330,6 +2871,13 @@
               "hi": 9.2,
               "sig": "same"
             },
+            "Placer": {
+              "p": 2.4,
+              "lo": 0.7,
+              "hi": 4.0,
+              "caution": true,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 6.9,
               "lo": 4.5,
@@ -2342,10 +2890,22 @@
               "hi": 13.6,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 7.3,
+              "lo": 4.6,
+              "hi": 10.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 6.0,
               "lo": 3.4,
               "hi": 8.6,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 6.9,
+              "lo": 3.4,
+              "hi": 10.4,
               "sig": "same"
             }
           }
@@ -2406,6 +2966,11 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 1.4,
               "lo": 0.6,
@@ -2419,7 +2984,19 @@
               "hi": 8.8,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 2.2,
+              "lo": 0.8,
+              "hi": 3.6,
+              "caution": true,
+              "sig": "same"
+            },
             "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Yolo": {
               "p": null,
               "lo": null,
               "hi": null
@@ -2484,6 +3061,11 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 2.9,
               "lo": 1.4,
@@ -2496,10 +3078,23 @@
               "hi": 9.7,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 3.6,
+              "lo": 1.8,
+              "hi": 5.5,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 2.8,
               "lo": 0.7,
               "hi": 4.9,
+              "caution": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.1,
+              "lo": 0.3,
+              "hi": 4.0,
               "caution": true,
               "sig": "same"
             }
@@ -2568,6 +3163,13 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": 1.6,
+              "lo": 0.1,
+              "hi": 3.0,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 3.4,
               "lo": 2.1,
@@ -2579,7 +3181,19 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 1.4,
+              "lo": 0.3,
+              "hi": 2.5,
+              "caution": true,
+              "sig": "same"
+            },
             "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Yolo": {
               "p": null,
               "lo": null,
               "hi": null
@@ -2655,6 +3269,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 5.6,
+              "lo": 2.5,
+              "hi": 8.7,
+              "two_years": true,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 15.2,
               "lo": 11.0,
@@ -2669,12 +3290,27 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 13.0,
+              "lo": 8.8,
+              "hi": 17.2,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 11.3,
               "lo": 6.3,
               "hi": 16.3,
               "two_years": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.9,
+              "lo": 1.1,
+              "hi": 4.7,
+              "caution": true,
+              "two_years": true,
+              "sig": "lower"
             }
           }
         }
@@ -2749,6 +3385,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 83.2,
+              "lo": 77.6,
+              "hi": 88.8,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 81.4,
               "lo": 77.3,
@@ -2763,10 +3406,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 81.8,
+              "lo": 77.3,
+              "hi": 86.4,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 84.7,
               "lo": 79.3,
               "hi": 90.0,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 82.6,
+              "lo": 76.2,
+              "hi": 89.1,
               "two_years": true,
               "sig": "same"
             }
@@ -2838,6 +3495,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 29.0,
+              "lo": 21.7,
+              "hi": 36.3,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 30.8,
               "lo": 25.7,
@@ -2852,12 +3516,26 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 23.5,
+              "lo": 18.1,
+              "hi": 28.9,
+              "two_years": true,
+              "sig": "lower"
+            },
             "Sonoma": {
               "p": 25.3,
               "lo": 19.9,
               "hi": 30.8,
               "two_years": true,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 25.5,
+              "lo": 18.2,
+              "hi": 32.8,
+              "two_years": true,
+              "sig": "same"
             }
           }
         },
@@ -2927,6 +3605,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 26.7,
+              "lo": 19.6,
+              "hi": 33.8,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 23.2,
               "lo": 18.5,
@@ -2941,10 +3626,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 23.5,
+              "lo": 18.2,
+              "hi": 28.9,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 22.7,
               "lo": 17.1,
               "hi": 28.4,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 26.3,
+              "lo": 17.7,
+              "hi": 34.9,
               "two_years": true,
               "sig": "same"
             }
@@ -3016,6 +3715,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 27.5,
+              "lo": 20.2,
+              "hi": 34.9,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 27.4,
               "lo": 22.4,
@@ -3030,12 +3736,26 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 34.8,
+              "lo": 28.2,
+              "hi": 41.3,
+              "two_years": true,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 36.6,
               "lo": 30.4,
               "hi": 42.8,
               "two_years": true,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 30.8,
+              "lo": 23.2,
+              "hi": 38.4,
+              "two_years": true,
+              "sig": "same"
             }
           }
         }
@@ -3101,6 +3821,12 @@
               "hi": 35.6,
               "sig": "same"
             },
+            "Placer": {
+              "p": 18.8,
+              "lo": 14.2,
+              "hi": 23.5,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 27.6,
               "lo": 23.7,
@@ -3113,10 +3839,22 @@
               "hi": 41.9,
               "sig": "same"
             },
+            "Solano": {
+              "p": 32.1,
+              "lo": 27.1,
+              "hi": 37.1,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 28.2,
               "lo": 23.4,
               "hi": 33.0,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 32.2,
+              "lo": 25.0,
+              "hi": 39.5,
               "sig": "same"
             }
           }
@@ -3178,6 +3916,12 @@
               "hi": 95.4,
               "sig": "same"
             },
+            "Placer": {
+              "p": 90.4,
+              "lo": 86.6,
+              "hi": 94.2,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 84.6,
               "lo": 81.5,
@@ -3190,10 +3934,22 @@
               "hi": 93.7,
               "sig": "same"
             },
+            "Solano": {
+              "p": 86.7,
+              "lo": 83.3,
+              "hi": 90.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 90.2,
               "lo": 87.2,
               "hi": 93.3,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 90.0,
+              "lo": 85.4,
+              "hi": 94.7,
               "sig": "same"
             }
           }
@@ -3261,6 +4017,12 @@
               "hi": 96.5,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 93.3,
+              "lo": 90.4,
+              "hi": 96.2,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 81.8,
               "lo": 78.4,
@@ -3273,10 +4035,22 @@
               "hi": 91.6,
               "sig": "same"
             },
+            "Solano": {
+              "p": 87.2,
+              "lo": 83.7,
+              "hi": 90.8,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 88.4,
               "lo": 84.9,
               "hi": 91.9,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 89.4,
+              "lo": 85.2,
+              "hi": 93.6,
               "sig": "same"
             }
           }
@@ -3341,6 +4115,12 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 96.2,
+              "lo": 94.0,
+              "hi": 98.4,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 88.9,
               "lo": 86.1,
@@ -3353,10 +4133,23 @@
               "hi": 97.8,
               "sig": "same"
             },
+            "Solano": {
+              "p": 92.5,
+              "lo": 89.7,
+              "hi": 95.4,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 94.3,
               "lo": 91.9,
               "hi": 96.8,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 95.3,
+              "lo": 92.4,
+              "hi": 98.2,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -3418,6 +4211,12 @@
               "hi": 87.2,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 86.5,
+              "lo": 81.2,
+              "hi": 91.8,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 62.3,
               "lo": 57.3,
@@ -3430,11 +4229,23 @@
               "hi": 77.7,
               "sig": "same"
             },
+            "Solano": {
+              "p": 75.4,
+              "lo": 70.1,
+              "hi": 80.7,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 78.6,
               "lo": 73.1,
               "hi": 84.1,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 78.6,
+              "lo": 71.9,
+              "hi": 85.2,
+              "sig": "same"
             }
           }
         },
@@ -3497,6 +4308,13 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": 97.3,
+              "lo": 95.5,
+              "hi": 99.1,
+              "caution": true,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 91.1,
               "lo": 88.5,
@@ -3509,11 +4327,24 @@
               "hi": 98.1,
               "sig": "same"
             },
+            "Solano": {
+              "p": 93.4,
+              "lo": 90.7,
+              "hi": 96.2,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 97.1,
               "lo": 95.6,
               "hi": 98.7,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 95.8,
+              "lo": 93.1,
+              "hi": 98.6,
+              "caution": true,
+              "sig": "same"
             }
           }
         },
@@ -3574,6 +4405,12 @@
               "hi": 57.0,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 53.0,
+              "lo": 46.4,
+              "hi": 59.6,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 40.2,
               "lo": 35.7,
@@ -3586,10 +4423,22 @@
               "hi": 62.2,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 49.6,
+              "lo": 44.2,
+              "hi": 55.1,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 52.8,
               "lo": 47.3,
               "hi": 58.2,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 51.1,
+              "lo": 43.7,
+              "hi": 58.5,
               "sig": "higher"
             }
           }
@@ -3651,6 +4500,12 @@
               "hi": 65.5,
               "sig": "same"
             },
+            "Placer": {
+              "p": 63.2,
+              "lo": 56.8,
+              "hi": 69.5,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 49.8,
               "lo": 45.3,
@@ -3663,10 +4518,22 @@
               "hi": 72.7,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 60.4,
+              "lo": 55.0,
+              "hi": 65.7,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 65.5,
               "lo": 60.3,
               "hi": 70.7,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 67.6,
+              "lo": 60.9,
+              "hi": 74.3,
               "sig": "higher"
             }
           }
@@ -3728,6 +4595,12 @@
               "hi": 40.5,
               "sig": "same"
             },
+            "Placer": {
+              "p": 47.1,
+              "lo": 39.5,
+              "hi": 54.8,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 27.0,
               "lo": 22.4,
@@ -3740,11 +4613,23 @@
               "hi": 53.6,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 40.6,
+              "lo": 34.5,
+              "hi": 46.8,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 39.4,
               "lo": 33.2,
               "hi": 45.6,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 38.7,
+              "lo": 29.8,
+              "hi": 47.7,
+              "sig": "same"
             }
           }
         },
@@ -3805,6 +4690,12 @@
               "hi": 71.9,
               "sig": "same"
             },
+            "Placer": {
+              "p": 69.0,
+              "lo": 62.9,
+              "hi": 75.1,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 58.3,
               "lo": 53.9,
@@ -3817,10 +4708,22 @@
               "hi": 81.6,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 64.3,
+              "lo": 59.1,
+              "hi": 69.4,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 75.7,
               "lo": 71.2,
               "hi": 80.2,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 74.6,
+              "lo": 68.6,
+              "hi": 80.6,
               "sig": "higher"
             }
           }
@@ -3884,6 +4787,12 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 93.9,
+              "lo": 91.1,
+              "hi": 96.8,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 90.6,
               "lo": 87.9,
@@ -3896,10 +4805,23 @@
               "hi": 97.7,
               "sig": "same"
             },
+            "Solano": {
+              "p": 92.5,
+              "lo": 89.6,
+              "hi": 95.5,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 94.7,
               "lo": 92.3,
               "hi": 97.2,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 95.1,
+              "lo": 92.0,
+              "hi": 98.2,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -3968,6 +4890,12 @@
               "hi": 92.5,
               "sig": "same"
             },
+            "Placer": {
+              "p": 91.4,
+              "lo": 87.7,
+              "hi": 95.0,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 84.4,
               "lo": 81.1,
@@ -3980,11 +4908,23 @@
               "hi": 92.3,
               "sig": "same"
             },
+            "Solano": {
+              "p": 86.0,
+              "lo": 82.5,
+              "hi": 89.5,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 91.7,
               "lo": 88.8,
               "hi": 94.6,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 91.6,
+              "lo": 88.4,
+              "hi": 94.9,
+              "sig": "same"
             }
           }
         },
@@ -4046,6 +4986,12 @@
               "hi": 96.5,
               "sig": "same"
             },
+            "Placer": {
+              "p": 90.1,
+              "lo": 85.8,
+              "hi": 94.3,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 88.7,
               "lo": 85.8,
@@ -4058,11 +5004,23 @@
               "hi": 95.3,
               "sig": "same"
             },
+            "Solano": {
+              "p": 93.4,
+              "lo": 91.2,
+              "hi": 95.6,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 93.6,
               "lo": 91.1,
               "hi": 96.0,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 94.1,
+              "lo": 91.0,
+              "hi": 97.2,
+              "sig": "same"
             }
           }
         },
@@ -4123,6 +5081,12 @@
               "hi": 74.2,
               "sig": "same"
             },
+            "Placer": {
+              "p": 63.3,
+              "lo": 57.0,
+              "hi": 69.6,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 49.7,
               "lo": 45.3,
@@ -4135,10 +5099,22 @@
               "hi": 50.1,
               "sig": "lower"
             },
+            "Solano": {
+              "p": 67.0,
+              "lo": 62.1,
+              "hi": 71.9,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 74.3,
               "lo": 69.5,
               "hi": 79.1,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 74.6,
+              "lo": 68.6,
+              "hi": 80.7,
               "sig": "higher"
             }
           }
@@ -4200,6 +5176,12 @@
               "hi": 86.9,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 69.7,
+              "lo": 63.7,
+              "hi": 75.7,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 54.7,
               "lo": 50.3,
@@ -4212,10 +5194,22 @@
               "hi": 59.3,
               "sig": "lower"
             },
+            "Solano": {
+              "p": 77.1,
+              "lo": 72.6,
+              "hi": 81.7,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 80.2,
               "lo": 75.8,
               "hi": 84.6,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 82.6,
+              "lo": 77.6,
+              "hi": 87.5,
               "sig": "higher"
             }
           }
@@ -4277,6 +5271,12 @@
               "hi": 58.8,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 60.5,
+              "lo": 54.2,
+              "hi": 66.8,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 32.3,
               "lo": 28.1,
@@ -4289,10 +5289,22 @@
               "hi": 54.7,
               "sig": "same"
             },
+            "Solano": {
+              "p": 44.7,
+              "lo": 39.4,
+              "hi": 50.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 58.8,
               "lo": 53.5,
               "hi": 64.1,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 49.5,
+              "lo": 42.3,
+              "hi": 56.7,
               "sig": "higher"
             }
           }
@@ -4359,6 +5371,12 @@
               "hi": 52.8,
               "sig": "same"
             },
+            "Placer": {
+              "p": 24.1,
+              "lo": 18.3,
+              "hi": 29.8,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 56.3,
               "lo": 51.8,
@@ -4371,10 +5389,22 @@
               "hi": 62.2,
               "sig": "same"
             },
+            "Solano": {
+              "p": 41.7,
+              "lo": 36.5,
+              "hi": 46.9,
+              "sig": "lower"
+            },
             "Sonoma": {
               "p": 44.6,
               "lo": 39.2,
               "hi": 50.0,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 43.0,
+              "lo": 35.8,
+              "hi": 50.2,
               "sig": "same"
             }
           }
@@ -4434,6 +5464,13 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": 3.9,
+              "lo": 1.2,
+              "hi": 6.6,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 4.2,
               "lo": 2.5,
@@ -4445,12 +5482,23 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 8.9,
+              "lo": 5.8,
+              "hi": 11.9,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 1.6,
               "lo": 0.2,
               "hi": 3.0,
               "caution": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": null,
+              "lo": null,
+              "hi": null
             }
           }
         },
@@ -4511,6 +5559,12 @@
               "hi": 61.4,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 70.7,
+              "lo": 64.7,
+              "hi": 76.8,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 33.9,
               "lo": 29.6,
@@ -4523,11 +5577,23 @@
               "hi": 48.6,
               "sig": "same"
             },
+            "Solano": {
+              "p": 45.1,
+              "lo": 39.7,
+              "hi": 50.4,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 50.5,
               "lo": 45.2,
               "hi": 55.8,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": 54.4,
+              "lo": 47.1,
+              "hi": 61.7,
+              "sig": "higher"
             }
           }
         },
@@ -4587,6 +5653,13 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": 1.3,
+              "lo": 0.1,
+              "hi": 2.4,
+              "caution": true,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 5.5,
               "lo": 3.3,
@@ -4600,12 +5673,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 4.4,
+              "lo": 2.1,
+              "hi": 6.7,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 3.3,
               "lo": 1.2,
               "hi": 5.4,
               "caution": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": null,
+              "lo": null,
+              "hi": null
             }
           }
         },
@@ -4666,6 +5750,12 @@
               "hi": 45.7,
               "sig": "same"
             },
+            "Placer": {
+              "p": 21.9,
+              "lo": 16.4,
+              "hi": 27.4,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 54.7,
               "lo": 50.3,
@@ -4678,11 +5768,23 @@
               "hi": 59.9,
               "sig": "same"
             },
+            "Solano": {
+              "p": 37.1,
+              "lo": 32.0,
+              "hi": 42.1,
+              "sig": "lower"
+            },
             "Sonoma": {
               "p": 38.0,
               "lo": 32.7,
               "hi": 43.3,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 38.3,
+              "lo": 31.4,
+              "hi": 45.2,
+              "sig": "same"
             }
           }
         },
@@ -4741,6 +5843,13 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": 4.5,
+              "lo": 1.6,
+              "hi": 7.4,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 4.2,
               "lo": 2.5,
@@ -4752,9 +5861,22 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 8.8,
+              "lo": 5.9,
+              "hi": 11.8,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 2.5,
               "lo": 0.6,
+              "hi": 4.3,
+              "caution": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.3,
+              "lo": 0.3,
               "hi": 4.3,
               "caution": true,
               "sig": "same"
@@ -4818,6 +5940,12 @@
               "hi": 64.6,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 70.9,
+              "lo": 64.9,
+              "hi": 76.9,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 34.7,
               "lo": 30.4,
@@ -4830,10 +5958,22 @@
               "hi": 51.1,
               "sig": "same"
             },
+            "Solano": {
+              "p": 47.8,
+              "lo": 42.4,
+              "hi": 53.1,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 53.6,
               "lo": 48.2,
               "hi": 58.9,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 56.7,
+              "lo": 49.6,
+              "hi": 63.8,
               "sig": "higher"
             }
           }
@@ -4898,6 +6038,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 2.6,
+              "lo": 0.6,
+              "hi": 4.7,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 6.4,
               "lo": 4.1,
@@ -4911,10 +6058,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 6.3,
+              "lo": 3.7,
+              "hi": 9.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 6.0,
               "lo": 3.4,
               "hi": 8.5,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.7,
+              "lo": 0.6,
+              "hi": 4.8,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -4977,6 +6137,12 @@
               "hi": 12.4,
               "sig": "same"
             },
+            "Placer": {
+              "p": 5.3,
+              "lo": 2.3,
+              "hi": 8.3,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 13.8,
               "lo": 10.8,
@@ -4989,10 +6155,22 @@
               "hi": 14.6,
               "sig": "same"
             },
+            "Solano": {
+              "p": 8.3,
+              "lo": 5.5,
+              "hi": 11.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 9.9,
               "lo": 6.6,
               "hi": 13.2,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 6.3,
+              "lo": 3.2,
+              "hi": 9.5,
               "sig": "same"
             }
           }
@@ -5054,6 +6232,12 @@
               "hi": 47.9,
               "sig": "same"
             },
+            "Placer": {
+              "p": 24.1,
+              "lo": 18.5,
+              "hi": 29.8,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 58.4,
               "lo": 54.0,
@@ -5066,11 +6250,23 @@
               "hi": 62.1,
               "sig": "same"
             },
+            "Solano": {
+              "p": 40.2,
+              "lo": 35.1,
+              "hi": 45.3,
+              "sig": "lower"
+            },
             "Sonoma": {
               "p": 40.5,
               "lo": 35.3,
               "hi": 45.8,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 41.9,
+              "lo": 34.9,
+              "hi": 49.0,
+              "sig": "same"
             }
           }
         },
@@ -5132,6 +6328,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 4.0,
+              "lo": 1.3,
+              "hi": 6.6,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 4.7,
               "lo": 2.9,
@@ -5143,10 +6346,23 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 8.1,
+              "lo": 5.2,
+              "hi": 11.0,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 3.4,
               "lo": 1.2,
               "hi": 5.5,
+              "caution": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 1.8,
+              "lo": 0.2,
+              "hi": 3.5,
               "caution": true,
               "sig": "same"
             }
@@ -5209,6 +6425,12 @@
               "hi": 63.7,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 71.8,
+              "lo": 65.8,
+              "hi": 77.7,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 34.9,
               "lo": 30.6,
@@ -5221,10 +6443,22 @@
               "hi": 51.0,
               "sig": "same"
             },
+            "Solano": {
+              "p": 50.5,
+              "lo": 45.2,
+              "hi": 55.8,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 55.0,
               "lo": 49.8,
               "hi": 60.3,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 56.2,
+              "lo": 49.1,
+              "hi": 63.4,
               "sig": "higher"
             }
           }
@@ -5284,6 +6518,11 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 1.9,
               "lo": 0.8,
@@ -5295,7 +6534,17 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Yolo": {
               "p": null,
               "lo": null,
               "hi": null
@@ -5359,6 +6608,12 @@
               "hi": 31.7,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 18.6,
+              "lo": 13.6,
+              "hi": 23.7,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 46.7,
               "lo": 42.2,
@@ -5371,11 +6626,23 @@
               "hi": 50.1,
               "sig": "same"
             },
+            "Solano": {
+              "p": 33.0,
+              "lo": 28.2,
+              "hi": 37.8,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 30.5,
               "lo": 25.5,
               "hi": 35.5,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 35.7,
+              "lo": 28.9,
+              "hi": 42.6,
+              "sig": "same"
             }
           }
         },
@@ -5437,6 +6704,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 3.3,
+              "lo": 0.9,
+              "hi": 5.7,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 5.5,
               "lo": 3.5,
@@ -5450,10 +6724,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 8.5,
+              "lo": 5.6,
+              "hi": 11.4,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 3.5,
               "lo": 1.3,
               "hi": 5.7,
+              "caution": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 1.9,
+              "lo": 0.2,
+              "hi": 3.6,
               "caution": true,
               "sig": "same"
             }
@@ -5516,6 +6803,12 @@
               "hi": 67.6,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 71.8,
+              "lo": 65.9,
+              "hi": 77.8,
+              "sig": "higher"
+            },
             "San Bernardino": {
               "p": 37.4,
               "lo": 33.0,
@@ -5528,10 +6821,22 @@
               "hi": 54.9,
               "sig": "same"
             },
+            "Solano": {
+              "p": 52.1,
+              "lo": 46.8,
+              "hi": 57.3,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 56.3,
               "lo": 51.0,
               "hi": 61.5,
+              "sig": "higher"
+            },
+            "Yolo": {
+              "p": 58.6,
+              "lo": 51.6,
+              "hi": 65.6,
               "sig": "higher"
             }
           }
@@ -5593,6 +6898,12 @@
               "hi": 17.3,
               "sig": "same"
             },
+            "Placer": {
+              "p": 6.2,
+              "lo": 2.6,
+              "hi": 9.8,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 10.5,
               "lo": 7.8,
@@ -5605,11 +6916,23 @@
               "hi": 13.6,
               "sig": "same"
             },
+            "Solano": {
+              "p": 6.5,
+              "lo": 3.8,
+              "hi": 9.1,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 9.7,
               "lo": 6.5,
               "hi": 12.9,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": 3.8,
+              "lo": 1.7,
+              "hi": 5.8,
+              "sig": "lower"
             }
           }
         }
@@ -5684,6 +7007,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 15.2,
+              "lo": 9.0,
+              "hi": 21.4,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 23.7,
               "lo": 19.1,
@@ -5698,12 +7028,26 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 16.2,
+              "lo": 11.8,
+              "hi": 20.5,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 20.3,
               "lo": 15.1,
               "hi": 25.5,
               "two_years": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": 11.3,
+              "lo": 6.1,
+              "hi": 16.5,
+              "two_years": true,
+              "sig": "lower"
             }
           }
         },
@@ -5771,6 +7115,12 @@
               "hi": null,
               "two_years": true
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
+            },
             "San Bernardino": {
               "p": 2.2,
               "lo": 1.0,
@@ -5784,6 +7134,14 @@
               "hi": null,
               "two_years": true
             },
+            "Solano": {
+              "p": 4.5,
+              "lo": 1.8,
+              "hi": 7.3,
+              "caution": true,
+              "two_years": true,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 2.5,
               "lo": 0.3,
@@ -5791,6 +7149,12 @@
               "caution": true,
               "two_years": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
             }
           }
         },
@@ -5861,6 +7225,14 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 2.6,
+              "lo": 0.6,
+              "hi": 4.6,
+              "caution": true,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 5.7,
               "lo": 3.1,
@@ -5874,12 +7246,25 @@
               "hi": null,
               "two_years": true
             },
+            "Solano": {
+              "p": 4.7,
+              "lo": 2.0,
+              "hi": 7.5,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 4.3,
               "lo": 1.9,
               "hi": 6.7,
               "two_years": true,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": null,
+              "lo": null,
+              "hi": null,
+              "two_years": true
             }
           }
         },
@@ -5949,6 +7334,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 18.8,
+              "lo": 12.1,
+              "hi": 25.5,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 21.0,
               "lo": 16.6,
@@ -5963,10 +7355,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 15.6,
+              "lo": 11.0,
+              "hi": 20.3,
+              "two_years": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 18.2,
               "lo": 12.6,
               "hi": 23.7,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 13.0,
+              "lo": 7.1,
+              "hi": 18.8,
               "two_years": true,
               "sig": "same"
             }
@@ -6039,6 +7445,13 @@
               "two_years": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 12.2,
+              "lo": 7.2,
+              "hi": 17.2,
+              "two_years": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 21.2,
               "lo": 16.6,
@@ -6053,10 +7466,24 @@
               "two_years": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 9.3,
+              "lo": 5.3,
+              "hi": 13.3,
+              "two_years": true,
+              "sig": "lower"
+            },
             "Sonoma": {
               "p": 12.9,
               "lo": 8.2,
               "hi": 17.6,
+              "two_years": true,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 11.3,
+              "lo": 6.2,
+              "hi": 16.4,
               "two_years": true,
               "sig": "same"
             }
@@ -6122,6 +7549,13 @@
               "caution": true,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 4.6,
+              "lo": 1.5,
+              "hi": 7.8,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 7.9,
               "lo": 5.5,
@@ -6135,10 +7569,22 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 7.2,
+              "lo": 4.6,
+              "hi": 9.9,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 6.6,
               "lo": 3.5,
               "hi": 9.8,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 3.9,
+              "lo": 1.7,
+              "hi": 6.1,
               "sig": "same"
             }
           }
@@ -6200,6 +7646,12 @@
               "hi": 15.0,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 9.1,
+              "lo": 5.3,
+              "hi": 12.8,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 23.0,
               "lo": 19.2,
@@ -6212,10 +7664,22 @@
               "hi": 23.1,
               "sig": "same"
             },
+            "Solano": {
+              "p": 14.1,
+              "lo": 10.7,
+              "hi": 17.4,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 17.4,
               "lo": 13.2,
               "hi": 21.6,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 11.9,
+              "lo": 7.4,
+              "hi": 16.3,
               "sig": "same"
             }
           }
@@ -6281,6 +7745,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 3.6,
+              "lo": 1.1,
+              "hi": 6.2,
+              "caution": true,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 2.2,
               "lo": 1.1,
@@ -6294,12 +7765,26 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 3.3,
+              "lo": 1.1,
+              "hi": 5.4,
+              "caution": true,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 2.0,
               "lo": 0.7,
               "hi": 3.2,
               "caution": true,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 3.6,
+              "lo": 0.6,
+              "hi": 6.5,
+              "caution": true,
+              "sig": "same"
             }
           }
         },
@@ -6364,6 +7849,11 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 4.2,
               "lo": 2.6,
@@ -6377,10 +7867,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 4.1,
+              "lo": 2.3,
+              "hi": 5.9,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 5.0,
               "lo": 2.1,
               "hi": 7.8,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 3.2,
+              "lo": 1.1,
+              "hi": 5.3,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -6446,6 +7949,13 @@
               "caution": true,
               "sig": "same"
             },
+            "Placer": {
+              "p": 1.9,
+              "lo": 0.2,
+              "hi": 3.7,
+              "caution": true,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 6.4,
               "lo": 4.3,
@@ -6459,10 +7969,23 @@
               "caution": true,
               "sig": "lower"
             },
+            "Solano": {
+              "p": 6.2,
+              "lo": 3.8,
+              "hi": 8.5,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 6.4,
               "lo": 3.6,
               "hi": 9.2,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 2.8,
+              "lo": 1.0,
+              "hi": 4.7,
+              "caution": true,
               "sig": "same"
             }
           }
@@ -6524,6 +8047,12 @@
               "hi": 31.8,
               "sig": "same"
             },
+            "Placer": {
+              "p": 22.3,
+              "lo": 16.9,
+              "hi": 27.8,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 24.9,
               "lo": 21.0,
@@ -6536,11 +8065,23 @@
               "hi": 29.4,
               "sig": "same"
             },
+            "Solano": {
+              "p": 19.8,
+              "lo": 15.6,
+              "hi": 24.0,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 18.0,
               "lo": 14.1,
               "hi": 22.0,
               "sig": "same"
+            },
+            "Yolo": {
+              "p": 13.6,
+              "lo": 9.1,
+              "hi": 18.0,
+              "sig": "lower"
             }
           }
         },
@@ -6601,6 +8142,12 @@
               "hi": 30.9,
               "sig": "higher"
             },
+            "Placer": {
+              "p": 13.1,
+              "lo": 8.9,
+              "hi": 17.3,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 23.0,
               "lo": 19.2,
@@ -6613,10 +8160,22 @@
               "hi": 21.1,
               "sig": "same"
             },
+            "Solano": {
+              "p": 14.5,
+              "lo": 10.9,
+              "hi": 18.2,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 16.6,
               "lo": 12.4,
               "hi": 20.9,
+              "sig": "same"
+            },
+            "Yolo": {
+              "p": 15.3,
+              "lo": 10.4,
+              "hi": 20.2,
               "sig": "same"
             }
           }
@@ -6677,6 +8236,11 @@
               "lo": null,
               "hi": null
             },
+            "Placer": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
             "San Bernardino": {
               "p": 1.9,
               "lo": 0.8,
@@ -6688,7 +8252,19 @@
               "lo": null,
               "hi": null
             },
+            "Solano": {
+              "p": 2.9,
+              "lo": 1.0,
+              "hi": 4.9,
+              "caution": true,
+              "sig": "higher"
+            },
             "Sonoma": {
+              "p": null,
+              "lo": null,
+              "hi": null
+            },
+            "Yolo": {
               "p": null,
               "lo": null,
               "hi": null
@@ -6752,6 +8328,12 @@
               "hi": 11.4,
               "sig": "same"
             },
+            "Placer": {
+              "p": 5.4,
+              "lo": 2.3,
+              "hi": 8.4,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 7.5,
               "lo": 5.1,
@@ -6764,11 +8346,23 @@
               "hi": 18.4,
               "sig": "higher"
             },
+            "Solano": {
+              "p": 11.4,
+              "lo": 7.9,
+              "hi": 14.9,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 10.6,
               "lo": 7.2,
               "hi": 13.9,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 6.0,
+              "lo": 3.0,
+              "hi": 9.0,
+              "sig": "same"
             }
           }
         }
@@ -6834,6 +8428,12 @@
               "hi": 31.7,
               "sig": "same"
             },
+            "Placer": {
+              "p": 24.2,
+              "lo": 18.6,
+              "hi": 29.9,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 26.1,
               "lo": 22.1,
@@ -6846,11 +8446,23 @@
               "hi": 27.2,
               "sig": "same"
             },
+            "Solano": {
+              "p": 26.5,
+              "lo": 21.7,
+              "hi": 31.3,
+              "sig": "same"
+            },
             "Sonoma": {
               "p": 28.3,
               "lo": 23.3,
               "hi": 33.4,
               "sig": "higher"
+            },
+            "Yolo": {
+              "p": 20.4,
+              "lo": 14.9,
+              "hi": 25.8,
+              "sig": "same"
             }
           }
         },
@@ -6912,6 +8524,12 @@
               "caution": true,
               "sig": "lower"
             },
+            "Placer": {
+              "p": 8.8,
+              "lo": 5.3,
+              "hi": 12.3,
+              "sig": "same"
+            },
             "San Bernardino": {
               "p": 15.5,
               "lo": 12.5,
@@ -6925,11 +8543,23 @@
               "caution": true,
               "sig": "same"
             },
+            "Solano": {
+              "p": 17.7,
+              "lo": 13.9,
+              "hi": 21.6,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 7.0,
               "lo": 4.5,
               "hi": 9.5,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 9.6,
+              "lo": 5.3,
+              "hi": 13.9,
+              "sig": "same"
             }
           }
         },
@@ -6990,6 +8620,12 @@
               "hi": 35.6,
               "sig": "same"
             },
+            "Placer": {
+              "p": 21.2,
+              "lo": 15.7,
+              "hi": 26.8,
+              "sig": "lower"
+            },
             "San Bernardino": {
               "p": 37.1,
               "lo": 32.8,
@@ -7002,11 +8638,23 @@
               "hi": 21.4,
               "sig": "lower"
             },
+            "Solano": {
+              "p": 42.4,
+              "lo": 37.2,
+              "hi": 47.6,
+              "sig": "higher"
+            },
             "Sonoma": {
               "p": 25.0,
               "lo": 20.5,
               "hi": 29.4,
               "sig": "lower"
+            },
+            "Yolo": {
+              "p": 29.0,
+              "lo": 21.9,
+              "hi": 36.0,
+              "sig": "same"
             }
           }
         }

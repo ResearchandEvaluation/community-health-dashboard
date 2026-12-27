@@ -19,18 +19,26 @@
         "Trinity": 34.0,
         "Siskiyou": 49.6,
         "Sierra": 33.0,
+        "Lassen": 47.2,
+        "Modoc": 31.4,
+        "Plumas": 26.0,
+        "Nevada": 43.6,
         "Los Angeles": 22.9,
         "San Bernardino": 26.1,
         "Sonoma": 27.9,
         "Marin": 23.0,
         "Sutter": 31.7,
         "Napa": 18.2,
+        "Yolo": 18.7,
+        "Solano": 29.6,
+        "Placer": 19.8,
+        "Yuba": 42.9,
         "Alameda": 20.0
       },
       "california": 27.3,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "Published age-adjusted death rate from the California Department of Public Health (CDPH) County Health Status Profiles 2025, drug overdose deaths by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Trinity, Sierra. California value is the statewide rate published in the same CDPH table. Trend shows the same published rate from the 2023 to 2025 editions, covering the periods 2019 to 2021 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Earlier editions (2021, 2022) published this table as Drug Induced Deaths, a different definition, so those periods are left out of the trend. Rates flagged unreliable in earlier periods: 2019 to 2021: Colusa, Trinity, Sierra; 2020 to 2022: Colusa, Trinity, Sierra.",
+      "note": "Published age-adjusted death rate from the California Department of Public Health (CDPH) County Health Status Profiles 2025, drug overdose deaths by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Trinity, Sierra, Modoc, Plumas. California value is the statewide rate published in the same CDPH table. Trend shows the same published rate from the 2023 to 2025 editions, covering the periods 2019 to 2021 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Earlier editions (2021, 2022) published this table as Drug Induced Deaths, a different definition, so those periods are left out of the trend. Rates flagged unreliable in earlier periods: 2019 to 2021: Colusa, Trinity, Sierra, Modoc, Plumas; 2020 to 2022: Colusa, Trinity, Sierra, Modoc, Plumas.",
       "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
       "trend": {
         "periods": [
@@ -99,6 +107,26 @@
             5.6,
             33.0
           ],
+          "Lassen": [
+            33.0,
+            37.2,
+            47.2
+          ],
+          "Modoc": [
+            24.6,
+            26.8,
+            31.4
+          ],
+          "Plumas": [
+            26.5,
+            27.2,
+            26.0
+          ],
+          "Nevada": [
+            35.8,
+            40.3,
+            43.6
+          ],
           "Los Angeles": [
             17.9,
             21.8,
@@ -128,6 +156,26 @@
             13.2,
             17.5,
             18.2
+          ],
+          "Yolo": [
+            14.3,
+            16.8,
+            18.7
+          ],
+          "Solano": [
+            20.9,
+            25.5,
+            29.6
+          ],
+          "Placer": [
+            17.1,
+            19.0,
+            19.8
+          ],
+          "Yuba": [
+            23.7,
+            35.2,
+            42.9
           ],
           "Alameda": [
             16.9,

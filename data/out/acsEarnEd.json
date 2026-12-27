@@ -25,7 +25,15 @@
         "Marin": 31847.0,
         "Sutter": 33271.0,
         "Napa": 41634.0,
-        "Alameda": 35494.0
+        "Alameda": 35494.0,
+        "Lassen": 34468.0,
+        "Modoc": 38777.0,
+        "Nevada": 36631.0,
+        "Placer": 36526.0,
+        "Plumas": null,
+        "Solano": 36573.0,
+        "Yolo": 36023.0,
+        "Yuba": 38516.0
       },
       "california": 32480.0,
       "california_source": "published",
@@ -51,7 +59,15 @@
         "Marin": 4145.0,
         "Sutter": 2052.0,
         "Napa": 2514.0,
-        "Alameda": 875.0
+        "Alameda": 875.0,
+        "Lassen": 7596.0,
+        "Modoc": 9567.0,
+        "Nevada": 2967.0,
+        "Placer": 1998.0,
+        "Plumas": null,
+        "Solano": 2369.0,
+        "Yolo": 2849.0,
+        "Yuba": 5467.0
       }
     },
     {
@@ -78,7 +94,15 @@
         "Marin": 46384.0,
         "Sutter": 38858.0,
         "Napa": 46003.0,
-        "Alameda": 44606.0
+        "Alameda": 44606.0,
+        "Lassen": 47070.0,
+        "Modoc": 37034.0,
+        "Nevada": 42918.0,
+        "Placer": 47856.0,
+        "Plumas": 35739.0,
+        "Solano": 46132.0,
+        "Yolo": 44388.0,
+        "Yuba": 45635.0
       },
       "california": 41382.0,
       "california_source": "published",
@@ -104,7 +128,15 @@
         "Marin": 4687.0,
         "Sutter": 2497.0,
         "Napa": 5102.0,
-        "Alameda": 1122.0
+        "Alameda": 1122.0,
+        "Lassen": 3994.0,
+        "Modoc": 3655.0,
+        "Nevada": 2089.0,
+        "Placer": 2819.0,
+        "Plumas": 19449.0,
+        "Solano": 1851.0,
+        "Yolo": 2599.0,
+        "Yuba": 7379.0
       }
     },
     {
@@ -131,7 +163,15 @@
         "Marin": 53427.0,
         "Sutter": 48470.0,
         "Napa": 57176.0,
-        "Alameda": 56022.0
+        "Alameda": 56022.0,
+        "Lassen": 48486.0,
+        "Modoc": 31789.0,
+        "Nevada": 45680.0,
+        "Placer": 59321.0,
+        "Plumas": 42675.0,
+        "Solano": 57667.0,
+        "Yolo": 50762.0,
+        "Yuba": 48790.0
       },
       "california": 50157.0,
       "california_source": "published",
@@ -157,7 +197,15 @@
         "Marin": 3380.0,
         "Sutter": 1946.0,
         "Napa": 5020.0,
-        "Alameda": 1331.0
+        "Alameda": 1331.0,
+        "Lassen": 5696.0,
+        "Modoc": 7931.0,
+        "Nevada": 4601.0,
+        "Placer": 2178.0,
+        "Plumas": 7654.0,
+        "Solano": 1920.0,
+        "Yolo": 2410.0,
+        "Yuba": 2334.0
       }
     },
     {
@@ -184,7 +232,15 @@
         "Marin": 104657.0,
         "Sutter": 68993.0,
         "Napa": 86624.0,
-        "Alameda": 96184.0
+        "Alameda": 96184.0,
+        "Lassen": 67622.0,
+        "Modoc": 45133.0,
+        "Nevada": 71358.0,
+        "Placer": 92245.0,
+        "Plumas": 64063.0,
+        "Solano": 78970.0,
+        "Yolo": 66051.0,
+        "Yuba": 69631.0
       },
       "california": 80933.0,
       "california_source": "published",
@@ -210,7 +266,15 @@
         "Marin": 4952.0,
         "Sutter": 12238.0,
         "Napa": 4010.0,
-        "Alameda": 1754.0
+        "Alameda": 1754.0,
+        "Lassen": 13350.0,
+        "Modoc": 3212.0,
+        "Nevada": 4810.0,
+        "Placer": 3173.0,
+        "Plumas": 18359.0,
+        "Solano": 3371.0,
+        "Yolo": 4120.0,
+        "Yuba": 7191.0
       }
     },
     {
@@ -237,7 +301,15 @@
         "Marin": 136006.0,
         "Sutter": 96308.0,
         "Napa": 108060.0,
-        "Alameda": 132502.0
+        "Alameda": 132502.0,
+        "Lassen": 52917.0,
+        "Modoc": 87780.0,
+        "Nevada": 84991.0,
+        "Placer": 113242.0,
+        "Plumas": 65438.0,
+        "Solano": 101345.0,
+        "Yolo": 101684.0,
+        "Yuba": 85053.0
       },
       "california": 111188.0,
       "california_source": "published",
@@ -263,7 +335,15 @@
         "Marin": 7654.0,
         "Sutter": 13988.0,
         "Napa": 6730.0,
-        "Alameda": 2201.0
+        "Alameda": 2201.0,
+        "Lassen": 48237.0,
+        "Modoc": 22024.0,
+        "Nevada": 6064.0,
+        "Placer": 4982.0,
+        "Plumas": 46832.0,
+        "Solano": 4623.0,
+        "Yolo": 4598.0,
+        "Yuba": 7006.0
       }
     }
   ],

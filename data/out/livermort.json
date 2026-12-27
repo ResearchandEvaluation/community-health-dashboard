@@ -19,12 +19,20 @@
         "Trinity": 32.3,
         "Siskiyou": 34.0,
         "Sierra": 11.9,
+        "Lassen": 11.3,
+        "Modoc": 26.5,
+        "Plumas": 22.4,
+        "Nevada": 20.9,
         "Los Angeles": 14.7,
         "San Bernardino": 19.4,
         "Sonoma": 14.3,
         "Marin": 8.9,
         "Sutter": 20.7,
         "Napa": 14.3,
+        "Yolo": 15.2,
+        "Solano": 13.6,
+        "Placer": 13.1,
+        "Yuba": 20.2,
         "Alameda": 8.8
       },
       "california": 14.4,
@@ -32,7 +40,7 @@
       "higher_is_worse": true,
       "hp_target": 10.9,
       "hp_objective": "SU-02",
-      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to chronic liver disease and cirrhosis by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Trinity, Sierra. California value is the statewide value published in the same CDPH table. Healthy People 2030 objective SU-02 target as published in the same table: 10.9. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Values flagged unreliable in earlier periods: 2017 to 2019: Colusa, Glenn, Trinity, Sierra; 2018 to 2020: Colusa, Del Norte, Glenn, Trinity, Sierra; 2019 to 2021: Colusa, Glenn, Trinity, Sierra; 2020 to 2022: Colusa, Glenn, Trinity, Sierra.",
+      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to chronic liver disease and cirrhosis by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Trinity, Sierra, Lassen, Modoc, Plumas. California value is the statewide value published in the same CDPH table. Healthy People 2030 objective SU-02 target as published in the same table: 10.9. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Values flagged unreliable in earlier periods: 2017 to 2019: Colusa, Glenn, Trinity, Sierra, Lassen, Modoc, Plumas; 2018 to 2020: Colusa, Del Norte, Glenn, Trinity, Sierra, Lassen, Modoc, Plumas; 2019 to 2021: Colusa, Glenn, Trinity, Sierra, Lassen, Modoc, Plumas; 2020 to 2022: Colusa, Glenn, Trinity, Sierra, Lassen, Modoc, Plumas.",
       "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
       "trend": {
         "periods": [
@@ -127,6 +135,34 @@
             11.8,
             11.9
           ],
+          "Lassen": [
+            13.7,
+            15.6,
+            15.8,
+            13.7,
+            11.3
+          ],
+          "Modoc": [
+            28.0,
+            23.7,
+            18.9,
+            6.1,
+            26.5
+          ],
+          "Plumas": [
+            25.2,
+            27.1,
+            23.4,
+            23.1,
+            22.4
+          ],
+          "Nevada": [
+            15.4,
+            18.0,
+            20.0,
+            22.3,
+            20.9
+          ],
           "Los Angeles": [
             12.4,
             12.8,
@@ -168,6 +204,34 @@
             12.5,
             14.5,
             14.3
+          ],
+          "Yolo": [
+            15.3,
+            15.9,
+            16.3,
+            15.4,
+            15.2
+          ],
+          "Solano": [
+            12.5,
+            11.8,
+            12.5,
+            12.7,
+            13.6
+          ],
+          "Placer": [
+            10.9,
+            10.7,
+            12.2,
+            13.0,
+            13.1
+          ],
+          "Yuba": [
+            24.2,
+            19.0,
+            20.1,
+            22.3,
+            20.2
           ],
           "Alameda": [
             8.7,

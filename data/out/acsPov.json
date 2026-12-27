@@ -25,7 +25,15 @@
         "Marin": 8.3,
         "Sutter": 14.4,
         "Napa": 8.5,
-        "Alameda": 9.2
+        "Alameda": 9.2,
+        "Lassen": 14.0,
+        "Modoc": 17.9,
+        "Nevada": 11.0,
+        "Placer": 6.8,
+        "Plumas": 10.6,
+        "Solano": 10.0,
+        "Yolo": 16.7,
+        "Yuba": 14.2
       },
       "california": 12.0,
       "california_source": "published",
@@ -51,7 +59,15 @@
         "Marin": 0.7,
         "Sutter": 1.8,
         "Napa": 1.0,
-        "Alameda": 0.3
+        "Alameda": 0.3,
+        "Lassen": 2.2,
+        "Modoc": 5.4,
+        "Nevada": 1.1,
+        "Placer": 0.4,
+        "Plumas": 2.8,
+        "Solano": 0.6,
+        "Yolo": 1.0,
+        "Yuba": 1.7
       }
     },
     {
@@ -78,7 +94,15 @@
         "Marin": 3.8,
         "Sutter": 6.4,
         "Napa": 5.7,
-        "Alameda": 4.0
+        "Alameda": 4.0,
+        "Lassen": 6.4,
+        "Modoc": 10.0,
+        "Nevada": 5.3,
+        "Placer": 3.2,
+        "Plumas": 5.8,
+        "Solano": 4.8,
+        "Yolo": 4.8,
+        "Yuba": 6.4
       },
       "california": 6.6,
       "california_source": "published",
@@ -104,7 +128,15 @@
         "Marin": 0.4,
         "Sutter": 0.9,
         "Napa": 0.7,
-        "Alameda": 0.2
+        "Alameda": 0.2,
+        "Lassen": 1.3,
+        "Modoc": 4.3,
+        "Nevada": 0.8,
+        "Placer": 0.3,
+        "Plumas": 1.9,
+        "Solano": 0.3,
+        "Yolo": 0.6,
+        "Yuba": 1.0
       }
     }
   ],

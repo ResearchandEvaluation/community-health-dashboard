@@ -182,6 +182,61 @@
       },
       "transfers": {}
     },
+    "Lassen": {
+      "goal": "Overdoses",
+      "approved": "9-Jul-26",
+      "submitted": "22-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [
+        "Assertive Community Treatment",
+        "Forensic Assertive Community Treatment",
+        "Individual Placement and Support"
+      ],
+      "hi_exemption": {},
+      "transfers": {}
+    },
+    "Modoc": {
+      "goal": "Social connection",
+      "approved": "13-Jul-26",
+      "submitted": "26-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [
+        "Assertive Community Treatment",
+        "Forensic Assertive Community Treatment",
+        "Individual Placement and Support"
+      ],
+      "hi_exemption": {
+        "share for people who are chronically homeless": "13",
+        "share for capital development": "78"
+      },
+      "transfers": {
+        "Behavioral Health Services and Supports": "49%",
+        "Full Service Partnership": "28%",
+        "Housing Intervention": "23%"
+      }
+    },
+    "Plumas": {
+      "goal": "Suicides",
+      "approved": "9-Jul-26",
+      "submitted": "29-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [
+        "Assertive Community Treatment",
+        "Forensic Assertive Community Treatment",
+        "Individual Placement and Support"
+      ],
+      "hi_exemption": {},
+      "transfers": {}
+    },
+    "Nevada": {
+      "goal": "Overdoses",
+      "approved": "17-Jun-26",
+      "submitted": "8-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [],
+      "hi_exemption": {},
+      "transfers": {}
+    },
     "Los Angeles": {
       "goal": "Engagement in school",
       "approved": "6-Jul-26",
@@ -245,6 +300,50 @@
         "remaining share to Behavioral Health Services and Supports": "10",
         "remaining share to Full Service Partnerships": "3"
       },
+      "transfers": {}
+    },
+    "Yolo": {
+      "goal": "Care experience",
+      "approved": "8-Jul-26",
+      "submitted": "29-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [],
+      "hi_exemption": {},
+      "transfers": {
+        "Behavioral Health Services and Supports": "42%",
+        "Full Service Partnership": "35%",
+        "Housing Intervention": "23%"
+      }
+    },
+    "Solano": {
+      "goal": "Suicides",
+      "approved": "19-Jun-26",
+      "submitted": "16-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [],
+      "hi_exemption": {},
+      "transfers": {}
+    },
+    "Placer": {
+      "goal": "Prevention and treatment of co-occurring physical health conditions",
+      "approved": "6-Jul-26",
+      "submitted": "26-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [],
+      "hi_exemption": {},
+      "transfers": {}
+    },
+    "Yuba": {
+      "goal": "Overdoses",
+      "approved": "20-Jul-26",
+      "submitted": "30-Jun-26",
+      "late": "FALSE",
+      "fsp_exemptions": [
+        "Assertive Community Treatment",
+        "Forensic Assertive Community Treatment",
+        "Individual Placement and Support"
+      ],
+      "hi_exemption": {},
       "transfers": {}
     },
     "Alameda": {

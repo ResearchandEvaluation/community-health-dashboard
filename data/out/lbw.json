@@ -19,12 +19,20 @@
         "Trinity": 8.0,
         "Siskiyou": 8.6,
         "Sierra": "suppressed",
+        "Lassen": 8.5,
+        "Modoc": 9.6,
+        "Plumas": 8.2,
+        "Nevada": 5.0,
         "Los Angeles": 7.7,
         "San Bernardino": 8.3,
         "Sonoma": 5.9,
         "Marin": 5.6,
         "Sutter": 7.4,
         "Napa": 6.9,
+        "Yolo": 6.2,
+        "Solano": 8.0,
+        "Placer": 5.7,
+        "Yuba": 7.2,
         "Alameda": 7.7
       },
       "california": 7.4,
@@ -127,6 +135,34 @@
             "suppressed",
             "suppressed"
           ],
+          "Lassen": [
+            8.0,
+            7.9,
+            8.2,
+            9.0,
+            8.5
+          ],
+          "Modoc": [
+            8.9,
+            10.0,
+            9.2,
+            10.7,
+            9.6
+          ],
+          "Plumas": [
+            8.8,
+            8.2,
+            8.2,
+            8.6,
+            8.2
+          ],
+          "Nevada": [
+            5.7,
+            5.6,
+            6.0,
+            5.4,
+            5.0
+          ],
           "Los Angeles": [
             7.3,
             7.4,
@@ -168,6 +204,34 @@
             5.2,
             6.1,
             6.9
+          ],
+          "Yolo": [
+            5.7,
+            5.9,
+            6.1,
+            6.3,
+            6.2
+          ],
+          "Solano": [
+            7.1,
+            7.1,
+            7.2,
+            7.3,
+            8.0
+          ],
+          "Placer": [
+            6.0,
+            5.8,
+            5.7,
+            5.8,
+            5.7
+          ],
+          "Yuba": [
+            7.2,
+            6.6,
+            6.1,
+            6.4,
+            7.2
           ],
           "Alameda": [
             7.3,

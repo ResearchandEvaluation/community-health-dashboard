@@ -1,106 +1,138 @@
 {
   "Butte": {
-    "Partnership HealthPlan of California": 83350
+    "Partnership HealthPlan of California": 83195
   },
   "Colusa": {
-    "Partnership HealthPlan of California": 9690
+    "Partnership HealthPlan of California": 9675
   },
   "Del Norte": {
-    "Partnership HealthPlan of California": 11597
+    "Partnership HealthPlan of California": 11558
   },
   "Glenn": {
-    "Partnership HealthPlan of California": 12709
+    "Partnership HealthPlan of California": 12598
   },
   "Humboldt": {
-    "Partnership HealthPlan of California": 53290,
-    "Humboldt Senior Resource Center, Inc. (PACE)": 352
+    "Partnership HealthPlan of California": 53167,
+    "Humboldt Senior Resource Center, Inc. (PACE)": 347
   },
   "Lake": {
-    "Partnership HealthPlan of California": 32055
+    "Partnership HealthPlan of California": 32016
   },
   "Mendocino": {
-    "Partnership HealthPlan of California": 37900
+    "Partnership HealthPlan of California": 37779
   },
   "Shasta": {
-    "Partnership HealthPlan of California": 63767
+    "Partnership HealthPlan of California": 63616
   },
   "Tehama": {
-    "Partnership HealthPlan of California": 27706
+    "Partnership HealthPlan of California": 27490
   },
   "Trinity": {
-    "Partnership HealthPlan of California": 4741
+    "Partnership HealthPlan of California": 4716
   },
   "Siskiyou": {
-    "Partnership HealthPlan of California": 17153
+    "Partnership HealthPlan of California": 17073
   },
   "Sierra": {
-    "Partnership HealthPlan of California": 792
+    "Partnership HealthPlan of California": 790
+  },
+  "Lassen": {
+    "Partnership HealthPlan of California": 7904
+  },
+  "Modoc": {
+    "Partnership HealthPlan of California": 3620
+  },
+  "Plumas": {
+    "Partnership HealthPlan of California": 5181
+  },
+  "Nevada": {
+    "Partnership HealthPlan of California": 27300
   },
   "Los Angeles": {
-    "Health Net Community Solutions": 1061441,
-    "Kaiser Permanente": 343954,
-    "California Dental Network (Dental)": 21697,
-    "Health Net Community Solutions (Dental)": 185035,
-    "Liberty Dental Plan of CA (Dental)": 85641,
-    "L.A. Care Health Plan": 2055231,
-    "Asian Heritage PACE (PACE)": 41,
-    "Chinatown Service Center (PACE)": 180,
-    "ConcertoHealth PACE of Los Angeles (PACE)": 151,
-    "Habitat Health South Los Angeles (PACE)": 79,
-    "K-Day PACE (PACE)": 188,
-    "LA Coast PACE (PACE)": 1131,
-    "MyPlace Health PACE (PACE)": 217,
-    "myPlace PACE (PACE)": 165,
-    "Pacific PACE (PACE)": 1710,
-    "Seen Health (PACE)": 309,
+    "Health Net Community Solutions": 1056171,
+    "Kaiser Permanente": 344493,
+    "California Dental Network (Dental)": 22492,
+    "Health Net Community Solutions (Dental)": 183418,
+    "Liberty Dental Plan of CA (Dental)": 84901,
+    "L.A. Care Health Plan": 2043616,
+    "Asian Heritage PACE (PACE)": 45,
+    "Chinatown Service Center (PACE)": 188,
+    "ConcertoHealth PACE of Los Angeles (PACE)": 154,
+    "Habitat Health South Los Angeles (PACE)": 108,
+    "K-Day PACE (PACE)": 182,
+    "LA Coast PACE (PACE)": 1138,
+    "MyPlace Health PACE (PACE)": 232,
+    "myPlace PACE (PACE)": 180,
+    "Pacific PACE (PACE)": 1738,
+    "Seen Health (PACE)": 333,
     "Vista Community Clinic PACE (PACE)": "suppressed",
-    "AIDS Healthcare Foundation (Primary Care Case Management)": 815,
-    "SCAN Health Plan (SCAN)": 1779,
-    "SCAN Health Plan (SCAN) (row 2)": 13147,
-    "AltaMed Health Sr. Buena Care (Special Project)": 4974,
-    "Brandman Centers for Senior Care (Special Project)": 476
+    "AIDS Healthcare Foundation (Primary Care Case Management)": 818,
+    "SCAN Health Plan (SCAN)": 1757,
+    "SCAN Health Plan (SCAN) (row 2)": 13275,
+    "AltaMed Health Sr. Buena Care (Special Project)": 4985,
+    "Brandman Centers for Senior Care (Special Project)": 495
   },
   "San Bernardino": {
-    "Kaiser Permanente": 101799,
-    "Molina Healthcare of California": 72932,
-    "Inland Empire Health Plan": 685984,
+    "Kaiser Permanente": 101942,
+    "Molina Healthcare of California": 72117,
+    "Inland Empire Health Plan": 684695,
     "AltaMed PACE (PACE)": 21,
-    "High Desert PACE (PACE)": 265,
-    "InnovAge PACE (PACE)": 1039,
-    "Loma Linda University Health PACE (PACE)": 150,
-    "Neighborhood Healthcare PACE (PACE)": 126,
+    "High Desert PACE (PACE)": 262,
+    "InnovAge PACE (PACE)": 1026,
+    "Loma Linda University Health PACE (PACE)": 152,
+    "Neighborhood Healthcare PACE (PACE)": 125,
     "WelbeHealth Inland Empire (PACE)": "suppressed",
-    "WelbeHealth San Bernardino PACE (PACE)": 247,
-    "SCAN Health Plan (SCAN)": 433,
-    "SCAN Health Plan (SCAN) (row 2)": 3372
+    "WelbeHealth San Bernardino PACE (PACE)": 261,
+    "SCAN Health Plan (SCAN)": 3438,
+    "SCAN Health Plan (SCAN) (row 2)": 421
   },
   "Sonoma": {
-    "Kaiser Permanente": 26140,
-    "Partnership HealthPlan of California": 97375,
-    "AgeWell PACE (PACE)": 119,
+    "Kaiser Permanente": 26027,
+    "Partnership HealthPlan of California": 96534,
+    "AgeWell PACE (PACE)": 118,
     "Providence PACE (PACE)": "suppressed"
   },
   "Marin": {
-    "Kaiser Permanente": 7693,
-    "Partnership HealthPlan of California": 40652,
+    "Kaiser Permanente": 7661,
+    "Partnership HealthPlan of California": 40421,
     "AgeWell PACE (PACE)": "suppressed"
   },
   "Sutter": {
     "Kaiser Permanente": "suppressed",
-    "Partnership HealthPlan of California": 42850,
-    "InnovAge PACE (PACE)": 13
+    "Partnership HealthPlan of California": 42742,
+    "InnovAge PACE (PACE)": 14
   },
   "Napa": {
-    "Kaiser Permanente": 8188,
-    "Partnership HealthPlan of California": 25285,
-    "Providence PACE (PACE)": 100
+    "Kaiser Permanente": 8174,
+    "Partnership HealthPlan of California": 25177,
+    "Providence PACE (PACE)": 99
+  },
+  "Yolo": {
+    "Kaiser Permanente": 6357,
+    "Partnership HealthPlan of California": 50956
+  },
+  "Solano": {
+    "Kaiser Permanente": 39887,
+    "Partnership HealthPlan of California": 92852,
+    "Providence PACE (PACE)": 11
+  },
+  "Placer": {
+    "Kaiser Permanente": 19729,
+    "Partnership HealthPlan of California": 60416,
+    "Habitat Health Sacramento (PACE)": "suppressed",
+    "InnovAge PACE (PACE)": 86
+  },
+  "Yuba": {
+    "Kaiser Permanente": 1317,
+    "Partnership HealthPlan of California": 35781,
+    "InnovAge PACE (PACE)": 19
   },
   "Alameda": {
-    "ONLOK Senior Health Services (PACE)": 455,
-    "WelbeHealth Bay Area PACE (PACE)": 32,
-    "Alameda Alliance for Health": 357537,
-    "Kaiser Permanente": 78434,
-    "Center for Elders Independence (Special Project)": 1148
+    "ONLOK Senior Health Services (PACE)": 457,
+    "WelbeHealth Bay Area PACE (PACE)": 34,
+    "Alameda Alliance for Health": 355081,
+    "Kaiser Permanente": 78186,
+    "Center for Elders Independence (Special Project)": 1131
   },
-  "month": "2026-10"
+  "month": "2026-11"
 }

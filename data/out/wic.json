@@ -19,12 +19,20 @@
         "Trinity": 17,
         "Siskiyou": 81,
         "Sierra": null,
+        "Lassen": 57,
+        "Modoc": 24,
+        "Plumas": 29,
+        "Nevada": 88,
         "Los Angeles": 20548,
         "San Bernardino": 5463,
         "Sonoma": 554,
         "Marin": 298,
         "Sutter": 282,
         "Napa": 186,
+        "Yolo": 279,
+        "Solano": 757,
+        "Placer": 355,
+        "Yuba": 248,
         "Alameda": 2084
       },
       "california": 77889,
@@ -138,6 +146,38 @@
             null,
             null
           ],
+          "Lassen": [
+            63,
+            51,
+            62,
+            43,
+            40,
+            57
+          ],
+          "Modoc": [
+            17,
+            "suppressed",
+            17,
+            17,
+            18,
+            24
+          ],
+          "Plumas": [
+            36,
+            27,
+            20,
+            31,
+            18,
+            29
+          ],
+          "Nevada": [
+            114,
+            72,
+            63,
+            86,
+            90,
+            88
+          ],
           "Los Angeles": [
             25282,
             18608,
@@ -186,6 +226,38 @@
             144,
             186
           ],
+          "Yolo": [
+            334,
+            248,
+            221,
+            269,
+            249,
+            279
+          ],
+          "Solano": [
+            663,
+            697,
+            683,
+            701,
+            739,
+            757
+          ],
+          "Placer": [
+            259,
+            229,
+            215,
+            253,
+            276,
+            355
+          ],
+          "Yuba": [
+            321,
+            223,
+            221,
+            221,
+            263,
+            248
+          ],
           "Alameda": [
             2491,
             1569,
@@ -223,12 +295,20 @@
         "Trinity": 40,
         "Siskiyou": 83,
         "Sierra": null,
+        "Lassen": 69,
+        "Modoc": 26,
+        "Plumas": 33,
+        "Nevada": 145,
         "Los Angeles": 23949,
         "San Bernardino": 5867,
         "Sonoma": 995,
         "Marin": 477,
         "Sutter": 387,
         "Napa": 279,
+        "Yolo": 434,
+        "Solano": 1020,
+        "Placer": 420,
+        "Yuba": 293,
         "Alameda": 3204
       },
       "california": 96337,
@@ -342,6 +422,38 @@
             null,
             null
           ],
+          "Lassen": [
+            54,
+            56,
+            59,
+            63,
+            56,
+            69
+          ],
+          "Modoc": [
+            12,
+            17,
+            12,
+            22,
+            26,
+            26
+          ],
+          "Plumas": [
+            33,
+            42,
+            34,
+            42,
+            39,
+            33
+          ],
+          "Nevada": [
+            138,
+            122,
+            97,
+            139,
+            128,
+            145
+          ],
           "Los Angeles": [
             20056,
             19448,
@@ -390,6 +502,38 @@
             256,
             279
           ],
+          "Yolo": [
+            403,
+            346,
+            348,
+            409,
+            445,
+            434
+          ],
+          "Solano": [
+            840,
+            761,
+            740,
+            841,
+            961,
+            1020
+          ],
+          "Placer": [
+            323,
+            295,
+            318,
+            330,
+            389,
+            420
+          ],
+          "Yuba": [
+            269,
+            229,
+            227,
+            267,
+            228,
+            293
+          ],
           "Alameda": [
             2744,
             2674,
@@ -427,18 +571,26 @@
         "Trinity": "suppressed",
         "Siskiyou": 30,
         "Sierra": null,
+        "Lassen": 22,
+        "Modoc": 11,
+        "Plumas": "suppressed",
+        "Nevada": 25,
         "Los Angeles": 11236,
         "San Bernardino": 3656,
         "Sonoma": 228,
         "Marin": 52,
         "Sutter": 128,
         "Napa": 60,
+        "Yolo": 119,
+        "Solano": 310,
+        "Placer": 114,
+        "Yuba": 110,
         "Alameda": 876
       },
       "california": 41798,
       "california_source": "published",
       "higher_is_worse": null,
-      "note": "Published by the California Department of Public Health (CDPH) Women, Infants and Children (WIC) Program for the month of December 2024; certified participants are people who completed eligibility and enrollment and were approved for benefits in that month. The dataset publishes one row per WIC category and no all-category total for a county or the state, so this measure covers the Non-Breastfeeding category only. California is the publisher's Statewide row. Cells with fewer than 11 participants are suppressed by CDPH (1 of the dashboard counties in this month). Trend shows December of each year from 2019 to 2024.",
+      "note": "Published by the California Department of Public Health (CDPH) Women, Infants and Children (WIC) Program for the month of December 2024; certified participants are people who completed eligibility and enrollment and were approved for benefits in that month. The dataset publishes one row per WIC category and no all-category total for a county or the state, so this measure covers the Non-Breastfeeding category only. California is the publisher's Statewide row. Cells with fewer than 11 participants are suppressed by CDPH (2 of the dashboard counties in this month). Trend shows December of each year from 2019 to 2024.",
       "source_url": "https://data.chhs.ca.gov/dataset/cdph-wic-participants-by-county/resource/d17babd7-815e-4bad-a1a9-55b70540e944",
       "trend": {
         "periods": [
@@ -546,6 +698,38 @@
             null,
             null
           ],
+          "Lassen": [
+            35,
+            19,
+            28,
+            25,
+            24,
+            22
+          ],
+          "Modoc": [
+            12,
+            "suppressed",
+            13,
+            14,
+            "suppressed",
+            11
+          ],
+          "Plumas": [
+            "suppressed",
+            "suppressed",
+            13,
+            12,
+            13,
+            "suppressed"
+          ],
+          "Nevada": [
+            11,
+            26,
+            24,
+            18,
+            36,
+            25
+          ],
           "Los Angeles": [
             15714,
             14927,
@@ -594,6 +778,38 @@
             64,
             60
           ],
+          "Yolo": [
+            112,
+            177,
+            167,
+            146,
+            126,
+            119
+          ],
+          "Solano": [
+            387,
+            500,
+            453,
+            390,
+            377,
+            310
+          ],
+          "Placer": [
+            103,
+            136,
+            131,
+            121,
+            113,
+            114
+          ],
+          "Yuba": [
+            135,
+            152,
+            149,
+            141,
+            116,
+            110
+          ],
           "Alameda": [
             719,
             1002,
@@ -631,12 +847,20 @@
         "Trinity": 56,
         "Siskiyou": 155,
         "Sierra": null,
+        "Lassen": 112,
+        "Modoc": 56,
+        "Plumas": 52,
+        "Nevada": 191,
         "Los Angeles": 47396,
         "San Bernardino": 13751,
         "Sonoma": 1455,
         "Marin": 580,
         "Sutter": 689,
         "Napa": 413,
+        "Yolo": 668,
+        "Solano": 1706,
+        "Placer": 750,
+        "Yuba": 563,
         "Alameda": 4954
       },
       "california": 184595,
@@ -750,6 +974,38 @@
             null,
             null
           ],
+          "Lassen": [
+            141,
+            116,
+            119,
+            130,
+            107,
+            112
+          ],
+          "Modoc": [
+            56,
+            40,
+            37,
+            52,
+            50,
+            56
+          ],
+          "Plumas": [
+            65,
+            63,
+            67,
+            62,
+            67,
+            52
+          ],
+          "Nevada": [
+            255,
+            192,
+            175,
+            205,
+            203,
+            191
+          ],
           "Los Angeles": [
             60004,
             50192,
@@ -798,6 +1054,38 @@
             394,
             413
           ],
+          "Yolo": [
+            798,
+            699,
+            697,
+            696,
+            728,
+            668
+          ],
+          "Solano": [
+            1858,
+            1784,
+            1690,
+            1687,
+            1737,
+            1706
+          ],
+          "Placer": [
+            724,
+            641,
+            660,
+            634,
+            719,
+            750
+          ],
+          "Yuba": [
+            699,
+            553,
+            569,
+            559,
+            516,
+            563
+          ],
           "Alameda": [
             5401,
             4784,
@@ -835,12 +1123,20 @@
         "Trinity": 62,
         "Siskiyou": 159,
         "Sierra": null,
+        "Lassen": 111,
+        "Modoc": 44,
+        "Plumas": 49,
+        "Nevada": 202,
         "Los Angeles": 45030,
         "San Bernardino": 12075,
         "Sonoma": 1374,
         "Marin": 600,
         "Sutter": 701,
         "Napa": 381,
+        "Yolo": 626,
+        "Solano": 1686,
+        "Placer": 739,
+        "Yuba": 502,
         "Alameda": 4489
       },
       "california": 171244,
@@ -954,6 +1250,38 @@
             null,
             null
           ],
+          "Lassen": [
+            83,
+            99,
+            105,
+            98,
+            127,
+            111
+          ],
+          "Modoc": [
+            34,
+            59,
+            41,
+            36,
+            46,
+            44
+          ],
+          "Plumas": [
+            62,
+            60,
+            57,
+            56,
+            54,
+            49
+          ],
+          "Nevada": [
+            163,
+            188,
+            167,
+            164,
+            203,
+            202
+          ],
           "Los Angeles": [
             45121,
             49947,
@@ -1002,6 +1330,38 @@
             349,
             381
           ],
+          "Yolo": [
+            523,
+            672,
+            587,
+            570,
+            643,
+            626
+          ],
+          "Solano": [
+            1285,
+            1583,
+            1573,
+            1579,
+            1627,
+            1686
+          ],
+          "Placer": [
+            523,
+            646,
+            598,
+            614,
+            643,
+            739
+          ],
+          "Yuba": [
+            498,
+            585,
+            487,
+            555,
+            557,
+            502
+          ],
           "Alameda": [
             4028,
             4487,
@@ -1039,12 +1399,20 @@
         "Trinity": 62,
         "Siskiyou": 147,
         "Sierra": null,
+        "Lassen": 110,
+        "Modoc": 40,
+        "Plumas": 48,
+        "Nevada": 170,
         "Los Angeles": 43051,
         "San Bernardino": 10751,
         "Sonoma": 1220,
         "Marin": 538,
         "Sutter": 588,
         "Napa": 312,
+        "Yolo": 568,
+        "Solano": 1446,
+        "Placer": 592,
+        "Yuba": 516,
         "Alameda": 4213
       },
       "california": 160301,
@@ -1158,6 +1526,38 @@
             null,
             null
           ],
+          "Lassen": [
+            68,
+            78,
+            91,
+            80,
+            95,
+            110
+          ],
+          "Modoc": [
+            36,
+            39,
+            50,
+            40,
+            42,
+            40
+          ],
+          "Plumas": [
+            65,
+            60,
+            46,
+            52,
+            51,
+            48
+          ],
+          "Nevada": [
+            138,
+            149,
+            129,
+            154,
+            148,
+            170
+          ],
           "Los Angeles": [
             45040,
             43459,
@@ -1206,6 +1606,38 @@
             251,
             312
           ],
+          "Yolo": [
+            507,
+            519,
+            559,
+            504,
+            547,
+            568
+          ],
+          "Solano": [
+            1163,
+            1191,
+            1275,
+            1328,
+            1440,
+            1446
+          ],
+          "Placer": [
+            474,
+            444,
+            509,
+            507,
+            589,
+            592
+          ],
+          "Yuba": [
+            488,
+            456,
+            494,
+            447,
+            485,
+            516
+          ],
           "Alameda": [
             3712,
             3863,
@@ -1243,12 +1675,20 @@
         "Trinity": 53,
         "Siskiyou": 128,
         "Sierra": null,
+        "Lassen": 87,
+        "Modoc": 44,
+        "Plumas": 44,
+        "Nevada": 124,
         "Los Angeles": 40459,
         "San Bernardino": 10002,
         "Sonoma": 1084,
         "Marin": 492,
         "Sutter": 537,
         "Napa": 260,
+        "Yolo": 529,
+        "Solano": 1382,
+        "Placer": 579,
+        "Yuba": 481,
         "Alameda": 3689
       },
       "california": 146696,
@@ -1362,6 +1802,38 @@
             null,
             null
           ],
+          "Lassen": [
+            76,
+            63,
+            74,
+            77,
+            82,
+            87
+          ],
+          "Modoc": [
+            17,
+            34,
+            32,
+            43,
+            41,
+            44
+          ],
+          "Plumas": [
+            55,
+            60,
+            45,
+            53,
+            46,
+            44
+          ],
+          "Nevada": [
+            135,
+            124,
+            111,
+            130,
+            140,
+            124
+          ],
           "Los Angeles": [
             42850,
             41652,
@@ -1410,6 +1882,38 @@
             236,
             260
           ],
+          "Yolo": [
+            494,
+            448,
+            487,
+            455,
+            487,
+            529
+          ],
+          "Solano": [
+            1068,
+            1056,
+            1068,
+            1197,
+            1303,
+            1382
+          ],
+          "Placer": [
+            424,
+            448,
+            417,
+            470,
+            519,
+            579
+          ],
+          "Yuba": [
+            454,
+            455,
+            422,
+            452,
+            424,
+            481
+          ],
           "Alameda": [
             3604,
             3411,
@@ -1447,12 +1951,20 @@
         "Trinity": 45,
         "Siskiyou": 97,
         "Sierra": null,
+        "Lassen": 84,
+        "Modoc": 48,
+        "Plumas": 48,
+        "Nevada": 142,
         "Los Angeles": 40544,
         "San Bernardino": 9454,
         "Sonoma": 1065,
         "Marin": 430,
         "Sutter": 548,
         "Napa": 277,
+        "Yolo": 508,
+        "Solano": 1301,
+        "Placer": 549,
+        "Yuba": 423,
         "Alameda": 3790
       },
       "california": 144261,
@@ -1566,6 +2078,38 @@
             null,
             null
           ],
+          "Lassen": [
+            76,
+            65,
+            61,
+            77,
+            83,
+            84
+          ],
+          "Modoc": [
+            25,
+            32,
+            36,
+            34,
+            44,
+            48
+          ],
+          "Plumas": [
+            46,
+            44,
+            58,
+            44,
+            52,
+            48
+          ],
+          "Nevada": [
+            144,
+            120,
+            96,
+            125,
+            137,
+            142
+          ],
           "Los Angeles": [
             44452,
             41691,
@@ -1613,6 +2157,38 @@
             211,
             247,
             277
+          ],
+          "Yolo": [
+            515,
+            488,
+            448,
+            464,
+            464,
+            508
+          ],
+          "Solano": [
+            1105,
+            1062,
+            1050,
+            1107,
+            1249,
+            1301
+          ],
+          "Placer": [
+            455,
+            428,
+            437,
+            422,
+            496,
+            549
+          ],
+          "Yuba": [
+            444,
+            465,
+            424,
+            419,
+            491,
+            423
           ],
           "Alameda": [
             3532,

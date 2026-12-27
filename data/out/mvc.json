@@ -19,12 +19,20 @@
         "Trinity": 57.3,
         "Siskiyou": 40.7,
         "Sierra": 29.2,
+        "Lassen": 20.3,
+        "Modoc": 31.8,
+        "Plumas": 13.2,
+        "Nevada": 16.1,
         "Los Angeles": 10.0,
         "San Bernardino": 17.7,
         "Sonoma": 8.6,
         "Marin": 6.0,
         "Sutter": 18.7,
         "Napa": 6.4,
+        "Yolo": 11.6,
+        "Solano": 13.7,
+        "Placer": 10.0,
+        "Yuba": 28.0,
         "Alameda": 7.2
       },
       "california": 11.6,
@@ -32,7 +40,7 @@
       "higher_is_worse": true,
       "hp_target": 10.1,
       "hp_objective": "IVP-06",
-      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to motor vehicle traffic crashes by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Del Norte, Glenn, Trinity, Sierra. California value is the statewide value published in the same CDPH table. Healthy People 2030 objective IVP-06 target as published in the same table: 10.1. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Values flagged unreliable in earlier periods: 2017 to 2019: Colusa, Del Norte, Glenn, Trinity, Sierra; 2018 to 2020: Colusa, Del Norte, Glenn, Sierra; 2019 to 2021: Colusa, Del Norte, Glenn, Sierra; 2020 to 2022: Colusa, Del Norte, Glenn, Trinity, Sierra.",
+      "note": "Published age-adjusted death rate per 100,000 population from the California Department of Public Health (CDPH) County Health Status Profiles 2025, deaths due to motor vehicle traffic crashes by county of residence, based on the average annual number of deaths 2021 to 2023 and 2022 population. CDPH flags the rate as unreliable (relative standard error of 23 percent or more) for Colusa, Del Norte, Glenn, Trinity, Sierra, Modoc, Plumas. California value is the statewide value published in the same CDPH table. Healthy People 2030 objective IVP-06 target as published in the same table: 10.1. Trend shows the same published rate from the 2021 to 2025 editions, covering the periods 2017 to 2019 through 2021 to 2023; each edition covers a 3 year period, so adjacent periods share 2 years of deaths, and each edition uses the population estimates current when it was published. Values flagged unreliable in earlier periods: 2017 to 2019: Colusa, Del Norte, Glenn, Trinity, Sierra, Lassen, Modoc, Plumas; 2018 to 2020: Colusa, Del Norte, Glenn, Sierra, Lassen, Modoc, Plumas; 2019 to 2021: Colusa, Del Norte, Glenn, Sierra, Modoc, Plumas; 2020 to 2022: Colusa, Del Norte, Glenn, Trinity, Sierra, Modoc, Plumas.",
       "source_url": "https://data.chhs.ca.gov/dataset/county-health-status-profiles/resource/610d4269-d7fb-4af4-ad4a-75d44c80742a",
       "trend": {
         "periods": [
@@ -127,6 +135,34 @@
             33.4,
             29.2
           ],
+          "Lassen": [
+            14.5,
+            19.8,
+            25.3,
+            22.0,
+            20.3
+          ],
+          "Modoc": [
+            15.0,
+            30.8,
+            34.3,
+            37.2,
+            31.8
+          ],
+          "Plumas": [
+            20.6,
+            20.2,
+            13.6,
+            15.2,
+            13.2
+          ],
+          "Nevada": [
+            15.0,
+            16.3,
+            17.4,
+            18.8,
+            16.1
+          ],
           "Los Angeles": [
             7.8,
             8.3,
@@ -168,6 +204,34 @@
             8.4,
             7.3,
             6.4
+          ],
+          "Yolo": [
+            10.9,
+            10.5,
+            12.2,
+            11.8,
+            11.6
+          ],
+          "Solano": [
+            10.5,
+            11.7,
+            11.0,
+            13.8,
+            13.7
+          ],
+          "Placer": [
+            7.6,
+            6.3,
+            6.9,
+            8.5,
+            10.0
+          ],
+          "Yuba": [
+            26.3,
+            18.6,
+            23.2,
+            22.7,
+            28.0
           ],
           "Alameda": [
             6.0,

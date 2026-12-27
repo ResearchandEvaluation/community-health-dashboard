@@ -19,18 +19,26 @@
         "Trinity": 764,
         "Siskiyou": 4123,
         "Sierra": 4123,
+        "Lassen": 4123,
+        "Modoc": 4123,
+        "Plumas": 4123,
+        "Nevada": 1560,
         "Los Angeles": 129647,
         "San Bernardino": 13155,
         "Sonoma": 6058,
         "Marin": 2881,
         "Sutter": 3750,
         "Napa": 1159,
+        "Yolo": 1685,
+        "Solano": 4296,
+        "Placer": 3417,
+        "Yuba": 3750,
         "Alameda": 17632
       },
       "california": 426890,
       "california_source": "published",
       "higher_is_worse": null,
-      "note": "Published by the California Interagency Council on Homelessness (Cal ICH) from HDIS, calendar years 2020 to 2025. The Los Angeles County row is smaller than the sum of the four Los Angeles CoC rows (135,488) because people served in more than one CoC are counted once. Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), so counties that share a CoC show the same number. County to CoC: Butte: CA-519 Chico, Paradise/Butte County CoC; Colusa: CA-523 Colusa, Glenn, Trinity Counties CoC; Del Norte: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Glenn: CA-523 Colusa, Glenn, Trinity Counties CoC; Humboldt: CA-522 Humboldt County CoC; Lake: CA-529 Lake County CoC; Mendocino: CA-509 Mendocino County CoC; Shasta: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Tehama: CA-527 Tehama County CoC; Trinity: CA-523 Colusa, Glenn, Trinity Counties CoC; Siskiyou: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Sierra: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Los Angeles: Los Angeles County; San Bernardino: CA-609 San Bernardino City & County CoC; Sonoma: CA-504 Santa Rosa, Petaluma/Sonoma County CoC; Marin: CA-507 Marin County CoC; Sutter: CA-524 Yuba City & County/Sutter County CoC; Napa: CA-517 Napa City & County CoC; Alameda: CA-502 Oakland, Berkeley/Alameda County CoC. Los Angeles uses the publisher's Los Angeles County row, which covers the Los Angeles City and County, Long Beach, Pasadena, and Glendale CoCs. California value is the published statewide row.",
+      "note": "Published by the California Interagency Council on Homelessness (Cal ICH) from HDIS, calendar years 2020 to 2025. The Los Angeles County row is smaller than the sum of the four Los Angeles CoC rows (135,488) because people served in more than one CoC are counted once. Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), so counties that share a CoC show the same number. County to CoC: Butte: CA-519 Chico, Paradise/Butte County CoC; Colusa: CA-523 Colusa, Glenn, Trinity Counties CoC; Del Norte: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Glenn: CA-523 Colusa, Glenn, Trinity Counties CoC; Humboldt: CA-522 Humboldt County CoC; Lake: CA-529 Lake County CoC; Mendocino: CA-509 Mendocino County CoC; Shasta: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Tehama: CA-527 Tehama County CoC; Trinity: CA-523 Colusa, Glenn, Trinity Counties CoC; Siskiyou: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Sierra: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Lassen: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Modoc: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Plumas: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Nevada: CA-531 Nevada County CoC; Los Angeles: Los Angeles County; San Bernardino: CA-609 San Bernardino City & County CoC; Sonoma: CA-504 Santa Rosa, Petaluma/Sonoma County CoC; Marin: CA-507 Marin County CoC; Sutter: CA-524 Yuba City & County/Sutter County CoC; Napa: CA-517 Napa City & County CoC; Yolo: CA-521 Davis, Woodland/Yolo County CoC; Solano: CA-518 Vallejo/Solano County CoC; Placer: CA-515 Roseville, Rocklin/Placer County CoC; Yuba: CA-524 Yuba City & County/Sutter County CoC; Alameda: CA-502 Oakland, Berkeley/Alameda County CoC. Los Angeles uses the publisher's Los Angeles County row, which covers the Los Angeles City and County, Long Beach, Pasadena, and Glendale CoCs. California value is the published statewide row.",
       "source_url": "https://data.ca.gov/dataset/ca-system-performance-measures-statewide-and-by-coc/resource/e02178d9-1d34-4798-9979-f50af9f1742e",
       "trend": {
         "periods": [
@@ -138,6 +146,38 @@
             4183,
             4123
           ],
+          "Lassen": [
+            1919,
+            2367,
+            3163,
+            3692,
+            4183,
+            4123
+          ],
+          "Modoc": [
+            1919,
+            2367,
+            3163,
+            3692,
+            4183,
+            4123
+          ],
+          "Plumas": [
+            1919,
+            2367,
+            3163,
+            3692,
+            4183,
+            4123
+          ],
+          "Nevada": [
+            585,
+            1009,
+            1401,
+            1540,
+            1572,
+            1560
+          ],
           "Los Angeles": [
             100163,
             99154,
@@ -186,6 +226,38 @@
             1309,
             1159
           ],
+          "Yolo": [
+            1966,
+            1849,
+            1978,
+            2015,
+            1659,
+            1685
+          ],
+          "Solano": [
+            3911,
+            4556,
+            3662,
+            3389,
+            3126,
+            4296
+          ],
+          "Placer": [
+            2258,
+            2602,
+            3222,
+            3312,
+            3079,
+            3417
+          ],
+          "Yuba": [
+            2609,
+            3161,
+            3815,
+            4346,
+            4170,
+            3750
+          ],
           "Alameda": [
             10623,
             12092,
@@ -223,18 +295,26 @@
         "Trinity": 371,
         "Siskiyou": 747,
         "Sierra": 747,
+        "Lassen": 747,
+        "Modoc": 747,
+        "Plumas": 747,
+        "Nevada": 283,
         "Los Angeles": 14735,
         "San Bernardino": 3188,
         "Sonoma": 1047,
         "Marin": 690,
         "Sutter": 613,
         "Napa": 349,
+        "Yolo": 582,
+        "Solano": 636,
+        "Placer": 493,
+        "Yuba": 613,
         "Alameda": 3139
       },
       "california": 70906,
       "california_source": "published",
       "higher_is_worse": false,
-      "note": "Published by the California Interagency Council on Homelessness (Cal ICH) from HDIS, calendar years 2020 to 2025. Measure 3 counts people who exited the homelessness response system to permanent housing plus people who moved into permanent housing within the system. Cal ICH publishes this measure as a count of people; the dataset publishes no percent of exits. Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), so counties that share a CoC show the same number. County to CoC: Butte: CA-519 Chico, Paradise/Butte County CoC; Colusa: CA-523 Colusa, Glenn, Trinity Counties CoC; Del Norte: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Glenn: CA-523 Colusa, Glenn, Trinity Counties CoC; Humboldt: CA-522 Humboldt County CoC; Lake: CA-529 Lake County CoC; Mendocino: CA-509 Mendocino County CoC; Shasta: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Tehama: CA-527 Tehama County CoC; Trinity: CA-523 Colusa, Glenn, Trinity Counties CoC; Siskiyou: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Sierra: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Los Angeles: Los Angeles County; San Bernardino: CA-609 San Bernardino City & County CoC; Sonoma: CA-504 Santa Rosa, Petaluma/Sonoma County CoC; Marin: CA-507 Marin County CoC; Sutter: CA-524 Yuba City & County/Sutter County CoC; Napa: CA-517 Napa City & County CoC; Alameda: CA-502 Oakland, Berkeley/Alameda County CoC. Los Angeles uses the publisher's Los Angeles County row, which covers the Los Angeles City and County, Long Beach, Pasadena, and Glendale CoCs. California value is the published statewide row.",
+      "note": "Published by the California Interagency Council on Homelessness (Cal ICH) from HDIS, calendar years 2020 to 2025. Measure 3 counts people who exited the homelessness response system to permanent housing plus people who moved into permanent housing within the system. Cal ICH publishes this measure as a count of people; the dataset publishes no percent of exits. Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), so counties that share a CoC show the same number. County to CoC: Butte: CA-519 Chico, Paradise/Butte County CoC; Colusa: CA-523 Colusa, Glenn, Trinity Counties CoC; Del Norte: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Glenn: CA-523 Colusa, Glenn, Trinity Counties CoC; Humboldt: CA-522 Humboldt County CoC; Lake: CA-529 Lake County CoC; Mendocino: CA-509 Mendocino County CoC; Shasta: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Tehama: CA-527 Tehama County CoC; Trinity: CA-523 Colusa, Glenn, Trinity Counties CoC; Siskiyou: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Sierra: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Lassen: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Modoc: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Plumas: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Nevada: CA-531 Nevada County CoC; Los Angeles: Los Angeles County; San Bernardino: CA-609 San Bernardino City & County CoC; Sonoma: CA-504 Santa Rosa, Petaluma/Sonoma County CoC; Marin: CA-507 Marin County CoC; Sutter: CA-524 Yuba City & County/Sutter County CoC; Napa: CA-517 Napa City & County CoC; Yolo: CA-521 Davis, Woodland/Yolo County CoC; Solano: CA-518 Vallejo/Solano County CoC; Placer: CA-515 Roseville, Rocklin/Placer County CoC; Yuba: CA-524 Yuba City & County/Sutter County CoC; Alameda: CA-502 Oakland, Berkeley/Alameda County CoC. Los Angeles uses the publisher's Los Angeles County row, which covers the Los Angeles City and County, Long Beach, Pasadena, and Glendale CoCs. California value is the published statewide row.",
       "source_url": "https://data.ca.gov/dataset/ca-system-performance-measures-statewide-and-by-coc/resource/e02178d9-1d34-4798-9979-f50af9f1742e",
       "trend": {
         "periods": [
@@ -342,6 +422,38 @@
             948,
             747
           ],
+          "Lassen": [
+            460,
+            519,
+            621,
+            721,
+            948,
+            747
+          ],
+          "Modoc": [
+            460,
+            519,
+            621,
+            721,
+            948,
+            747
+          ],
+          "Plumas": [
+            460,
+            519,
+            621,
+            721,
+            948,
+            747
+          ],
+          "Nevada": [
+            88,
+            141,
+            207,
+            291,
+            259,
+            283
+          ],
           "Los Angeles": [
             12656,
             12745,
@@ -390,6 +502,38 @@
             380,
             349
           ],
+          "Yolo": [
+            657,
+            567,
+            711,
+            779,
+            515,
+            582
+          ],
+          "Solano": [
+            539,
+            557,
+            643,
+            617,
+            627,
+            636
+          ],
+          "Placer": [
+            479,
+            393,
+            697,
+            563,
+            440,
+            493
+          ],
+          "Yuba": [
+            524,
+            661,
+            758,
+            952,
+            757,
+            613
+          ],
           "Alameda": [
             2112,
             2689,
@@ -427,18 +571,26 @@
         "Trinity": 2.2,
         "Siskiyou": 3.5,
         "Sierra": 3.5,
+        "Lassen": 3.5,
+        "Modoc": 3.5,
+        "Plumas": 3.5,
+        "Nevada": 4.8,
         "Los Angeles": 7.6,
         "San Bernardino": 8.3,
         "Sonoma": 6.4,
         "Marin": 6.4,
         "Sutter": 7.7,
         "Napa": 7.7,
+        "Yolo": 5.2,
+        "Solano": 11.7,
+        "Placer": 7.9,
+        "Yuba": 7.7,
         "Alameda": 11.3
       },
       "california": 8.5,
       "california_source": "published",
       "higher_is_worse": true,
-      "note": "Published by the California Interagency Council on Homelessness (Cal ICH) from HDIS, calendar years 2020 to 2025. The data dictionary defines Measure 5 as returns within 6 months of exit to permanent housing. Cal ICH stores the share as a decimal fraction (for example 0.085); the value shown is that fraction multiplied by 100 and rounded to one decimal. Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), so counties that share a CoC show the same number. County to CoC: Butte: CA-519 Chico, Paradise/Butte County CoC; Colusa: CA-523 Colusa, Glenn, Trinity Counties CoC; Del Norte: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Glenn: CA-523 Colusa, Glenn, Trinity Counties CoC; Humboldt: CA-522 Humboldt County CoC; Lake: CA-529 Lake County CoC; Mendocino: CA-509 Mendocino County CoC; Shasta: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Tehama: CA-527 Tehama County CoC; Trinity: CA-523 Colusa, Glenn, Trinity Counties CoC; Siskiyou: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Sierra: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Los Angeles: Los Angeles County; San Bernardino: CA-609 San Bernardino City & County CoC; Sonoma: CA-504 Santa Rosa, Petaluma/Sonoma County CoC; Marin: CA-507 Marin County CoC; Sutter: CA-524 Yuba City & County/Sutter County CoC; Napa: CA-517 Napa City & County CoC; Alameda: CA-502 Oakland, Berkeley/Alameda County CoC. Los Angeles uses the publisher's Los Angeles County row, which covers the Los Angeles City and County, Long Beach, Pasadena, and Glendale CoCs. California value is the published statewide row.",
+      "note": "Published by the California Interagency Council on Homelessness (Cal ICH) from HDIS, calendar years 2020 to 2025. The data dictionary defines Measure 5 as returns within 6 months of exit to permanent housing. Cal ICH stores the share as a decimal fraction (for example 0.085); the value shown is that fraction multiplied by 100 and rounded to one decimal. Values are Continuum of Care (CoC) totals from the Homelessness Data Integration System (HDIS), so counties that share a CoC show the same number. County to CoC: Butte: CA-519 Chico, Paradise/Butte County CoC; Colusa: CA-523 Colusa, Glenn, Trinity Counties CoC; Del Norte: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Glenn: CA-523 Colusa, Glenn, Trinity Counties CoC; Humboldt: CA-522 Humboldt County CoC; Lake: CA-529 Lake County CoC; Mendocino: CA-509 Mendocino County CoC; Shasta: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Tehama: CA-527 Tehama County CoC; Trinity: CA-523 Colusa, Glenn, Trinity Counties CoC; Siskiyou: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Sierra: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Lassen: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Modoc: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Plumas: CA-516 Redding/Shasta, Siskiyou, Lassen, Plumas, Del Norte, Modoc, Sierra Counties CoC; Nevada: CA-531 Nevada County CoC; Los Angeles: Los Angeles County; San Bernardino: CA-609 San Bernardino City & County CoC; Sonoma: CA-504 Santa Rosa, Petaluma/Sonoma County CoC; Marin: CA-507 Marin County CoC; Sutter: CA-524 Yuba City & County/Sutter County CoC; Napa: CA-517 Napa City & County CoC; Yolo: CA-521 Davis, Woodland/Yolo County CoC; Solano: CA-518 Vallejo/Solano County CoC; Placer: CA-515 Roseville, Rocklin/Placer County CoC; Yuba: CA-524 Yuba City & County/Sutter County CoC; Alameda: CA-502 Oakland, Berkeley/Alameda County CoC. Los Angeles uses the publisher's Los Angeles County row, which covers the Los Angeles City and County, Long Beach, Pasadena, and Glendale CoCs. California value is the published statewide row.",
       "source_url": "https://data.ca.gov/dataset/ca-system-performance-measures-statewide-and-by-coc/resource/e02178d9-1d34-4798-9979-f50af9f1742e",
       "trend": {
         "periods": [
@@ -546,6 +698,38 @@
             4.9,
             3.5
           ],
+          "Lassen": [
+            6.6,
+            4.1,
+            5.2,
+            3.8,
+            4.9,
+            3.5
+          ],
+          "Modoc": [
+            6.6,
+            4.1,
+            5.2,
+            3.8,
+            4.9,
+            3.5
+          ],
+          "Plumas": [
+            6.6,
+            4.1,
+            5.2,
+            3.8,
+            4.9,
+            3.5
+          ],
+          "Nevada": [
+            14.5,
+            15.6,
+            10.9,
+            10.7,
+            8.1,
+            4.8
+          ],
           "Los Angeles": [
             6.5,
             8.6,
@@ -592,6 +776,38 @@
             8.6,
             1.8,
             10.2,
+            7.7
+          ],
+          "Yolo": [
+            6.4,
+            8.1,
+            9.6,
+            5.3,
+            2.1,
+            5.2
+          ],
+          "Solano": [
+            7.6,
+            9.1,
+            4.3,
+            8.5,
+            11.4,
+            11.7
+          ],
+          "Placer": [
+            10.2,
+            12.0,
+            7.5,
+            5.1,
+            5.2,
+            7.9
+          ],
+          "Yuba": [
+            2.2,
+            11.6,
+            10.8,
+            4.9,
+            13.7,
             7.7
           ],
           "Alameda": [

@@ -25,7 +25,15 @@
         "Marin": 9.6,
         "Sutter": 16.4,
         "Napa": 15.4,
-        "Alameda": 17.8
+        "Alameda": 17.8,
+        "Lassen": 9.0,
+        "Modoc": 6.3,
+        "Nevada": 2.8,
+        "Placer": 5.1,
+        "Plumas": 2.9,
+        "Solano": 12.1,
+        "Yolo": 12.6,
+        "Yuba": 8.9
       },
       "california": 17.5,
       "california_source": "published",
@@ -51,7 +59,15 @@
         "Marin": 0.6,
         "Sutter": 1.2,
         "Napa": 1.0,
-        "Alameda": 0.3
+        "Alameda": 0.3,
+        "Lassen": 1.1,
+        "Modoc": 2.8,
+        "Nevada": 0.6,
+        "Placer": 0.4,
+        "Plumas": 1.2,
+        "Solano": 0.5,
+        "Yolo": 0.8,
+        "Yuba": 1.2
       }
     }
   ],
