@@ -5,7 +5,7 @@ Source: data.chhs.ca.gov dataset 'bh-county-profile' (DHCS), resources
   Performance            cd6336be-070d-4045-a2ed-6501f636cb80  (Behavioral Health Transformation measures, FY 2024-25)
   Integrated Plan Status 3025720c-23b6-44d4-9fc7-71add7b71638  (county Integrated Plans, FY 2026-27 to 2028-29)
   Overview               22d05142-ec81-4975-9149-bb8d3cd8be3f  (Medi-Cal enrollment, penetration rates, managed care plans)
-County names differ by file ('Butte', 'Butte County', 'BUTTE'); Sutter is reported as the combined Sutter-Yuba
+County names differ by file ('Butte', 'Butte County', 'BUTTE'); Sutter and Yuba are reported as the combined Sutter-Yuba
 behavioral health county in the Performance and Integrated Plan files ('Sutter/Yuba', 'Sutter-Yuba County').
 Units for the Performance measures come from the DHCS Behavioral Health Transformation Performance Measures Report
 (https://www.dhcs.ca.gov/behavioral-health-transformation/behavioral-health-transformation-performance-measures-report/).
@@ -66,9 +66,14 @@ def fiscal(year):
     return f"FY {a}-{b[-2:]}"
 
 
+def pick(by, c):
+    """Value for a county. Yuba shows the combined Sutter-Yuba row where DHCS publishes no separate Yuba row."""
+    return by.get("Sutter") if c == "Yuba" and "Yuba" not in by else by.get(c)
+
+
 def fill(by):
-    """Dict keyed by normalized county name to the 17-county values dict."""
-    return {c: by.get(c) for c in COUNTIES}
+    """Dict keyed by normalized county name to the dashboard counties' values dict."""
+    return {c: pick(by, c) for c in COUNTIES}
 
 
 # ---------------------------------------------------------------- bhPerf
@@ -137,7 +142,7 @@ def bh_perf():
         unit_text = "a percent" if unit == "percent" else "a rate per 10,000"
         note = (f"DHCS Behavioral Health Transformation measure {PERF_CODE[mid]} under the goal '{goal}', published "
                 f"in the Behavioral Health Public County Profile Performance file for {period} as {unit_text}. "
-                "Sutter County value is the combined Sutter-Yuba behavioral health county value. "
+                "Sutter and Yuba counties show the combined Sutter-Yuba behavioral health county value. "
                 "California value is the DHCS 'State' row.")
         if n_sup:
             note += f" DHCS suppressed {n_sup} of the dashboard counties for small numbers."
@@ -188,7 +193,7 @@ def bh_plan():
         ]:
             vals = fill(by)
             n_sup = sum(1 for v in vals.values() if v == "suppressed")
-            note = (base_note + f"'Grand Total' row of the '{dtl}' projection. Sutter County value is the combined "
+            note = (base_note + f"'Grand Total' row of the '{dtl}' projection. Sutter and Yuba counties show the combined "
                     "Sutter-Yuba behavioral health county plan. DHCS publishes no statewide total in this file.")
             if n_sup:
                 note += f" DHCS suppressed {n_sup} of the dashboard counties for small numbers."
@@ -213,7 +218,7 @@ def bh_plan():
             "note": (base_note + f"FINAL_ADJUSTED_ALLOCATION for the '{dtl}' component: the base allocation after "
                      "any Housing Intervention exemption adjustment and funding transfer request. Base allocations "
                      "under the Behavioral Health Services Act are 35 percent Behavioral Health Services and Supports, "
-                     "35 percent Full Service Partnership and 30 percent Housing Intervention. Sutter County value is "
+                     "35 percent Full Service Partnership and 30 percent Housing Intervention. Sutter and Yuba counties show "
                      "the combined Sutter-Yuba behavioral health county plan. DHCS publishes no statewide value in "
                      "this file."),
             "source_url": src(RES_PLAN),
@@ -232,9 +237,9 @@ def bh_plan():
     measures.append({
         "id": "bhsa_projected_revenue", "label": "Projected Behavioral Health Services Act revenue", "unit": "dollars",
         "period": fiscal(y0), "values": rev_vals, "california": None, "california_source": "published", "higher_is_worse": None,
-        "trend": {"periods": [fiscal(y) for y in years], "values": {c: [rev_by_year[y].get(c) if isinstance(rev_by_year[y].get(c), (int, float)) else None for y in years] for c in COUNTIES}, "california": [None for y in years]},
+        "trend": {"periods": [fiscal(y) for y in years], "values": {c: [pick(rev_by_year[y], c) if isinstance(pick(rev_by_year[y], c), (int, float)) else None for y in years] for c in COUNTIES}, "california": [None for y in years]},
         "note": (base_note + "'Total Revenue' under the Revenue dimension: the BHSA revenue the county projects for each fiscal year of "
-                 "the plan period. Sutter County value is the combined Sutter-Yuba behavioral health county plan. DHCS publishes no statewide total in this file."),
+                 "the plan period. Sutter and Yuba counties show the combined Sutter-Yuba behavioral health county plan. DHCS publishes no statewide total in this file."),
         "source_url": src(RES_PLAN),
     })
     pr = [r for r in recs if (r["DIMENSION"] or "").strip() == "Prudent Reserve"]
@@ -247,7 +252,7 @@ def bh_plan():
             "id": mid, "label": label, "unit": "dollars", "period": "FY 2026-27 to 2028-29 plan", "values": vals,
             "california": None, "california_source": "published", "higher_is_worse": None,
             "note": (base_note + f"'{dtl}' under the Prudent Reserve dimension. The prudent reserve is the fund counties set aside under the "
-                     "Behavioral Health Services Act to sustain services when revenue falls. Sutter County value is the combined Sutter-Yuba "
+                     "Behavioral Health Services Act to sustain services when revenue falls. Sutter and Yuba counties show the combined Sutter-Yuba "
                      "behavioral health county plan. DHCS publishes no statewide value in this file."),
             "source_url": src(RES_PLAN),
         })
@@ -257,7 +262,9 @@ def bh_plan():
 def bh_plan_info():
     """Text facts from each county's Integrated Plan: county-selected goal, plan status, approved exemptions, funding transfers."""
     recs = records(RES_PLAN)
+    has_yuba = any(norm(r["COUNTY_NAME"]) == "Yuba" for r in recs)
     def get(c, dim, dtl=None, year=None, field="VALUE"):
+        if c == "Yuba" and not has_yuba: c = "Sutter"  # one combined Sutter-Yuba plan
         for r in recs:
             if norm(r["COUNTY_NAME"]) != c or (r["DIMENSION"] or "").strip() != dim: continue
             if dtl and (r["DIMENSION_DTL"] or "").strip() != dtl: continue
