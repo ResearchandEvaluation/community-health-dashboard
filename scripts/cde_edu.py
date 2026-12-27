@@ -264,6 +264,15 @@ def caaspp():
         years.append((label, url))
         data[label] = got
         print(" ", url, len(got[1]), len(got[2]))
+    # If the test score site is down for some or all years, stop here so the last saved file stays as it is.
+    try:
+        saved = json.load(open(os.path.join(OUT, "cdeTest.json")))["measures"]
+    except Exception:
+        saved = []
+    have = {p for m in saved for p in ((m.get("trend") or {}).get("periods") or [m["period"].replace(" school year", "")])}
+    lost = sorted(have - set(data))
+    if not data or lost:
+        raise SystemExit("CAASPP site did not return every year (missing: " + (", ".join(lost) or "all") + "). Keeping the last saved test scores.")
     # CDE renamed the achievement levels in 2025-26 (Advanced, Proficient, Developing, Minimal). Years reported with the
     # earlier levels (standard exceeded, met, nearly met, not met) form one trend; years with the new levels form another.
     new = [(y, u) for y, u in years if data[y][1].get("California", {}).get("levels") == "new"]
@@ -287,6 +296,8 @@ def caaspp():
 
 
 def write(key, ms):
+    if not ms:
+        raise SystemExit(key + ": no measures to write. Keeping the last saved file.")
     json.dump({"key": key, "measures": ms}, open(os.path.join(OUT, key + ".json"), "w"), indent=1)
     print("wrote", key, ms[0]["period"], ms[0]["values"].get("Lake"), ms[0]["california"])
 
