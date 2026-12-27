@@ -15,6 +15,7 @@ COUNTIES = {
     "Lake": "06033", "Mendocino": "06045", "Shasta": "06089", "Tehama": "06103", "Trinity": "06105", "Sierra": "06091",
     "Siskiyou": "06093", "Los Angeles": "06037", "San Bernardino": "06071", "Sonoma": "06097",
     "Marin": "06041", "Sutter": "06101", "Napa": "06055", "Alameda": "06001",
+    "Lassen": "06035", "Modoc": "06049", "Nevada": "06057", "Placer": "06061", "Plumas": "06063", "Solano": "06095", "Yolo": "06113", "Yuba": "06115",
 }
 FILES = {
     "hpsaPC": ("https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv", "primary care"),
