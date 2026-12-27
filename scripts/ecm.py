@@ -11,7 +11,7 @@ A Community Support counts as available from a plan when the plan reports at lea
 contract for it in the latest quarter (DHCS Chart 4.5.2). The DHCS plan elections PDF is not used:
 the DHCS website blocks automated downloads.
 """
-import os, sys, json, re, urllib.request, urllib.parse
+import os, sys, json, re, datetime, urllib.request, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SVC = ["Housing Transition Navigation Services","Housing Deposits","Housing Tenancy and Sustaining Services","Short-Term Post-Hospitalization Housing","Recuperative Care (Medical Respite)","Respite Services","Day Habilitation Programs","Nursing Facility Transition/Diversion to Assisted Living Facilities","Community Transition Services/Nursing Facility Transition to a Home","Personal Care and Homemaker Services","Environmental Accessibility Adaptations (Home Modifications)","Medically Tailored Meals or Medically Supportive Food","Sobering Centers","Asthma Remediation"]
 
@@ -55,6 +55,14 @@ def pull(layer):
     os.makedirs(RAW, exist_ok=True)
     json.dump(rows, open(os.path.join(RAW, f"ecm_{layer}.json"), "w"))
     return rows
+
+def period_text(end):
+    """The 12 months ending on the date DHCS publishes: '03/31/2026' gives 'April 1, 2025 to March 31, 2026'."""
+    if not end: return ""
+    e = datetime.datetime.strptime(end, "%m/%d/%Y").date()
+    st = (e + datetime.timedelta(days=1)).replace(year=(e + datetime.timedelta(days=1)).year - 1)
+    f = lambda d: f"{d.strftime('%B')} {d.day}"
+    return f"{f(st)} to {f(e)}, {e.year}" if st.year == e.year else f"{f(st)}, {st.year} to {f(e)}, {e.year}"
 
 def pick_period(rows, field):
     ps = sorted({r[field] for r in rows if r.get(field)})
@@ -130,15 +138,15 @@ def main():
         if c in use and r.get("Quarter") in qs:
             o = slot(c, plan(r["MCP"])); qi = qs.index(r["Quarter"])
             for i, f in enumerate(POF_FIELDS + ["Child___Birth_Equity"]): o["pof"][i][qi] = uv(r.get(f, r.get("Children_and_Youth___Birth_Equity")))
-    tab = {"ECMD": {"state": {}, "counties": counties, "meta": {"cs_contracts_period": q55, "ecm_pof_period": q33, "period_end": period_end}},
+    period = period_text(period_end)
+    tab = {"ECMD": {"state": {}, "counties": counties, "meta": {"cs_contracts_period": q55, "ecm_pof_period": q33, "period_end": period_end, "period_text": period}},
            "ECMD_PUB": pub, "ECM_USE": {"q": qs, "d": use}}
     os.makedirs(OUT, exist_ok=True)
     json.dump(tab, open(os.path.join(OUT, "ecm_tab.json"), "w"), separators=(",", ":"))
-    year = period_end[-4:] if period_end else ""
     src = "https://data.chhs.ca.gov/dataset/chart-1-5-county-penetration-rates-for-ecm-in-the-last-12-months-of-the-reporting-period"
     json.dump({"key": "ecm", "measures": [
-        {"id": "ecm_pct", "label": "Medi-Cal managed care members who received Enhanced Care Management (ECM)", "unit": "percent", "period": f"January 1 to December 31, {year}", "values": {c: pub["county"][c]["ecmPct"] for c in COUNTIES}, "california": None, "california_source": "published", "higher_is_worse": None, "note": f"DHCS county rate for {year}. DHCS publishes a statewide member count and does not publish a statewide rate.", "source_url": src},
-        {"id": "ecm_members", "label": "Members who received ECM", "unit": "count", "period": f"January 1 to December 31, {year}", "values": {c: pub["county"][c]["ecmMembers"] for c in COUNTIES}, "california": pub["state"]["ecmMembers12"], "california_source": "published", "higher_is_worse": None, "note": f"DHCS count for {year}.", "source_url": src}]},
+        {"id": "ecm_pct", "label": "Medi-Cal managed care members who received Enhanced Care Management (ECM)", "unit": "percent", "period": period, "values": {c: pub["county"][c]["ecmPct"] for c in COUNTIES}, "california": None, "california_source": "published", "higher_is_worse": None, "note": f"DHCS county rate for {period}. DHCS publishes a statewide member count and does not publish a statewide rate.", "source_url": src},
+        {"id": "ecm_members", "label": "Members who received ECM", "unit": "count", "period": period, "values": {c: pub["county"][c]["ecmMembers"] for c in COUNTIES}, "california": pub["state"]["ecmMembers12"], "california_source": "published", "higher_is_worse": None, "note": f"DHCS count for {period}.", "source_url": src}]},
         open(os.path.join(OUT, "ecm.json"), "w"), indent=1)
     # checks
     problems = []

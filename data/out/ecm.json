@@ -5,7 +5,7 @@
    "id": "ecm_pct",
    "label": "Medi-Cal managed care members who received Enhanced Care Management (ECM)",
    "unit": "percent",
-   "period": "January 1 to December 31, 2026",
+   "period": "April 1, 2025 to March 31, 2026",
    "values": {
     "Butte": 3.7,
     "Colusa": 4.63,
@@ -38,14 +38,14 @@
    "california": null,
    "california_source": "published",
    "higher_is_worse": null,
-   "note": "DHCS county rate for 2026. DHCS publishes a statewide member count and does not publish a statewide rate.",
+   "note": "DHCS county rate for April 1, 2025 to March 31, 2026. DHCS publishes a statewide member count and does not publish a statewide rate.",
    "source_url": "https://data.chhs.ca.gov/dataset/chart-1-5-county-penetration-rates-for-ecm-in-the-last-12-months-of-the-reporting-period"
   },
   {
    "id": "ecm_members",
    "label": "Members who received ECM",
    "unit": "count",
-   "period": "January 1 to December 31, 2026",
+   "period": "April 1, 2025 to March 31, 2026",
    "values": {
     "Butte": 3140,
     "Colusa": 469,
@@ -78,7 +78,7 @@
    "california": 380552,
    "california_source": "published",
    "higher_is_worse": null,
-   "note": "DHCS count for 2026.",
+   "note": "DHCS count for April 1, 2025 to March 31, 2026.",
    "source_url": "https://data.chhs.ca.gov/dataset/chart-1-5-county-penetration-rates-for-ecm-in-the-last-12-months-of-the-reporting-period"
   }
  ]
