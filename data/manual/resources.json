@@ -92,6 +92,12 @@
       "description": "DHCS tool showing how each county plans, funds, and delivers behavioral health services under the BHSA, including county spending plans, demographics, homelessness and housing services, and draft Integrated Plans. Select your county in the tool."
     },
     {
+      "group": "bht",
+      "title": "Statewide Overview of County Integrated Plans, FY 2026 to 2029",
+      "url": "https://www.dhcs.ca.gov/wp-content/uploads/2026/12/Statewide-Overview-of-County-Integrated-Plans-BHSA-FY-26-29.pdf",
+      "description": "DHCS report on county Integrated Plans across California, with projected statewide spending by funding source and type of service, people expected to be served, and the statewide goals counties selected."
+    },
+    {
       "group": "phil",
       "title": "PHIL on YouTube",
       "url": "https://www.youtube.com/@pophealthinnovationlab",
