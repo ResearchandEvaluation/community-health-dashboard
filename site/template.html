@@ -20,6 +20,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 @media (max-width: 700px){.phil-nav{flex-wrap:nowrap !important;overflow-x:auto;padding-bottom:6px}.phil-nav button,.phil-nav span{flex-shrink:0;white-space:nowrap}.phil-navrow{flex-wrap:nowrap !important}}
 @media print{nav,.phil-noprint,header{display:none !important}#phil-dash-scroll{height:auto !important;overflow:visible !important}main{padding:0 !important;max-width:none !important}.phil-print-only{display:block !important}body{background:#ffffff !important}.phil-prow{break-inside:avoid}h3{break-after:avoid}}
 .phil-print-only{display:none}
+@media print{#phil-dash-scroll:has(.pg-doc) footer,#phil-dash-scroll:has(.pg-doc) a[href*="feedback"]{display:none !important}#phil-dash-scroll:has(.pg-one) img[src="assets/phil-logo.png"]{height:64px !important;margin:-8px 0 -12px -12px !important}#phil-dash-scroll:has(.pg-one)>div:first-child{padding:0 !important;border:none !important}.pg-one{gap:4px !important;zoom:.8}#phil-dash-scroll:has(.pg-one) main{padding:0 !important}.pg-one .phil-prow{padding:4px 0 !important}.pg-one h3{font-size:19px !important}.pg-one .pg-head{margin:4px 0 2px !important}.pg-one .pg-cols{padding:2px 0 !important}.pg-one .pg-sec:not(.phil-noprint) ~ .pg-sec .pg-cols{display:none !important}}
 </style>
 <style>.phil-loading{font-family:Arial,sans-serif;padding:40px;color:#12365b}</style>
 </head>
@@ -115,6 +116,7 @@ button:focus-visible{outline:2px solid #12365b;outline-offset:2px}
 <span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 28px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #e3f1f8, #8cc9e4 50%, #2a7fa8); display: inline-block"></span>All California counties, lowest to highest</span>
 </div>
 </div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5"><span style="font-weight: 600">Need data for a grant, plan, or meeting?</span> <button type="button" onClick="{{goGuide}}" style="padding: 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; text-decoration: underline">Answer a few questions to get a suggested county profile</button></p>
 </div>
 </div>
 </div>
@@ -1210,14 +1212,44 @@ A card with none of these shows the county's value alone.</li>
 </sc-if>
 
 <sc-if value="{{showProfile}}" hint-placeholder-val="{{false}}">
-<section style="display: flex; flex-direction: column; gap: 24px">
+<section class="{{prof.g.docClass}}" style="display: flex; flex-direction: column; gap: 24px">
 <div class="phil-noprint" style="display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 8px; flex: 1 1 480px; min-width: 0">
 <h2 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 34px; line-height: 1.2; color: #039862">Print Your County Profile</h2>
 <p style="margin: 0; max-width: 820px; font-size: 16px; line-height: 1.55">The measures on this dashboard for the county chosen in the County menu, on printable pages. Choose the topics you need. Use it for planning meetings, community health assessments, or a Data Walk.</p>
 </div>
 </div>
+<sc-if value="{{prof.g.choose}}" hint-placeholder-val="{{true}}">
+<div class="phil-noprint" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<div style="background: #e6f5ec; border: 1px solid #b5dfc6; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start"><h3 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 24px; color: #12365b">Get a suggested profile</h3><p style="margin: 0; font-size: 16px; line-height: 1.5">Answer a few questions about your work and see measures that fit. You can add or remove anything after.</p><button type="button" onClick="{{prof.g.start}}" style="min-height: 44px; padding: 10px 20px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; background: #02784d; color: #ffffff; border: 1px solid #02784d; margin-top: auto">Help me build my profile</button></div>
+<div style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start"><h3 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 24px; color: #12365b">Choose your own measures</h3><p style="margin: 0; font-size: 16px; line-height: 1.5">Start with every measure for the county, then pick topics and remove what you do not need.</p><button type="button" onClick="{{prof.g.self}}" style="min-height: 44px; padding: 10px 20px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; background: #ffffff; color: #12365b; border: 1px solid #12365b; margin-top: auto">I'll choose myself</button></div>
+</div>
+</sc-if>
+<sc-if value="{{prof.g.asking}}" hint-placeholder-val="{{false}}">
+<div class="phil-noprint" style="background: #ffffff; border: 1px solid #c9d3dd; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 20px; max-width: 860px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #30718d">{{prof.g.progress}}</span><div aria-hidden="true" style="height: 6px; border-radius: 3px; background: #dee3e8"><div style="{{prof.g.bar}}"></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 id="pg-q" tabindex="-1" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 26px; line-height: 1.25; color: #12365b; outline: none">{{prof.g.q}}</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3d556e">{{prof.g.hint}}</p></div>
+<div role="group" aria-labelledby="pg-q" style="{{prof.g.optWrap}}">
+<sc-for list="{{prof.g.opts}}" as="o" hint-placeholder-count="5"><button type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="{{o.style}}"><span style="font-size: 15px; font-weight: 600; line-height: 1.35">{{o.label}}</span><sc-if value="{{o.hasDesc}}" hint-placeholder-val="{{false}}"><span style="font-size: 14px; line-height: 1.4">{{o.desc}}</span></sc-if></button></sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; border-top: 1px solid #dee3e8; padding-top: 18px">
+<button type="button" onClick="{{prof.g.back}}" style="min-height: 44px; padding: 10px 20px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; background: #ffffff; color: #12365b; border: 1px solid #73889e">Back</button>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><sc-if value="{{prof.g.canSkip}}" hint-placeholder-val="{{true}}"><button type="button" onClick="{{prof.g.skip}}" style="min-height: 44px; padding: 10px 20px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; background: transparent; color: #496b9c; border: none; text-decoration: underline">Skip this question</button></sc-if><button type="button" onClick="{{prof.g.next}}" aria-disabled="{{prof.g.nextOff}}" style="{{prof.g.nextStyle}}">{{prof.g.nextLabel}}</button></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{prof.g.done}}" hint-placeholder-val="{{false}}">
+<div class="phil-noprint" style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 12px; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 id="pg-done" tabindex="-1" style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 24px; color: #12365b; outline: none">{{prof.g.doneTitle}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; max-width: 860px">{{prof.g.doneText}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; line-height: 1.5"><sc-for list="{{prof.g.summary}}" as="a" hint-placeholder-count="5"><span><span style="color: #526c87">{{a.q}}: </span><span style="font-weight: 600">{{a.a}}</span> <button type="button" onClick="{{a.edit}}" aria-label="{{a.aria}}" style="padding: 4px; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: underline">Change</button></span></sc-for></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 14px; font-weight: 600">Add another issue:</span><sc-for list="{{prof.g.addIssues}}" as="x" hint-placeholder-count="6"><button type="button" onClick="{{x.pick}}" aria-pressed="{{x.pressed}}" style="{{x.style}}">{{x.label}}</button></sc-for></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px"><button type="button" onClick="{{prof.g.restart}}" style="padding: 6px 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: underline">Start over</button><button type="button" onClick="{{prof.g.self}}" style="padding: 6px 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: underline">See every measure instead</button></div>
+</div>
+</sc-if>
+<sc-if value="{{prof.g.manual}}" hint-placeholder-val="{{false}}">
 <div class="phil-noprint" style="display: flex; flex-direction: column; gap: 10px">
+<button type="button" onClick="{{prof.g.start}}" style="align-self: flex-start; padding: 6px 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; text-decoration: underline">Get a suggested profile instead</button>
 <h3 style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #30718d">Topics to Include</h3>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3d556e">Select the topics you need, then remove any single measure with the Remove button on its row. The PDF includes only what is shown.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
@@ -1226,7 +1258,8 @@ A card with none of these shows the county's value alone.</li>
 <button type="button" onClick="{{prof.pickNone}}" style="min-height: 40px; padding: 6px 14px; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: underline">Clear all</button>
 </div>
 </div>
-<sc-if value="{{prof.noCounty}}" hint-placeholder-val="{{false}}">
+</sc-if>
+<sc-if value="{{prof.g.needCounty}}" hint-placeholder-val="{{false}}">
 <div style="border: 2px dashed #73889e; border-radius: 10px; padding: 24px 28px; background: #f8fafb; display: flex; flex-direction: column; gap: 14px">
 <div style="font-size: 17px; font-weight: 700; color: #12365b">Choose a county to build its profile.</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
@@ -1236,7 +1269,7 @@ A card with none of these shows the county's value alone.</li>
 </div>
 </div>
 </sc-if>
-<sc-if value="{{prof.hasCounty}}" hint-placeholder-val="{{true}}">
+<sc-if value="{{prof.g.showBody}}" hint-placeholder-val="{{true}}">
 <div class="phil-noprint" style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; background: #e6f5ec; border: 1px solid #b5dfc6; border-radius: 12px; padding: 16px 20px">
 <button type="button" onClick="{{prof.doPrint}}" style="min-height: 48px; padding: 10px 22px; border-radius: 999px; border: none; background: #12365b; color: #ffffff; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Print or save as PDF</button>
 <span style="font-size: 14px; line-height: 1.5; color: #24384d">If the button does nothing, use your browser's Print command (Cmd + P on a Mac, Ctrl + P on Windows) and choose Save as PDF.</span>
@@ -1246,28 +1279,40 @@ A card with none of these shows the county's value alone.</li>
 <h2 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 32px; color: #12365b">{{prof.countyLabel}} Profile</h2>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3d556e">Population Health Innovation Lab (PHIL), a program of the Public Health Institute. All values are published by their sources. Full sources and notes: dashboard.pophealthinnovationlab.org</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; background: #fbf4e6; border: 1px solid #ead9b8; border-radius: 10px; padding: 14px 18px; font-size: 15px; line-height: 1.5; color: #12365b"><span style="font-weight: 600">Want different measures for your county?</span><span>Reach out to <a href="mailto:research@pophealthinnovationlab.org" style="color: #496b9c; font-weight: 600">research@pophealthinnovationlab.org</a> and PHIL will work with you.</span></div>
+<div class="{{prof.g.wantClass}}" style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; background: #fbf4e6; border: 1px solid #ead9b8; border-radius: 10px; padding: 14px 18px; font-size: 15px; line-height: 1.5; color: #12365b"><span style="font-weight: 600">Want different measures for your county?</span><span>Reach out to <a href="mailto:research@pophealthinnovationlab.org" style="color: #496b9c; font-weight: 600">research@pophealthinnovationlab.org</a> and PHIL will work with you.</span></div>
 <sc-if value="{{prof.noTopics}}" hint-placeholder-val="{{false}}">
 <div class="phil-noprint" style="border: 2px dashed #73889e; border-radius: 10px; padding: 24px; font-size: 16px; font-weight: 700; color: #12365b; background: #f8fafb">Select at least one topic above to build the profile.</div>
 </sc-if>
 <sc-for list="{{prof.sections}}" as="sec" hint-placeholder-count="6">
 <div class="{{sec.secClass}}" style="display: flex; flex-direction: column; gap: 0">
-<div class="{{sec.secClass}}" style="display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; justify-content: space-between; margin: 12px 0 8px">
+<div class="{{sec.headClass}}" style="display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; justify-content: space-between; margin: 12px 0 8px">
 <h3 style="margin: 0; font-family: Archer, Georgia, Cambria, serif; font-size: 22px; color: #12365b; border-left: 5px solid #039862; padding-left: 12px">{{sec.title}}</h3>
 <div class="phil-noprint" style="display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: 12px; color: #526c87"><span>{{sec.countText}}</span><button type="button" onClick="{{sec.toggleAll}}" style="padding: 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: underline">{{sec.allOnLabel}}</button></div>
 </div>
-<div style="display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(90px, 0.9fr) minmax(90px, 0.9fr) minmax(0, 1.6fr); gap: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #526c87; border-bottom: 2px solid #12365b; padding: 6px 0"><span>Measure</span><span style="text-align: right; padding-right: 12px">{{prof.countyLabel}}</span><span style="text-align: right; padding-right: 12px">California</span><span>Comparison</span></div>
+<sc-if value="{{sec.hasWhy}}" hint-placeholder-val="{{false}}"><p class="phil-noprint" style="margin: 0 0 8px; font-size: 14px; line-height: 1.5; color: #3d556e">{{sec.why}}</p></sc-if>
+<div class="pg-cols" style="display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(90px, 0.9fr) minmax(90px, 0.9fr) minmax(0, 1.6fr); gap: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #526c87; border-bottom: 2px solid #12365b; padding: 6px 0"><span>Measure</span><span style="text-align: right; padding-right: 12px">{{prof.countyLabel}}</span><span style="text-align: right; padding-right: 12px">California</span><span>Comparison</span></div>
 <sc-for list="{{sec.rows}}" as="r" hint-placeholder-count="8">
 <div class="{{r.rowClass}}" style="display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(90px, 0.9fr) minmax(90px, 0.9fr) minmax(0, 1.6fr); gap: 0; align-items: center; border-bottom: 1px solid #dee3e8; padding: 8px 0; {{r.rowStyle}}">
-<div style="display: flex; flex-direction: column; gap: 2px; padding-right: 12px"><span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #12365b">{{r.label}}</span><span style="font-size: 12px; color: #526c87">{{r.name}}, {{r.period}}</span><sc-if value="{{r.hasSrc}}" hint-placeholder-val="{{true}}"><a href="{{r.src}}" target="_blank" rel="noopener" style="font-size: 12px; color: #496b9c; text-decoration: underline; text-underline-offset: 2px">Source: {{r.srcName}}</a></sc-if></div>
+<div style="display: flex; flex-direction: column; gap: 2px; padding-right: 12px"><span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #12365b">{{r.label}}</span><span style="font-size: 12px; color: #526c87">{{r.name}}, {{r.period}}</span><sc-if value="{{r.hasCaution}}" hint-placeholder-val="{{false}}"><span style="font-size: 12px; font-weight: 600; color: #7a4b00">{{r.caution}}</span></sc-if><sc-if value="{{r.hasSrc}}" hint-placeholder-val="{{true}}"><a href="{{r.src}}" target="_blank" rel="noopener" style="font-size: 12px; color: #496b9c; text-decoration: underline; text-underline-offset: 2px">Source: {{r.srcName}}</a></sc-if></div>
 <div style="text-align: right; padding-right: 12px; font-size: 15px; font-weight: 600; color: #12365b">{{r.val}}</div>
 <div style="text-align: right; padding-right: 12px; font-size: 14px; color: #3d556e">{{r.ca}}</div>
 <div style="display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between"><sc-if value="{{r.hasCmp}}" hint-placeholder-val="{{true}}"><span style="{{r.cmpStyle}}">{{r.cmp}}</span></sc-if><button type="button" class="phil-noprint" onClick="{{r.toggle}}" style="{{r.toggleStyle}}">{{r.toggleLabel}}</button></div>
 </div>
 </sc-for>
+<sc-if value="{{sec.hasMore}}" hint-placeholder-val="{{false}}"><button type="button" class="phil-noprint" onClick="{{sec.more}}" aria-expanded="{{sec.moreOpen}}" style="align-self: flex-start; margin-top: 8px; min-height: 36px; padding: 6px 14px; border-radius: 999px; background: #ffffff; color: #12365b; border: 1px solid #73889e; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer">{{sec.moreLabel}}</button></sc-if>
 </div>
 </sc-for>
 <p style="margin: 8px 0 0; font-size: 12px; line-height: 1.5; color: #526c87">* California value from the BRFSS state survey, the direct survey behind the modeled PLACES county estimates. Comparisons appear only where the same dataset publishes a California value or values for every county. Ranks are among California counties; when a source does not publish all 58 counties, the profile shows which quarter the county falls in.</p>
+<sc-if value="{{prof.g.tribal}}" hint-placeholder-val="{{false}}">
+<div class="phil-noprint" style="background: #f8fafb; border: 1px solid #dee3e8; border-radius: 12px; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.55"><h3 style="margin: 0; font-size: 18px; color: #12365b">Tribal health data and support</h3><p style="margin: 0; max-width: 860px">Values in this profile cover all residents together. These offices work directly with Tribes and Indian Health Programs.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px 28px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 600"><a href="https://crihb.org/ctec/" target="_blank" rel="noopener">California Tribal Epidemiology Center (CTEC)</a></span><span>Part of the California Rural Indian Health Board (CRIHB). Health data, data sharing, and technical assistance, including help with the data sections of grant applications.</span><span><a href="mailto:epicenter@crihb.org">epicenter@crihb.org</a>, (916) 929-9761</span><a href="https://crihb.org/technical-assistance-request-form/" target="_blank" rel="noopener">Request technical assistance</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-weight: 600"><a href="https://www.dhcs.ca.gov/services/indian-health-program/ihp-contact-information/" target="_blank" rel="noopener">Office of Tribal Affairs, California Department of Health Care Services (DHCS)</a></span><span>The DHCS liaison with Tribes, Indian Health Programs, and urban Indian organizations, including on Medi-Cal.</span><span><a href="mailto:TribalAffairs@dhcs.ca.gov">TribalAffairs@dhcs.ca.gov</a>, (916) 449-5770</span></div>
+</div></div>
+</sc-if>
+<sc-if value="{{prof.g.done}}" hint-placeholder-val="{{false}}">
+<div class="phil-noprint" style="background: #f3e9d7; border-radius: 12px; padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.55"><h3 style="margin: 0; font-size: 18px; color: #12365b">Want help using this?</h3><p style="margin: 0">PHIL can help you interpret this profile or build it into a grant application, assessment, or plan. <a href="{{prof.g.mail}}" style="font-weight: 600">Ask PHIL</a></p><p style="margin: 0">Community partners can also see <button type="button" onClick="{{prof.g.goFit}}" style="padding: 0; border: none; background: transparent; color: #496b9c; font-family: inherit; font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: underline">where their services fit in county plans</button>.</p></div>
+</sc-if>
 </sc-if>
 </section>
 </sc-if>
@@ -2294,6 +2339,7 @@ A card with none of these shows the county's value alone.</li>
 
     var BHSA_INFO = __BHSA_INFO__;
     var TK = __TK__;
+    var PGUIDE = __PGUIDE__;
     var STRATA = __STRATA__;
     var REFRESH_LINE = "__REFRESH_LINE__";
     var STAGES = {
@@ -2336,13 +2382,34 @@ A card with none of these shows the county's value alone.</li>
     var REALM_LABEL = { 1: "Realm 1: Within the household", 2: "Realm 2: Beyond the household", 3: "Realm 3: Broader environment" };
     var REALM_BASE = "display: inline-block; align-self: flex-start; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600; line-height: 1.4; ";
     var REALM_STYLE = { 1: REALM_BASE + "background: #fde7d9; color: #8a3b12; border: 1px solid #f2b48f;", 2: REALM_BASE + "background: #e6e1f5; color: #3f2f7a; border: 1px solid #bcb0e3;", 3: REALM_BASE + "background: #dff1ea; color: #0b5a40; border: 1px solid #9fd3bd;" };
+    var MIHA_CARDS = [
+      { title: "Mental Health Screening", labels: ["Screened for mental health conditions, prenatal or postpartum", "Screened for mental health conditions, prenatal", "Screened for mental health conditions, postpartum"] },
+      { title: "Depression and Anxiety Symptoms", labels: ["Prenatal depression symptoms", "Postpartum depression symptoms", "Anxiety or depression symptoms, prenatal or postpartum", "Prenatal anxiety symptoms", "Postpartum anxiety symptoms", "Depression before pregnancy"] },
+      { title: "Need for and Receipt of Mental Health Care", labels: ["Perceived need for mental health care", "Receipt of mental health care when needed"] },
+      { title: "Health Care Use", topic: "Healthcare Utilization" },
+      { title: "Hardships and Support", topic: "Hardships and Support", first: ["Had a lot of bills they couldn't pay during pregnancy", "Self or partner lost job during pregnancy", "Homeless or did not have a regular place to sleep during pregnancy"] },
+      { title: "Nutrition and Food Programs", topic: "Nutrition" },
+      { title: "Health Insurance Coverage", topic: "Health Insurance Coverage", first: ["Had any gaps in insurance during pregnancy", "Prenatal Health Insurance: Medi-Cal", "Postpartum Health Insurance: Uninsured"] },
+      { title: "Substance Use", topic: "Substance Use" },
+      { title: "Intimate Partner Violence", topic: "Intimate Partner Violence" },
+      { title: "Health before Pregnancy", topic: "Health before Pregnancy" },
+      { title: "Delivery Experiences", topic: "Delivery Experiences" },
+      { title: "Breastfeeding", topic: "Breastfeeding", first: ["Ever breastfed", "Any breastfeeding, 3 months after delivery", "Exclusive breastfeeding, 3 months after delivery"] },
+      { title: "Infant Sleep", topic: "Infant Sleep" },
+      { title: "Family Planning", topic: "Family Planning" },
+      { title: "Racial Discrimination", topic: "Racial Discrimination" }
+    ];
+    // Direction for coloring CDPH's comparison: "worse" when higher is a harm, "better" when higher is a benefit.
+    // Measures not listed stay neutral (for example insurance type, program participation, contraception type).
+    var MIHA_DIR = { better: ["Screened for mental health conditions, prenatal or postpartum", "Screened for mental health conditions, prenatal", "Screened for mental health conditions, postpartum", "Receipt of mental health care when needed", "Initiated prenatal care in 1st trimester", "Had a postpartum medical visit", "Received a flu shot during pregnancy", "Received a Tdap vaccine during pregnancy", "Received dental care during pregnancy", "Had a usual source of pre-pregnancy care", "In good to excellent health before pregnancy", "Daily folic acid use, month before pregnancy", "Placed infant on back to sleep", "Ever breastfed", "Any breastfeeding, 1 week after delivery", "Any breastfeeding, 1 month after delivery", "Any breastfeeding, 3 months after delivery", "Exclusive breastfeeding, 1 week after delivery", "Exclusive breastfeeding, 1 month after delivery", "Exclusive breastfeeding, 3 months after delivery"],
+      worse: ["Prenatal depression symptoms", "Postpartum depression symptoms", "Anxiety or depression symptoms, prenatal or postpartum", "Prenatal anxiety symptoms", "Postpartum anxiety symptoms", "Depression before pregnancy", "Had any gaps in insurance during pregnancy", "Pre-pregnancy Health Insurance: Uninsured", "Prenatal Health Insurance: Uninsured", "Postpartum Health Insurance: Uninsured", "Infant Health Insurance: Uninsured", "Food insecurity during pregnancy", "Food insecurity, postpartum", "Did not have a support person present during delivery", "Rarely or never felt heard or listened to by providers during delivery", "Often experienced racial discrimination over their lifetime", "Often worried about racial discrimination for self or loved one", "Self or partner had to quit or change job due to child care problems", "Asthma before pregnancy", "Diabetes before pregnancy", "Hypertension before pregnancy", "Any alcohol use, 3rd trimester", "Any binge drinking, 3 months before pregnancy", "Any cannabis use during pregnancy", "Any cannabis use, postpartum", "Any cigarette smoking, 3 months before pregnancy", "Any cigarette smoking, 3rd trimester", "Any cigarette smoking, postpartum", "Physical or psychological IPV during pregnancy", "Physical, psychological, or sexual IPV during pregnancy", "Physical, psychological, or sexual IPV, postpartum", "Mom or infant needed but couldn't afford care postpartum"] };
     var prof = null;
     if (tab === "profile") {
       var seenK = {};
       var pOff = s.profOff || {};
       var pOffM = s.profOffM || {};
       var CHIP = "min-height: 40px; padding: 6px 14px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; ";
-      var P_ORDER = ["hpi"].concat(TOPIC_ORDER), pTitle = function (tid) { return tid === "hpi" ? "Community Conditions" : TOPICS[tid].title; };
+      var P_ORDER = ["hpi"].concat(TOPIC_ORDER); P_ORDER.splice(P_ORDER.indexOf("early") + 1, 0, "miha"); var pTitle = function (tid) { return tid === "hpi" ? "Community Conditions" : tid === "miha" ? "Maternal and Infant Health Survey (MIHA)" : TOPICS[tid].title; };
       var pTopics = P_ORDER.map(function (tid) { var on = !pOff[tid];
         return { name: pTitle(tid), pressed: on ? "true" : "false",
           pick: function () { var nx = Object.assign({}, s.profOff || {}); nx[tid] = on; self.setState({ profOff: nx }); },
@@ -2352,6 +2419,19 @@ A card with none of these shows the county's value alone.</li>
         return Object.assign({ rid: rid, hasCmp: !!o.cmp, hasSrc: !!o.src, on: !off, rowClass: off ? "phil-prow phil-noprint" : "phil-prow", rowStyle: off ? "opacity: 0.45;" : "",
           toggleLabel: off ? "Include" : "Remove", toggleStyle: "min-height: 28px; padding: 2px 10px; border-radius: 999px; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; " + (off ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #526c87; border: 1px solid #c9d3dd;"),
           toggle: function () { var nx = Object.assign({}, s.profOffM || {}); if (off) delete nx[rid]; else nx[rid] = true; self.setState({ profOffM: nx }); } }, o); };
+      var cautionOf = function (m, d) { if (typeof m.v[gCounty] !== "number") return ""; var x = /Flagged [^:.]*: ([^.]*)\./.exec((m.n || "") + " " + (d.g || "")); if (!x) return "";
+        return x[1].split(/, and |, | and /).map(function (c) { return c.trim(); }).indexOf(gCounty) >= 0 ? "Interpret with caution: the source flags this value because it is based on small numbers." : ""; };
+      var mihaRows = function () {
+        var mg = MIHA && MIHA.geo ? MIHA.geo[gCounty] : null; if (!mg) return [];
+        var reg = mg.type !== "county", mkey = reg ? mg.name : gCounty, S = { higher: "Higher than the rest of California", lower: "Lower than the rest of California", same: "No statistical difference from the rest of California" }, out = [];
+        MIHA.topics.forEach(function (T) { T.measures.forEach(function (m) {
+          var v = m.values[mkey] || {}, ca = m.values.California || {}, has = typeof v.p === "number", dir = MIHA_DIR.better.indexOf(m.label) >= 0 ? "better" : MIHA_DIR.worse.indexOf(m.label) >= 0 ? "worse" : "";
+          var tone = !has || !v.sig || v.sig === "same" || !dir ? "neutral" : ((v.sig === "higher") === (dir === "worse") ? "worse" : "better");
+          out.push(pRow("miha:" + m.label, { num: has, name: "Maternal and Infant Health Assessment (MIHA) survey", label: m.label, period: MIHA.period + (reg ? ", regional estimate shared by " + mg.region_counties + " counties" : ""),
+            val: has ? v.p.toFixed(1) + "%" + (reg ? " (" + mg.name + ")" : "") : "Suppressed", ca: typeof ca.p === "number" ? ca.p.toFixed(1) + "%" : "Not in this dataset", cmp: has && v.sig ? S[v.sig] : "", cmpStyle: TONE[tone],
+            src: MIHA.page_url, srcName: "California Department of Public Health (CDPH), MIHA", hasCaution: !!(has && v.caution), caution: v.caution ? "Interpret with caution: CDPH flags the reliability of this estimate." : "" })); }); });
+        return out;
+      };
       var hpiRows = function () {
         var I = HPIP.ind, sc = I.hpiscore, out = [], ALLI = "California Healthy Places Index, Public Health Alliance of Southern California";
         var qCmp = function (p, lead) { var q = hq(p); return q ? { cmp: lead + p + " (" + (q === 1 ? "lowest quarter" : q === 2 ? "second lowest quarter" : q === 3 ? "second highest quarter" : "highest quarter") + ")", cmpStyle: TONE.neutral } : { cmp: "", cmpStyle: "" }; };
@@ -2366,16 +2446,16 @@ A card with none of these shows the county's value alone.</li>
         return out;
       };
       var pSections = P_ORDER.filter(function (tid) { return !pOff[tid]; }).map(function (tid) {
-        var rows = tid === "hpi" ? hpiRows() : [];
-        if (tid !== "hpi") TOPICS[tid].indicators.forEach(function (k) {
+        var rows = tid === "hpi" ? hpiRows() : tid === "miha" ? mihaRows() : [];
+        if (tid !== "hpi" && tid !== "miha") TOPICS[tid].indicators.forEach(function (k) {
           if (seenK[k] || !INDD[k] || !IND[k]) return; seenK[k] = true;
           INDD[k].m.forEach(function (m, mi) {
             var cv = m.v[gCounty], u = m.u;
-            var jc = judgeCa(cv, m.ca, m.w, m.cs), jr = (m.all && m.all.length) ? judgeRank(cv, m.all, m.w) : null;
+            var jc = u === "count" ? null : judgeCa(cv, m.ca, m.w, m.cs), jr = (u !== "count" && m.all && m.all.length) ? judgeRank(cv, m.all, m.w) : null;
             var cmpT = jr ? jr.text : jc ? jc.text : "", cmpS = jr ? jr.style : jc ? jc.style : "";
             var wordU = (u === "percent" || u === "count" || u === "dollars") ? "" : unitWord(u);
-            var rid = k + ":" + mi, off = !!pOffM[rid];
-            rows.push({ rid: rid, name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU + moeOf(m, gCounty) : ""),
+            var rid = k + ":" + mi, off = !!pOffM[rid], cau = cautionOf(m, INDD[k]);
+            rows.push({ rid: rid, hasCaution: !!cau, caution: cau, name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU + moeOf(m, gCounty) : ""),
               ca: typeof m.ca === "number" ? fmtVal(m.ca, u) + wordU + (m.cs ? "*" : "") : "Not in this dataset", cmp: cmpT, cmpStyle: cmpS, hasCmp: !!cmpT, src: m.s || "", hasSrc: !!m.s, srcName: IND[k].publisher,
               on: !off, rowClass: off ? "phil-prow phil-noprint" : "phil-prow", rowStyle: off ? "opacity: 0.45;" : "",
               toggleLabel: off ? "Include" : "Remove", toggleStyle: "min-height: 28px; padding: 2px 10px; border-radius: 999px; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; " + (off ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #526c87; border: 1px solid #c9d3dd;"),
@@ -2385,11 +2465,98 @@ A card with none of these shows the county's value alone.</li>
         var nOn = rows.filter(function (r) { return r.on; }).length;
         return { title: pTitle(tid), rows: rows, hasRows: rows.length > 0, allOn: nOn === rows.length, noneOn: nOn === 0,
           countText: nOn + " of " + rows.length + " measures included",
-          secClass: nOn === 0 ? "phil-noprint" : "",
+          secClass: nOn === 0 ? "pg-sec phil-noprint" : "pg-sec", headClass: nOn === 0 ? "phil-noprint" : "pg-head",
           allOnLabel: nOn === rows.length ? "Remove all in this topic" : "Include all in this topic",
           toggleAll: function () { var nx = Object.assign({}, s.profOffM || {}); var turnOff = nOn === rows.length; rows.forEach(function (r) { if (turnOff) nx[r.rid] = true; else delete nx[r.rid]; }); self.setState({ profOffM: nx }); } };
       }).filter(function (x) { return x.hasRows; });
-      prof = { countyLabel: gCounty + " County", hasCounty: hasCounty, noCounty: !hasCounty, sections: pSections,
+      /* Guided profile: questions set the first draft, the person edits from there. Rules live in data/manual/profile_guide.json. */
+      var pg = s.pg || {}, ans = pg.a || {}, setPg = function (patch) { self.setState({ pg: Object.assign({}, pg, patch) }); };
+      var gFocus = function (id) { setTimeout(function () { try { var el = document.getElementById(id); if (el) { el.focus({ preventScroll: true }); var sc = document.getElementById("phil-dash-scroll"); if (sc) sc.scrollTop += el.getBoundingClientRect().top - 90; } } catch (e) {} }, 60); };
+      var QS = [
+        { id: "county", q: "Which county is this for?", hint: "", opts: ALL17.map(function (c) { return { id: c, label: c }; }), need: true, short: "County" },
+        { id: "purpose", q: "What will you use it for?", hint: "Choose one.", opts: PGUIDE.purpose, short: "Use" },
+        { id: "org", q: "What type of organization are you with?", hint: "Choose all that apply.", opts: PGUIDE.org, multi: 8, short: "Organization" },
+        { id: "pop", q: "Who do you focus on?", hint: "Choose all that apply.", opts: PGUIDE.pop, multi: 6, short: "Focus" },
+        { id: "issues", q: "Which issues matter most for this?", hint: "Choose up to five. You can add more later.", opts: PGUIDE.issues, multi: 5, short: "Issues" },
+        { id: "length", q: "How long should it be?", hint: "Choose one. You can still add or remove measures.", opts: PGUIDE.length, short: "Length" }
+      ];
+      var listOf = function (id) { var v = id === "county" ? (hasCounty ? [gCounty] : []) : ans[id]; return !v ? [] : Array.isArray(v) ? v : [v]; };
+      var labelOf = function (q, id) { var o = q.opts.filter(function (x) { return x.id === id; })[0]; return o ? o.label : ""; };
+      var step = Math.min(pg.step || 0, QS.length - 1), Q = QS[step], picked = listOf(Q.id), gMode = pg.mode || "";
+      var gGo = function (n, a2) { if (n >= QS.length || pg.back2) { self.setState({ pg: { mode: "done", a: a2 || ans, off: {}, add: {}, open: {}, extra: [] } }); gFocus("pg-done"); } else { setPg({ step: n, a: a2 || ans }); gFocus("pg-q"); } };
+      var g = { choose: !gMode, asking: gMode === "q", done: gMode === "done", manual: gMode === "self",
+        needCounty: !hasCounty && (gMode === "self" || gMode === "done"), showBody: hasCounty && (gMode === "self" || gMode === "done"), wantClass: gMode === "done" ? "phil-noprint" : "", docClass: gMode !== "done" ? "" : ans.length === "short" ? "pg-doc pg-one" : "pg-doc",
+        start: function () { self.setState({ pg: { mode: "q", step: 0, a: {} } }); gFocus("pg-q"); }, restart: function () { self.setState({ pg: { mode: "q", step: 0, a: {} } }); gFocus("pg-q"); },
+        self: function () { self.setState({ pg: { mode: "self", a: ans } }); },
+        progress: "Question " + (step + 1) + " of " + QS.length, bar: "height: 6px; border-radius: 3px; background: #02784d; width: " + Math.round(100 * (step + 1) / QS.length) + "%",
+        q: Q.q, hint: Q.hint, optWrap: Q.opts[0].desc ? "display: flex; flex-direction: column; gap: 10px" : "display: flex; flex-wrap: wrap; gap: 10px",
+        opts: Q.opts.map(function (o) { var on = picked.indexOf(o.id) >= 0, full = Q.multi && !on && picked.length >= Q.multi;
+          return { label: o.label, desc: o.desc || "", hasDesc: !!o.desc, pressed: on ? "true" : "false",
+            style: "display: flex; flex-direction: column; gap: 2px; text-align: left; min-height: 44px; justify-content: center; font-family: inherit; cursor: " + (full ? "default; opacity: 0.5" : "pointer") + "; padding: 10px 18px; border-radius: " + (o.desc ? "10px" : "22px") + "; " + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b" : "background: #ffffff; color: #12365b; border: 1px solid #73889e"),
+            pick: function () { if (Q.id === "county") { self.setState({ gCounty: o.id }); return; }
+              var a2 = Object.assign({}, ans);
+              if (!Q.multi) a2[Q.id] = o.id;
+              else if (on) a2[Q.id] = picked.filter(function (x) { return x !== o.id; });
+              else if (full) return;
+              else a2[Q.id] = Q.id === "pop" ? (o.id === "everyone" ? ["everyone"] : picked.filter(function (x) { return x !== "everyone"; }).concat([o.id])) : picked.concat([o.id]);
+              setPg({ a: a2 }); } }; }),
+        back: function () { if (pg.back2) { self.setState({ pg: Object.assign({}, pg, { mode: "done", back2: false }) }); gFocus("pg-done"); } else if (step === 0) self.setState({ pg: {} }); else { setPg({ step: step - 1 }); gFocus("pg-q"); } },
+        canSkip: !Q.need, skip: function () { var a2 = Object.assign({}, ans); delete a2[Q.id]; gGo(step + 1, a2); },
+        nextOff: picked.length ? "false" : "true", next: function () { if (picked.length) gGo(step + 1); },
+        nextLabel: pg.back2 ? "Update my profile" : step === QS.length - 1 ? "See my profile" : "Next",
+        nextStyle: "min-height: 44px; padding: 10px 24px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 600; " + (picked.length ? "cursor: pointer; background: #02784d; color: #ffffff; border: 1px solid #02784d" : "cursor: default; background: #dee3e8; color: #526c87; border: 1px solid #dee3e8"),
+        doneTitle: "", doneText: "", summary: [], addIssues: [], mail: "", goFit: tkGo("fit"), tribal: gMode === "done" && hasCounty && listOf("org").indexOf("tribal") >= 0 };
+      var gSections = [];
+      if (g.done && hasCounty) {
+        var norm = function (k) { return k.indexOf(":") < 0 ? k + ":0" : k; }, ROWS = {};
+        hpiRows().concat(mihaRows()).forEach(function (r) { ROWS[r.rid] = r; });
+        Object.keys(INDD).forEach(function (k) { if (!IND[k]) return; INDD[k].m.forEach(function (m, mi) {
+          var cv = m.v[gCounty], u = m.u, jc = u === "count" ? null : judgeCa(cv, m.ca, m.w, m.cs), jr = (u !== "count" && m.all && m.all.length) ? judgeRank(cv, m.all, m.w) : null, cau = cautionOf(m, INDD[k]);
+          var wordU = (u === "percent" || u === "count" || u === "dollars") ? "" : unitWord(u);
+          ROWS[k + ":" + mi] = { rid: k + ":" + mi, num: typeof cv === "number", name: IND[k].name, label: m.l, period: m.p, val: fmtVal(cv, u) + (typeof cv === "number" ? wordU + moeOf(m, gCounty) : ""),
+            ca: typeof m.ca === "number" ? fmtVal(m.ca, u) + wordU + (m.cs ? "*" : "") : "Not in this dataset", cmp: jr ? jr.text : jc ? jc.text : "", cmpStyle: jr ? jr.style : jc ? jc.style : "", hasCmp: !!(jr || jc), src: m.s || "", hasSrc: !!m.s, srcName: IND[k].publisher, hasCaution: !!cau, caution: cau }; }); });
+        var pops = listOf("pop").filter(function (p) { return p !== "everyone"; }), popWord = pops.map(function (p) { return labelOf(QS[3], p).toLowerCase(); }).join(", ").replace(/, ([^,]*)$/, " and $1");
+        var issueIds = listOf("issues"); if (!issueIds.length) issueIds = pops.indexOf("perinatal") >= 0 ? ["maternal", "access"] : (pops.indexOf("children") >= 0 || pops.indexOf("youth") >= 0) ? ["aces", "education"] : ["access", "mental", "chronic"];
+        var chose = listOf("issues").length > 0, extra = pg.extra || [];
+        var plan = issueIds.concat(extra).map(function (id) { var is = PGUIDE.issues.filter(function (x) { return x.id === id; })[0], isX = extra.indexOf(id) >= 0;
+          var hit = pops.filter(function (p) { return is.pop[p]; }), general = !pops.length || pops.indexOf("adults") >= 0 || !hit.length, lists = hit.map(function (p) { return is.pop[p]; });
+          if (general) lists.unshift(is.base);
+          var main = [], n = 0, any = true; while (any) { any = false; lists.forEach(function (l) { if (n < l.length) { any = true; var k = norm(l[n]); if (main.indexOf(k) < 0) main.push(k); } }); n++; }
+          var rest = is.base.map(norm).filter(function (k) { return main.indexOf(k) < 0; });
+          return { id: id, title: is.label, main: main, rest: rest, w: 2, why: (isX ? "Added by you." : chose ? "Included because you chose " + is.label.charAt(0).toLowerCase() + is.label.slice(1).replace(" and HIV", " and HIV") + (hit.length ? " with a focus on " + popWord : "") + "." : "A starting point, since no issue was chosen." ) + (pops.length && !hit.length && !isX && id !== "maternal" ? " These measures cover all ages or adults." : "") };
+        });
+        var ctx = function (o, why, id) { if (o) plan.push({ id: id, title: o.title, main: o.keys.map(norm), rest: [], ctx: true, w: ans.length === "short" ? 1 : o.all ? 9 : 2, why: why }); };
+        if (ans.purpose) ctx(PGUIDE.context.purpose[ans.purpose], "Included because this is for " + PGUIDE.context.purpose[ans.purpose].why + ".", "ctxp");
+        listOf("org").forEach(function (o) { var c = PGUIDE.context.org[o]; if (c) ctx(c, "Included because you chose " + labelOf(QS[2], o).replace(/^(?!First|Tribal)./, function (x) { return x.toLowerCase(); }) + ".", "ctxo-" + o); });
+        var cap = PGUIDE.caps[ans.length || "medium"], used = {}, total = 0, nIss = issueIds.length, ctxMax = ans.length === "short" ? 1 : 999, ctxLeft = ans.length === "short" ? 2 : 999;
+        if (ans.length === "short" && issueIds.length > 3) plan.forEach(function (p) { p.w = 1; });
+        plan.forEach(function (p) { p.pick = []; p.q = p.main.filter(function (k) { return ROWS[k] && (ROWS[k].num || (k.indexOf("hpi:") === 0 && ROWS[k].val !== "Not published")); }); });
+        var moved = true, room = function () { return total < cap; };
+        while (moved && room()) { moved = false; plan.forEach(function (p) { if (extra.indexOf(p.id) >= 0) return; for (var j = 0; j < p.w && room(); j++) { if (p.ctx && (p.pick.length >= ctxMax || ctxLeft <= 0)) break; while (p.q.length && used[p.q[0]]) p.q.shift(); if (!p.q.length) break; var k = p.q.shift(); used[k] = 1; p.pick.push(k); total++; if (p.ctx) ctxLeft--; moved = true; } }); }
+        plan.forEach(function (p) { if (extra.indexOf(p.id) < 0) return; p.q.forEach(function (k) { if (!used[k] && p.pick.length < (ans.length === "all" ? 999 : 5)) { used[k] = 1; p.pick.push(k); } }); });
+        var gOff = pg.off || {}, gAdd = pg.add || {}, gOpen = pg.open || {}, seenG = {};
+        plan.forEach(function (p) { p.pick.forEach(function (k) { seenG[k] = 1; }); });
+        gSections = plan.map(function (p) {
+          var more = p.main.concat(p.rest).filter(function (k) { if (!ROWS[k] || seenG[k]) return false; seenG[k] = 1; return true; });
+          var shown = p.pick.concat(more.filter(function (k) { return gAdd[k] || gOpen[p.id]; }));
+          var isOn = function (k) { return p.pick.indexOf(k) >= 0 ? !gOff[k] : !!gAdd[k]; };
+          var flip = function (ks, on) { var o = Object.assign({}, gOff), a = Object.assign({}, gAdd); ks.forEach(function (k) { if (p.pick.indexOf(k) >= 0) { if (on) delete o[k]; else o[k] = 1; } else { if (on) a[k] = 1; else delete a[k]; } }); setPg({ off: o, add: a }); };
+          var rows = shown.map(function (k) { var on = isOn(k); return Object.assign({}, ROWS[k], { on: on, rowClass: on ? "phil-prow" : "phil-prow phil-noprint", rowStyle: on ? "" : "opacity: 0.6;", toggleLabel: on ? "Remove" : "Include",
+            toggleStyle: "min-height: 28px; padding: 2px 10px; border-radius: 999px; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; " + (on ? "background: #ffffff; color: #526c87; border: 1px solid #c9d3dd;" : "background: #02784d; color: #ffffff; border: 1px solid #02784d;"), toggle: function () { flip([k], !on); } }); });
+          var nOn = rows.filter(function (r) { return r.on; }).length, hid = more.filter(function (k) { return !gAdd[k]; }).length;
+          return { title: p.title, why: p.why + (p.pick.length || !more.length ? "" : p.main.some(function (k) { return ROWS[k] && ROWS[k].num; }) ? " Its measures appear in another section." : " The sources publish no values for " + gCounty + " County on this issue, often because the numbers are small."), hasWhy: true, rows: rows, hasRows: rows.length > 0 || more.length > 0, countText: nOn + (nOn === 1 ? " measure included" : " measures included"), secClass: nOn === 0 ? "pg-sec phil-noprint" : "pg-sec", headClass: nOn === 0 ? "phil-noprint" : "pg-head",
+            allOnLabel: !rows.length ? "" : nOn === rows.length ? "Remove this section" : "Include all shown", toggleAll: function () { flip(shown, nOn !== rows.length); },
+            hasMore: hid > 0, moreOpen: gOpen[p.id] ? "true" : "false", moreLabel: gOpen[p.id] ? "Hide the measures not included" : "Show " + hid + " more to add", more: function () { var o = Object.assign({}, gOpen); o[p.id] = !gOpen[p.id]; setPg({ open: o }); } };
+        }).filter(function (x) { return x.hasRows; });
+        g.doneTitle = "Your suggested " + gCounty + " County profile";
+        g.doneText = "These measures were chosen to fit your answers, whether the county's numbers are high or low. Measures with no published value for " + gCounty + " County are listed with the extra measures under each issue. Remove or add anything, then print.";
+        g.addIssues = PGUIDE.issues.filter(function (x) { return issueIds.indexOf(x.id) < 0; }).map(function (x) { var on = extra.indexOf(x.id) >= 0; return { label: x.label, pressed: on ? "true" : "false", pick: function () { setPg({ extra: on ? extra.filter(function (y) { return y !== x.id; }) : extra.concat([x.id]) }); },
+          style: "min-height: 36px; padding: 5px 12px; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; " + (on ? "background: #12365b; color: #ffffff; border: 1px solid #12365b" : "background: #ffffff; color: #12365b; border: 1px solid #73889e") }; });
+        g.mail = "mailto:research@pophealthinnovationlab.org?subject=" + encodeURIComponent("Help with a county profile: " + gCounty + " County");
+      }
+      if (g.done) g.summary = QS.map(function (q, i) { var v = listOf(q.id); return { q: q.short, a: v.length ? v.map(function (x) { return labelOf(q, x); }).join("; ") : "Not answered", aria: "Change " + q.short.toLowerCase(), edit: function () { setPg({ mode: "q", step: i, back2: true }); gFocus("pg-q"); } }; });
+      if (g.done) pSections = gSections;
+      prof = { g: g, countyLabel: gCounty + " County", hasCounty: hasCounty, noCounty: !hasCounty, sections: pSections,
         topics: pTopics, noTopics: hasCounty && pSections.length === 0, hasSections: hasCounty && pSections.length > 0,
         allPressed: pAll ? "true" : "false",
         allStyle: CHIP + (pAll ? "background: #02784d; color: #ffffff; border: 1px solid #02784d;" : "background: #ffffff; color: #02784d; border: 1px solid #02784d;"),
@@ -2611,27 +2778,6 @@ A card with none of these shows the county's value alone.</li>
     function mihaAnchor(t) { return "miha-" + t.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
     // MIHA section: one card per group, built like the measure cards above. Mental health is split into three
     // cards (screening, symptoms, need and receipt of care); every other card is one CDPH topic area.
-    var MIHA_CARDS = [
-      { title: "Mental Health Screening", labels: ["Screened for mental health conditions, prenatal or postpartum", "Screened for mental health conditions, prenatal", "Screened for mental health conditions, postpartum"] },
-      { title: "Depression and Anxiety Symptoms", labels: ["Prenatal depression symptoms", "Postpartum depression symptoms", "Anxiety or depression symptoms, prenatal or postpartum", "Prenatal anxiety symptoms", "Postpartum anxiety symptoms", "Depression before pregnancy"] },
-      { title: "Need for and Receipt of Mental Health Care", labels: ["Perceived need for mental health care", "Receipt of mental health care when needed"] },
-      { title: "Health Care Use", topic: "Healthcare Utilization" },
-      { title: "Hardships and Support", topic: "Hardships and Support", first: ["Had a lot of bills they couldn't pay during pregnancy", "Self or partner lost job during pregnancy", "Homeless or did not have a regular place to sleep during pregnancy"] },
-      { title: "Nutrition and Food Programs", topic: "Nutrition" },
-      { title: "Health Insurance Coverage", topic: "Health Insurance Coverage", first: ["Had any gaps in insurance during pregnancy", "Prenatal Health Insurance: Medi-Cal", "Postpartum Health Insurance: Uninsured"] },
-      { title: "Substance Use", topic: "Substance Use" },
-      { title: "Intimate Partner Violence", topic: "Intimate Partner Violence" },
-      { title: "Health before Pregnancy", topic: "Health before Pregnancy" },
-      { title: "Delivery Experiences", topic: "Delivery Experiences" },
-      { title: "Breastfeeding", topic: "Breastfeeding", first: ["Ever breastfed", "Any breastfeeding, 3 months after delivery", "Exclusive breastfeeding, 3 months after delivery"] },
-      { title: "Infant Sleep", topic: "Infant Sleep" },
-      { title: "Family Planning", topic: "Family Planning" },
-      { title: "Racial Discrimination", topic: "Racial Discrimination" }
-    ];
-    // Direction for coloring CDPH's comparison: "worse" when higher is a harm, "better" when higher is a benefit.
-    // Measures not listed stay neutral (for example insurance type, program participation, contraception type).
-    var MIHA_DIR = { better: ["Screened for mental health conditions, prenatal or postpartum", "Screened for mental health conditions, prenatal", "Screened for mental health conditions, postpartum", "Receipt of mental health care when needed", "Initiated prenatal care in 1st trimester", "Had a postpartum medical visit", "Received a flu shot during pregnancy", "Received a Tdap vaccine during pregnancy", "Received dental care during pregnancy", "Had a usual source of pre-pregnancy care", "In good to excellent health before pregnancy", "Daily folic acid use, month before pregnancy", "Placed infant on back to sleep", "Ever breastfed", "Any breastfeeding, 1 week after delivery", "Any breastfeeding, 1 month after delivery", "Any breastfeeding, 3 months after delivery", "Exclusive breastfeeding, 1 week after delivery", "Exclusive breastfeeding, 1 month after delivery", "Exclusive breastfeeding, 3 months after delivery"],
-      worse: ["Prenatal depression symptoms", "Postpartum depression symptoms", "Anxiety or depression symptoms, prenatal or postpartum", "Prenatal anxiety symptoms", "Postpartum anxiety symptoms", "Depression before pregnancy", "Had any gaps in insurance during pregnancy", "Pre-pregnancy Health Insurance: Uninsured", "Prenatal Health Insurance: Uninsured", "Postpartum Health Insurance: Uninsured", "Infant Health Insurance: Uninsured", "Food insecurity during pregnancy", "Food insecurity, postpartum", "Did not have a support person present during delivery", "Rarely or never felt heard or listened to by providers during delivery", "Often experienced racial discrimination over their lifetime", "Often worried about racial discrimination for self or loved one", "Self or partner had to quit or change job due to child care problems", "Asthma before pregnancy", "Diabetes before pregnancy", "Hypertension before pregnancy", "Any alcohol use, 3rd trimester", "Any binge drinking, 3 months before pregnancy", "Any cannabis use during pregnancy", "Any cannabis use, postpartum", "Any cigarette smoking, 3 months before pregnancy", "Any cigarette smoking, 3rd trimester", "Any cigarette smoking, postpartum", "Physical or psychological IPV during pregnancy", "Physical, psychological, or sexual IPV during pregnancy", "Physical, psychological, or sexual IPV, postpartum", "Mom or infant needed but couldn't afford care postpartum"] };
     if (tab === "early" && hasCounty && MIHA && MIHA.geo && MIHA.geo[picked]) {
       var mg = MIHA.geo[picked], mkey = mg.type === "county" ? picked : mg.name;
       var mOpen = s.mihaOpen || {};
@@ -3675,7 +3821,7 @@ A card with none of these shows the county's value alone.</li>
       yrs: yrCtl,
       topic: topic || { stageFilters: [], flow: [], stages: [], hasStages: false, noStages: true, hasRealms: false, groupsHere: [], groupsOther: [], hasHere: false, noHere: false, hasOther: false, engagedLine: "", act: { has: false, open: false, works: [], state: [], county: {}, toggle: function () {} }, hasDet: false, goDet: function () {}, isMedi: false, showYears: false, isBhsa: false, plan: { has: false, goal: "", goalsList: "", status: "", fsp: "", hi: "", tr: "", src: "" }, onPage: [], hiddenNote: "", title: "", intro: "", population: "", workHere: "", groups: [], current: [], past: [], hasPast: false, counties: [], indicators: [] },
       countyLabel: countyLabel, cmp: cmp || { pickers: [], heads: [], rows: [], none: true, selectAll: function () {}, clearAll: function () {}, open: false, openAttr: "false", toggleLabel: "", btnBg: "#ffffff", btnFg: "#12365b", toggle: function () {} },
-      showEcm: tab === "ecmcs", goProfile: go("profile"), refreshLine: REFRESH_LINE, showDetail: tab === "detail", showConditions: tab === "conditions", showProfile: tab === "profile", prof: prof || { sections: [], counties: [], topics: [], noTopics: false, hasSections: false, allPressed: "false", allStyle: "", pickAll: function () {}, pickNone: function () {}, hasCounty: false, noCounty: false, countyLabel: "", doPrint: function () {} }, det: det || { sections: [], counties: [], dimPills: [], topicPills: [], cards: [], hasCards: false, noCards: false, hasCounty: false, noCounty: false, countyLabel: "" }, showResources: tab === "resources", showAllData: tab === "alldata", res: res || { groups: [], countyLine: "" }, tabsMore: tabsMore, tabsPlanning: tabsPlanning, showToolkit: tab === "toolkit", tkBack: tkBack, tk: tk || { savedChips: [], countyChips: [], pickOpen: false, howto: { ways: [], steps: [] }, plan: { phases: [], dates: [], asks: [] }, after: { items: [] }, support: { levels: [], options: [] }, coreToggle: {}, subs: [], isStart: false, isPhase: false, isFit: false, snap: { rows: [] }, whoChips: [], moves: [], cal: [], badge: {}, phaseCards: [], phase: { actions: [], meetings: [], tools: [], nav: [], bh: {} }, fit: { components: [], ways: [], profile: [], download: function () {} } },
+      showEcm: tab === "ecmcs", goProfile: go("profile"), goGuide: function () { try { FS.q = ""; } catch (e) {} self.setState({ tab: "profile", fromTk: false, pg: { mode: "q", step: 0, a: (s.pg && s.pg.a) || {} } }); toTop(); }, refreshLine: REFRESH_LINE, showDetail: tab === "detail", showConditions: tab === "conditions", showProfile: tab === "profile", prof: prof || { g: { choose: false, asking: false, done: false, manual: false, needCounty: false, showBody: false, opts: [], summary: [], addIssues: [] }, sections: [], counties: [], topics: [], noTopics: false, hasSections: false, allPressed: "false", allStyle: "", pickAll: function () {}, pickNone: function () {}, hasCounty: false, noCounty: false, countyLabel: "", doPrint: function () {} }, det: det || { sections: [], counties: [], dimPills: [], topicPills: [], cards: [], hasCards: false, noCards: false, hasCounty: false, noCounty: false, countyLabel: "" }, showResources: tab === "resources", showAllData: tab === "alldata", res: res || { groups: [], countyLine: "" }, tabsMore: tabsMore, tabsPlanning: tabsPlanning, showToolkit: tab === "toolkit", tkBack: tkBack, tk: tk || { savedChips: [], countyChips: [], pickOpen: false, howto: { ways: [], steps: [] }, plan: { phases: [], dates: [], asks: [] }, after: { items: [] }, support: { levels: [], options: [] }, coreToggle: {}, subs: [], isStart: false, isPhase: false, isFit: false, snap: { rows: [] }, whoChips: [], moves: [], cal: [], badge: {}, phaseCards: [], phase: { actions: [], meetings: [], tools: [], nav: [], bh: {} }, fit: { components: [], ways: [], profile: [], download: function () {} } },
       ecm: ecm || { countyLabel: "", periodYear: "", enrollMonth: "", philHere: "", goMedi: function () {}, counties: [], tiles: [], plans: [], services: [], contractsAsOf: "", pofAsOf: "", hasPending: false, pendingNote: "", compare: [], pofGroups: [], planRows: [], periodLabel: "", useCharts: [], usePlans: [], useMultiPlan: false, useQuarter: "" }
     };
   }

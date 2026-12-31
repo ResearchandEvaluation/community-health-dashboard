@@ -1,0 +1,282 @@
+{
+ "_about": "Guided profile: questions and the rules that turn answers into suggested measures. A measure is an indicator key, or key:number for one measure inside an indicator (0 is the first). hpi:name is a Healthy Places Index row. miha:label is a Maternal and Infant Health Assessment survey measure. Lists run from most to least central to the issue. Rules use relevance only, never the county's values.",
+ "caps": {
+  "short": 9,
+  "medium": 32,
+  "all": 999
+ },
+ "purpose": [
+  {
+   "id": "grant",
+   "label": "Grant application",
+   "desc": "Show the need and the conditions behind it."
+  },
+  {
+   "id": "cha",
+   "label": "CHA or CHIP",
+   "desc": "Community Health Assessment or Community Health Improvement Plan."
+  },
+  {
+   "id": "board",
+   "label": "Board or leadership presentation",
+   "desc": "A clear picture for decision makers."
+  },
+  {
+   "id": "plan",
+   "label": "Program planning",
+   "desc": "Needs alongside services and workforce."
+  },
+  {
+   "id": "meeting",
+   "label": "Community meeting",
+   "desc": "A starting point for conversation."
+  }
+ ],
+ "org": [
+  {
+   "id": "ph",
+   "label": "Public health department"
+  },
+  {
+   "id": "bh",
+   "label": "Behavioral health department"
+  },
+  {
+   "id": "cbo",
+   "label": "Community organization"
+  },
+  {
+   "id": "care",
+   "label": "Clinic, hospital, or health plan"
+  },
+  {
+   "id": "school",
+   "label": "School or education agency"
+  },
+  {
+   "id": "tribal",
+   "label": "Tribal organization"
+  },
+  {
+   "id": "first5",
+   "label": "First 5 or early childhood"
+  },
+  {
+   "id": "other",
+   "label": "Another type of organization"
+  }
+ ],
+ "pop": [
+  {
+   "id": "everyone",
+   "label": "Everyone in the county"
+  },
+  {
+   "id": "perinatal",
+   "label": "Pregnant people and infants"
+  },
+  {
+   "id": "children",
+   "label": "Young children"
+  },
+  {
+   "id": "youth",
+   "label": "School-age children and youth"
+  },
+  {
+   "id": "adults",
+   "label": "Adults"
+  },
+  {
+   "id": "older",
+   "label": "Older adults"
+  }
+ ],
+ "length": [
+  {
+   "id": "short",
+   "label": "One page",
+   "desc": "The most central measures."
+  },
+  {
+   "id": "medium",
+   "label": "A few pages",
+   "desc": "A fuller picture of each issue."
+  },
+  {
+   "id": "all",
+   "label": "Everything on my issues",
+   "desc": "Every measure on the issues you chose."
+  }
+ ],
+ "issues": [
+  {
+   "id": "mental",
+   "label": "Mental health",
+   "base": ["suicide", "placesMH:0", "placesMH:1", "chrProviders:0", "bhPen:0", "bhPerfAccess:0", "bhPerfServices:0", "placesSupport:0", "placesSupport:1", "hpsaMH", "bhPerfServices:1", "bhPerfAccess:2"],
+   "pop": {
+    "youth": ["suicide", "bhPerfFoster:1", "chrProviders:0", "cdeAbs", "hpsaMH", "smhsYouth:0", "smhsYouth:1"],
+    "children": ["smhs05:0", "bhPerfFoster:0", "bhPerfFoster:1", "chrProviders:0", "smhs05:1", "hpsaMH"],
+    "older": ["placesSupport:1", "placesSupport:0", "suicide", "placesMH:0", "alzmort", "chrProviders:0"],
+    "perinatal": ["miha:Anxiety or depression symptoms, prenatal or postpartum", "miha:Receipt of mental health care when needed", "miha:Screened for mental health conditions, prenatal or postpartum", "chrProviders:0", "miha:Perceived need for mental health care", "miha:Postpartum depression symptoms", "miha:Prenatal depression symptoms", "miha:Prenatal anxiety symptoms", "miha:Postpartum anxiety symptoms", "miha:Depression before pregnancy", "miha:Had no practical or emotional support during pregnancy", "placesMH:0", "placesMH:1", "hpsaMH"]
+   }
+  },
+  {
+   "id": "substance",
+   "label": "Substance use",
+   "base": ["od", "placesAlc:0", "placesAlc:1", "bhPerfAccess:3", "opioidED:0", "opioidED:1", "bhPen:1", "bhPerfAccess:1", "livermort"],
+   "pop": {
+    "perinatal": ["miha:Any cigarette smoking, 3rd trimester", "miha:Any cannabis use during pregnancy", "miha:Any alcohol use, 3rd trimester", "miha:Someone close to them had a substance use problem during pregnancy", "miha:Any cannabis use, postpartum", "miha:Any cigarette smoking, postpartum", "miha:Any binge drinking, 3 months before pregnancy", "od"]
+   }
+  },
+  {
+   "id": "chronic",
+   "label": "Heart disease and chronic conditions",
+   "base": ["hdmort", "places:0", "placesChronic:0", "placesHeart:0", "pqiChronic:0", "placesRisk:0", "placesRisk:1", "strokemort", "placesHeart:1", "placesBPmed:0", "placesActivity", "diabmort", "cancermort", "clrdmort", "placesChronic:1", "places:1", "placesChol", "pqiCardiac:0", "pqiCardiac:1", "pqiChronic:1", "pqiChronic:2", "cancertypes:0", "cancertypes:1", "cancertypes:2", "cancertypes:3", "placesChronic:2", "livermort", "alzmort"],
+   "pop": {
+    "youth": ["asthmaED:1", "pqiKids:1", "pqiKids:0"],
+    "children": ["asthmaED:1", "pqiKids:1"],
+    "older": ["hdmort", "strokemort", "alzmort", "placesHeart:0", "chrPrevent:0", "chrPrevent:1", "pqiCardiac:0", "placesChronic:0"],
+    "perinatal": ["miha:Hypertension before pregnancy", "miha:Diabetes before pregnancy", "miha:Asthma before pregnancy", "miha:In good to excellent health before pregnancy"]
+   }
+  },
+  {
+   "id": "maternal",
+   "label": "Pregnancy, birth, and infants",
+   "base": ["prenatal", "lbw", "miha:Anxiety or depression symptoms, prenatal or postpartum", "miha:Had a postpartum medical visit", "infmort", "miha:Food insecurity during pregnancy", "miha:Had any gaps in insurance during pregnancy", "miha:Any breastfeeding, 3 months after delivery", "births", "acsUnins6", "medicalKids", "acsYoung", "miha:Receipt of mental health care when needed", "miha:Had a lot of bills they couldn't pay during pregnancy", "miha:Rarely or never felt heard or listened to by providers during delivery", "miha:Placed infant on back to sleep", "miha:Received a Tdap vaccine during pregnancy", "miha:Received dental care during pregnancy", "wic:0", "wic:1"],
+   "pop": {}
+  },
+  {
+   "id": "aces",
+   "label": "Childhood adversity (ACEs)",
+   "base": ["acsChild", "bhPerfFoster:0", "placesMH:0", "placesAlc:0", "jailRate", "placesSupport:0", "suicide", "firearm", "homicide", "bhPerfFoster:1", "chrJobs"],
+   "pop": {
+    "children": ["acsYoung", "bhPerfFoster:0", "acsChild", "smhs05:0", "acsUnins6", "chrChildMort"],
+    "youth": ["acsChild", "bhPerfFoster:0", "bhPerfFoster:1", "cdeHomeless", "smhsYouth:0", "cdeSusp", "cdeAbs"]
+   }
+  },
+  {
+   "id": "education",
+   "label": "Education and careers",
+   "base": ["cdeGrad", "cdeAbs", "cdeTest:0", "cdeTest:2", "cdeCollege:0", "acsAttain:1", "cdeReady:1", "acsPre", "cdeTeach", "cdeSusp", "cdeHomeless", "acsAttain:0", "cdeRfep", "chrReading", "cdeReady:0"],
+   "pop": {
+    "children": ["acsPre", "cdeTK", "chrReading", "chrLunch", "cdeAbs"],
+    "youth": ["cdeGrad", "cdeAbs", "cdeTest:0", "cdeTest:2", "cdeCollege:0", "cdeReady:1", "cdeSusp", "cdeHomeless", "cdeTeach"],
+    "adults": ["acsAttain:0", "acsAttain:1", "chrJobs", "acsEarnEd:1", "acsEarnEd:3", "acsEarnEd:0"]
+   }
+  },
+  {
+   "id": "housing",
+   "label": "Housing and homelessness",
+   "base": ["acsHousing:0", "placesHousing", "bhHousing:0", "hpiHousing:3", "acsHousing:1", "bhHousing:1", "hpiHousing:2", "hpiHousing:1", "hdis:0", "hdis:1", "hdis:2", "bhPerfServices:2", "hpiHousing:0"],
+   "pop": {
+    "children": ["cdeHomeless", "acsHousing:0", "placesHousing", "hpiHousing:1"],
+    "youth": ["cdeHomeless", "acsHousing:0", "placesHousing", "hpiHousing:1"],
+    "perinatal": ["miha:Homeless or did not have a regular place to sleep during pregnancy", "miha:Moved due to problems paying rent or mortgage during pregnancy", "acsHousing:0", "placesHousing", "miha:Homeless or did not have a regular place to sleep, postpartum", "miha:Moved due to problems paying rent or mortgage, postpartum"]
+   }
+  },
+  {
+   "id": "income",
+   "label": "Income, food, and jobs",
+   "base": ["acsPov:0", "placesSocial:0", "chrJobs", "acsChild", "chrFood:1", "chrLunch", "chrFood:0", "acsAttain:0", "acsVehicle", "acsBroadband"],
+   "pop": {
+    "children": ["acsYoung", "acsChild", "chrLunch", "wic:1", "chrFood:1"],
+    "youth": ["acsChild", "chrLunch", "chrFood:1", "chrJobs"],
+    "perinatal": ["miha:Food insecurity during pregnancy", "miha:Had a lot of bills they couldn't pay during pregnancy", "acsPov:0", "miha:Self or partner lost job during pregnancy", "miha:Received CalFresh during pregnancy", "miha:Participated in WIC during pregnancy", "wic:0", "wic:1", "acsYoung", "chrFood:1"]
+   }
+  },
+  {
+   "id": "access",
+   "label": "Access to health care",
+   "base": ["acsPov:1", "chrProviders:1", "placesAccess:1", "chrDentists", "pqiAll", "medical", "hpsaPC", "placesSocial:1", "ecm:0", "placesScreen:1", "placesScreen:0", "acsLanguage", "acsDisability", "acsBroadband", "acsVehicle", "chrProviders:0"],
+   "pop": {
+    "children": ["acsUnins6", "medicalKids", "chrProviders:1", "chrDentists", "pqiKids:0"],
+    "youth": ["medicalKids", "chrProviders:1", "chrDentists", "pqiKids:0", "chrProviders:0"],
+    "perinatal": ["prenatal", "miha:Had a postpartum medical visit", "miha:Had any gaps in insurance during pregnancy", "acsPov:1", "chrProviders:1", "miha:Received dental care during pregnancy", "miha:Received a flu shot during pregnancy", "miha:Prenatal Health Insurance: Medi-Cal"],
+    "older": ["chrPrevent:0", "chrPrevent:1", "chrProviders:1", "acsDisability", "placesSocial:1", "pqiAll", "chrDentists"]
+   }
+  },
+  {
+   "id": "injury",
+   "label": "Injury, violence, and safety",
+   "base": ["mvc", "suicide", "firearm", "homicide", "od", "jailRate"],
+   "pop": {
+    "children": ["chrChildMort", "bhPerfFoster:0", "mvc"],
+    "youth": ["suicide", "mvc", "firearm", "chrChildMort", "bhPerfFoster:0"],
+    "perinatal": ["miha:Physical, psychological, or sexual IPV during pregnancy", "miha:Physical, psychological, or sexual IPV, postpartum", "miha:Self or partner went to jail during pregnancy"]
+   }
+  },
+  {
+   "id": "sti",
+   "label": "Sexually transmitted infections and HIV",
+   "base": ["sti:0", "hiv", "sti:1", "sti:2", "sti:3", "sti:4"],
+   "pop": {}
+  },
+  {
+   "id": "places",
+   "label": "Neighborhoods and environment",
+   "base": ["hpi:hpiscore", "chrActive", "chrAir", "chrFood:1", "hpi:neighborhood", "hpi:clean_enviro", "hpi:transportation", "hpiCardio:1", "hpiCardio:0", "hpi:h20contam", "hpiCardio:2"],
+   "pop": {}
+  }
+ ],
+ "context": {
+  "purpose": {
+   "grant": {
+    "title": "Community Context",
+    "keys": ["acsPov:0", "hpi:hpiscore", "chrJobs", "acsPov:1", "acsAttain:0", "acsBroadband"],
+    "why": "a grant application, where the conditions behind a need help make the case"
+   },
+   "cha": {
+    "title": "Community Conditions",
+    "all": true,
+    "keys": ["hpi:hpiscore", "hpi:economic", "hpi:education", "hpi:housing", "hpi:transportation", "hpi:social", "hpi:neighborhood", "hpi:clean_enviro", "hpi:healthcareaccess"],
+    "why": "a CHA or CHIP, which looks at the conditions that shape health"
+   },
+   "board": {
+    "title": "Community Context",
+    "keys": ["acsPov:0", "hpi:hpiscore", "acsPov:1"],
+    "why": "a presentation, where a little background helps decision makers"
+   },
+   "plan": {
+    "title": "Services and Workforce",
+    "keys": ["chrProviders:1", "chrProviders:0", "ecm:0", "hpsaPC", "hpsaMH", "bhPlanServed:1", "bhPlanServed:2"],
+    "why": "program planning, where capacity matters as much as need"
+   },
+   "meeting": {
+    "title": "Community Context",
+    "keys": ["hpi:hpiscore", "acsPov:0", "placesSupport:1"],
+    "why": "a community meeting"
+   }
+  },
+  "org": {
+   "ph": {
+    "title": "Prevention and Care",
+    "keys": ["placesAccess:1", "pqiAll", "chrPrevent:0", "placesScreen:0"]
+   },
+   "bh": {
+    "title": "County Behavioral Health Plan",
+    "keys": ["bhPlanServed:1", "bhPlanServed:2", "bhPlanServed:0", "bhPlanAlloc:0", "bhPlanAlloc:1", "bhPlanAlloc:2"]
+   },
+   "cbo": {
+    "title": "Medi-Cal and Community Services",
+    "keys": ["medical", "ecm:0", "ecm:1", "bhHousing:0"]
+   },
+   "care": {
+    "title": "Hospital Use and Coverage",
+    "keys": ["pqiAll", "medical", "ecm:0", "pqiChronic:0"]
+   },
+   "school": {
+    "title": "Students",
+    "keys": ["cdeAbs", "cdeHomeless", "cdeGrad", "chrLunch"]
+   },
+   "tribal": {
+    "title": "Care and Coverage",
+    "keys": ["medical", "acsPov:1", "chrProviders:1", "placesSocial:1"]
+   },
+   "first5": {
+    "title": "Early Childhood",
+    "keys": ["acsYoung", "acsPre", "acsUnins6", "wic:1"]
+   }
+  }
+ }
+}
